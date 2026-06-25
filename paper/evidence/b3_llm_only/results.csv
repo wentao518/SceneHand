@@ -1,0 +1,2 @@
+experiment,sample_count,success_count,failed_count,strict_ifa,normalized_ifa,schema_valid_rate,mean_inference_time_seconds,api_retries
+b3_llm_only,20,0,20,0.0,0.0,0.0,157.49266163785,0

@@ -1,0 +1,130 @@
+{
+  "sample_id": "sample_17",
+  "mode": "upgraded",
+  "threshold": 0.45,
+  "instruction": "Unplug the charger on the right side of the power strip.",
+  "original_bbox": [
+    465.92,
+    304.56,
+    515.84,
+    338.4
+  ],
+  "final_bbox": [
+    465.92,
+    304.56,
+    515.84,
+    338.4
+  ],
+  "original_wrist_3d": [
+    0.11529123783111572,
+    0.16322776675224304,
+    0.48399999737739563
+  ],
+  "final_wrist_3d": [
+    0.11529123783111572,
+    0.16322776675224304,
+    0.48399999737739563
+  ],
+  "semantic_before": {
+    "score": 0.6026418209075928,
+    "clip_score": 0.6026418209075928,
+    "color_score": null,
+    "color_hint": null,
+    "reasons": []
+  },
+  "semantic_after": {
+    "score": 0.6026418209075928,
+    "clip_score": 0.6026418209075928,
+    "color_score": null,
+    "color_hint": null,
+    "reasons": []
+  },
+  "wrist_before": {
+    "score": 0.9168975524265264,
+    "distance_px": 35.817171330143154,
+    "distance_score": 0.9168975524265264,
+    "skin_ratio": 1.0,
+    "skin_score": 1.0,
+    "mediapipe": {
+      "detected": true,
+      "wrist_2d": [
+        875.9970703125,
+        713.2348022460938
+      ],
+      "handedness": "left"
+    },
+    "reasons": [
+      "MediaPipe/WiLoR wrist distance 35.8px"
+    ]
+  },
+  "wrist_after": {
+    "score": 0.9168975524265264,
+    "distance_px": 35.817171330143154,
+    "distance_score": 0.9168975524265264,
+    "skin_ratio": 1.0,
+    "skin_score": 1.0,
+    "mediapipe": {
+      "detected": true,
+      "wrist_2d": [
+        875.9970703125,
+        713.2348022460938
+      ],
+      "handedness": "left"
+    },
+    "reasons": [
+      "MediaPipe/WiLoR wrist distance 35.8px"
+    ]
+  },
+  "wrist_depth_before": {
+    "score": 1.0,
+    "depth_wilor_m": 0.48399999737739563,
+    "depth_observed_m": 0.453000009059906,
+    "disagreement_cm": 3.0999988317489624,
+    "depth_hole": false,
+    "reasons": []
+  },
+  "wrist_depth_after": {
+    "score": 1.0,
+    "depth_wilor_m": 0.48399999737739563,
+    "depth_observed_m": 0.453000009059906,
+    "disagreement_cm": 3.0999988317489624,
+    "depth_hole": false,
+    "reasons": []
+  },
+  "wrist_face_check": {
+    "score": 1.0,
+    "wrist_2d": [
+      862.4732666015625,
+      680.0689086914062
+    ],
+    "face_count": 0,
+    "reasons": []
+  },
+  "trajectory_anchoring": null,
+  "legacy": {
+    "grounding_geometric": {
+      "score": 1.0,
+      "reasons": [],
+      "object_height_above_table_m": 0.05896510712166671,
+      "object_depth_m": 1.1139999628067017,
+      "bbox_area_ratio": 0.0018329999999999991,
+      "component_scores": {
+        "height": 1.0,
+        "depth": 1.0,
+        "area": 1.0
+      }
+    },
+    "hand_object_distance": {
+      "score": 1.0,
+      "distance_m": 0.73359171030318,
+      "reasons": []
+    },
+    "wilor_self": {
+      "score": 1.0,
+      "reprojection_error_px": 1.5879927297201124e-05,
+      "reasons": []
+    }
+  },
+  "overall": 0.6026418209075928,
+  "actions": []
+}

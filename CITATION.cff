@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: SceneHand
+message: If you use this software, please cite the accompanying ACCV 2026 paper.
+type: software
+authors:
+  - name: SceneHand authors
+year: 2026
+license: MIT
+repository-code: https://github.com/your-username/SceneHand

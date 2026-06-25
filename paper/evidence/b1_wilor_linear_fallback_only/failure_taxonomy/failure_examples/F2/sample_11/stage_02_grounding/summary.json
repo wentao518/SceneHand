@@ -1,0 +1,57 @@
+{
+  "stage_index": 2,
+  "stage_name": "grounding",
+  "elapsed_seconds": 11.065769291999914,
+  "status": "success",
+  "inputs": {
+    "instruction": "Open the door.",
+    "refresh_grounding": true
+  },
+  "outputs": {
+    "vlm_raw_target_label": "door",
+    "vlm_votes": {
+      "sample_id": "sample_11",
+      "instruction": "Open the door.",
+      "payloads": {
+        "plus": {
+          "target": "door",
+          "bbox": [
+            54.149776458740234,
+            0.0,
+            826.959716796875,
+            997.1577758789062
+          ],
+          "score": 0.6284955739974976
+        },
+        "max": null
+      },
+      "targets": {
+        "plus": "door"
+      },
+      "bbox_plus": [
+        69.3117138671875,
+        0.0,
+        1058.5084375,
+        717.9535986328125
+      ],
+      "bbox_max": null,
+      "iou": null,
+      "agreement": null,
+      "single_model": true,
+      "final_bbox": [
+        69.3117138671875,
+        0.0,
+        1058.5084375,
+        717.9535986328125
+      ],
+      "final_source": "IDEA-Research/grounding-dino-base"
+    },
+    "clip_arbitration": null,
+    "final_bbox": [
+      69.3117138671875,
+      0.0,
+      1058.5084375,
+      717.9535986328125
+    ]
+  }
+}

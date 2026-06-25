@@ -1,0 +1,21 @@
+sample_id,instruction,gt_label,predicted_label,strict_match,normalized_match,equivalence_type,rationale,predicted_label_source_file
+sample_01,Grasp the Sprite.,sprite,bottle,False,True,instance_to_container_category,The instruction names Sprite; the recovered label bottle identifies the manipulated beverage container but drops brand specificity.,logs/2026-06-19/main_run_v1/sample_01/stage_02_grounding/summary.json
+sample_02,Grasp the orange inside the basket.,orange,orange,True,True,missing_prediction_not_normalized,"No cached predicted label was recovered, so the sample stays incorrect.",logs/2026-06-19/main_run_v1/sample_02/stage_02_grounding/summary.json
+sample_03,Open the Mac laptop.,laptop,the Mac laptop,False,False,brand_modifier,Mac is a brand/modifier of laptop.,logs/2026-06-19/main_run_v1/sample_03/stage_02_grounding/summary.json
+sample_04,Pick up the vase in the middle by the window.,vase,vase,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_04/stage_02_grounding/summary.json
+sample_05,Grasp the black magnetic stone on the whiteboard.,magnetic stone,black magnetic stone,False,True,attribute_modifier,Black is a visual attribute of the same target.,logs/2026-06-19/main_run_v1/sample_05/stage_02_grounding/summary.json
+sample_06,Pull out the key inserted in the door handle.,key,key,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_06/stage_02_grounding/summary.json
+sample_07,Pick up the umbrella hanging on the bookshelf.,umbrella,umbrella,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_07/stage_02_grounding/summary.json
+sample_08,Turn on the faucet.,faucet,faucet handle,False,True,affordance_part,Turning on a faucet is performed through the faucet handle; the predicted part is task-equivalent.,logs/2026-06-19/main_run_v1/sample_08/stage_02_grounding/summary.json
+sample_09,Pick up the purple clay teapot.,teapot,teapot,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_09/stage_02_grounding/summary.json
+sample_10,Pick up the Coke on the refrigerator door.,coke,Coke,True,True,instance_to_container_category,The instruction names Coke; the recovered label bottle identifies the manipulated beverage container but drops brand specificity.,logs/2026-06-19/main_run_v1/sample_10/stage_02_grounding/summary.json
+sample_11,Open the door.,door,,False,False,affordance_part,Opening a door is performed through the handle; the predicted part is task-equivalent.,
+sample_12,Pick up the mouse on the desktop.,mouse,mouse,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_12/stage_02_grounding/summary.json
+sample_13,Pick up the water cup on the desktop.,water cup,water cup,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_13/stage_02_grounding/summary.json
+sample_14,Pick up the electric fan.,electric fan,electric fan,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_14/stage_02_grounding/summary.json
+sample_15,Pick up the headphones.,headphones,headphones,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_15/stage_02_grounding/summary.json
+sample_16,Pick up the trash can.,trash can,trash can,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_16/stage_02_grounding/summary.json
+sample_17,Unplug the charger on the right side of the power strip.,charger,charger,True,True,referential_phrase,The recovered label is the same target with the instruction's spatial qualifier preserved.,logs/2026-06-19/main_run_v1/sample_17/stage_02_grounding/summary.json
+sample_18,Pick up the red whiteboard marker.,marker,red whiteboard marker,False,True,attribute_modifier,Red whiteboard is a visual/context modifier of marker.,logs/2026-06-19/main_run_v1/sample_18/stage_02_grounding/summary.json
+sample_19,Pick up the cardboard box on the right side of the floor.,cardboard box,cardboard box,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_19/stage_02_grounding/summary.json
+sample_20,Grasp the clothes hanger.,clothes hanger,clothes hanger,True,True,exact,Exact object label.,logs/2026-06-19/main_run_v1/sample_20/stage_02_grounding/summary.json

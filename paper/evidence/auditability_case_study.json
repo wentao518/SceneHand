@@ -1,0 +1,33 @@
+{
+  "case_study": "HO-3D cache-bug audit",
+  "old_reported_success": "100/180",
+  "corrected_full_optional_stack_success": "165/180",
+  "scenehand_core_success": "167/180",
+  "failure_scope": 69,
+  "localized_failure_mode": "F1 grounding cache consumption failure: local GroundingDINO cache missing for potted meat can subset",
+  "requested_counts": {
+    "plus_vlm_bbox_but_schema_validation_failed": 0,
+    "plus_vlm_wrong_target_clip_lt_0_6_and_max_not_triggered": 0,
+    "both_vlm_failed_local_fallback_not_enabled": 0,
+    "local_fallback_enabled_but_groundingdino_failed": 69,
+    "observed_local_cache_only_failure_no_vlm_payloads": 69
+  },
+  "same_samples_after_cache_repair": {
+    "b1_final_source_counts": {
+      "qwen3-vl-32b-thinking": 69
+    },
+    "b1_agreement_counts": {
+      "False": 69
+    },
+    "b1_downstream_status_counts_on_same_samples": {
+      "success": 68,
+      "failed": 1
+    },
+    "b1_valid_final_bbox_count": 69
+  },
+  "audit_evidence_files": [
+    "paper/evidence/grounding_failure_analysis_main_vs_b1.json",
+    "paper/evidence/main_run_cache_correction.md"
+  ],
+  "claim_supported": "Stage artifacts made the failure attributable to cache state before downstream stages, not to trajectory or rendering algorithms."
+}

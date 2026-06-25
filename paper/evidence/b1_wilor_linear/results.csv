@@ -1,0 +1,2 @@
+experiment,logs_root,sample_count,success_count,failed_count,strict_ifa,strict_correct,normalized_ifa,normalized_correct,proxy_ga,proxy_ga_correct,ga_source,mean_inference_time_seconds,dual_vlm_samples,single_vlm_samples,grounding_failed_samples,grounding_fallback_samples,mean_keypoint_error_before_px,mean_keypoint_error_after_px,gmp_gb,gmp_status
+b1_wilor_linear,logs/2026-06-19/b1_wilor_linear,20,16,4,0.55,11,0.8,16,0.95,19,sam2_self_consistency,25.121544530187492,19,0,1,0,,,,not recorded by scripts/run_inference_20.py

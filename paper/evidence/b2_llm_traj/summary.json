@@ -1,0 +1,9 @@
+{
+  "experiment": "b2_llm_traj",
+  "status": "blocked",
+  "sample_count": 0,
+  "success_count": 0,
+  "api_cost_estimate": {
+    "estimated_usd": 0.0
+  }
+}

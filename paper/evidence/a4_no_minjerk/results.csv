@@ -1,0 +1,2 @@
+experiment,logs_root,sample_count,success_count,failed_count,strict_ifa,strict_correct,normalized_ifa,normalized_correct,proxy_ga,proxy_ga_correct,ga_source,mean_inference_time_seconds,dual_vlm_samples,single_vlm_samples,local_grounding_samples,grounding_failed_samples,grounding_fallback_samples,mean_keypoint_error_before_px,mean_keypoint_error_after_px,gmp_gb,gmp_status
+a4_no_minjerk,logs/2026-06-19/a4_no_minjerk,20,15,5,0.6,12,0.8,16,0.95,19,sam2_self_consistency,20.33456806326655,19,0,0,1,1,26.312320738183146,6.289818826791331,,not recorded by scripts/run_inference_20.py

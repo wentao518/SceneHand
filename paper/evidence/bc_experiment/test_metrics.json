@@ -1,0 +1,26 @@
+{
+  "per_frame_mae_cm": 6.368175894021988,
+  "random_mean_baseline_mae_cm": 9.892681986093521,
+  "mae_improvement_cm": 3.524506092071533,
+  "trajectory_shape_cosine_similarity": 0.44888830184936523,
+  "n_total": 186,
+  "n_train": 146,
+  "n_val": 20,
+  "n_test_random_heldout": 20,
+  "n_custom20_domain_diagnostic": 20,
+  "device": "cuda",
+  "image_backend": [
+    "torchvision_resnet18_imagenet"
+  ],
+  "text_backend": [
+    "sentence_transformers_all-MiniLM-L6-v2"
+  ],
+  "target_source": "dense trajectory artifact if available; otherwise reconstructed_from_stage_summaries",
+  "split_policy": "seed42 random held-out for learnability; Custom-20 domain-heldout metrics reported separately",
+  "custom20_domain_diagnostic": {
+    "per_frame_mae_cm": 6.0069739818573,
+    "random_mean_baseline_mae_cm": 19.128157198429108,
+    "mae_improvement_cm": 13.121183216571808,
+    "trajectory_shape_cosine_similarity": 0.7970438003540039
+  }
+}

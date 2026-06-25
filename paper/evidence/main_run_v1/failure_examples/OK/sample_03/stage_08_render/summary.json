@@ -1,0 +1,15 @@
+{
+  "stage_index": 8,
+  "stage_name": "render",
+  "elapsed_seconds": 0.9335722119999446,
+  "status": "success",
+  "inputs": {
+    "overlay_path": "logs/2026-06-19/main_run_v1/sample_03/sample_03_overlay.mp4"
+  },
+  "outputs": {
+    "final_frame_png": "logs/2026-06-19/main_run_v1/sample_03/sample_03_final_frame.png",
+    "frame_count": 96,
+    "video_produced": true,
+    "video_path": "logs/2026-06-19/main_run_v1/sample_03/sample_03_overlay.mp4"
+  }
+}

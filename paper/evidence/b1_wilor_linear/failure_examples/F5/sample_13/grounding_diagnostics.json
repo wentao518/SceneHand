@@ -1,0 +1,52 @@
+{
+  "sample_id": "sample_13",
+  "instruction": "Pick up the water cup on the desktop.",
+  "payloads": {
+    "plus": {
+      "target": "cup",
+      "bbox": [
+        862,
+        447,
+        970,
+        593
+      ],
+      "_backend": "api"
+    },
+    "max": {
+      "target": "water cup",
+      "bbox": [
+        671,
+        630,
+        760,
+        841
+      ],
+      "_backend": "api"
+    }
+  },
+  "targets": {
+    "plus": "cup",
+    "max": "water cup"
+  },
+  "bbox_plus": [
+    1103.36,
+    321.84,
+    1241.6,
+    426.96
+  ],
+  "bbox_max": [
+    858.88,
+    453.6,
+    972.8,
+    605.52
+  ],
+  "iou": 0.0,
+  "agreement": false,
+  "single_model": false,
+  "final_bbox": [
+    858.88,
+    453.6,
+    972.8,
+    605.52
+  ],
+  "final_source": "qwen3-vl-32b-thinking"
+}

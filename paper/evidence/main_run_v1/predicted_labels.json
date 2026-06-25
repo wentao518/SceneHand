@@ -1,0 +1,283 @@
+{
+  "sample_01": {
+    "sample_id": "sample_01",
+    "predicted_label": "bottle",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_01/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_01/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_01/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_01/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_01/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_01/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_02": {
+    "sample_id": "sample_02",
+    "predicted_label": "orange",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_02/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_02/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_02/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_02/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_02/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_02/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_03": {
+    "sample_id": "sample_03",
+    "predicted_label": "the Mac laptop",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_03/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_03/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_03/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_03/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_03/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_03/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_04": {
+    "sample_id": "sample_04",
+    "predicted_label": "vase",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_04/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_04/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_04/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_04/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_04/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_04/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_05": {
+    "sample_id": "sample_05",
+    "predicted_label": "black magnetic stone",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_05/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_05/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_05/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_05/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_05/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_05/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_06": {
+    "sample_id": "sample_06",
+    "predicted_label": "key",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_06/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_06/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_06/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_06/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_06/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_06/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_07": {
+    "sample_id": "sample_07",
+    "predicted_label": "umbrella",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_07/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_07/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_07/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_07/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_07/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_07/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_08": {
+    "sample_id": "sample_08",
+    "predicted_label": "faucet handle",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_08/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_08/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_08/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_08/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_08/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_08/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_09": {
+    "sample_id": "sample_09",
+    "predicted_label": "teapot",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_09/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_09/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_09/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_09/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_09/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_09/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_10": {
+    "sample_id": "sample_10",
+    "predicted_label": "Coke",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_10/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_10/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_10/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_10/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_10/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_10/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_11": {
+    "sample_id": "sample_11",
+    "predicted_label": null,
+    "source_file": null,
+    "source_field": null,
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_11/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_11/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_11/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_11/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_11/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ],
+    "error": "No cached target label found in checked files."
+  },
+  "sample_12": {
+    "sample_id": "sample_12",
+    "predicted_label": "mouse",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_12/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_12/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_12/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_12/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_12/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_12/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_13": {
+    "sample_id": "sample_13",
+    "predicted_label": "water cup",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_13/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_13/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_13/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_13/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_13/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_13/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_14": {
+    "sample_id": "sample_14",
+    "predicted_label": "electric fan",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_14/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_14/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_14/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_14/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_14/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_14/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_15": {
+    "sample_id": "sample_15",
+    "predicted_label": "headphones",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_15/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_15/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_15/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_15/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_15/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_15/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_16": {
+    "sample_id": "sample_16",
+    "predicted_label": "trash can",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_16/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_16/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_16/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_16/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_16/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_16/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_17": {
+    "sample_id": "sample_17",
+    "predicted_label": "charger",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_17/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_17/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_17/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_17/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_17/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_17/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_18": {
+    "sample_id": "sample_18",
+    "predicted_label": "red whiteboard marker",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_18/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_18/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_18/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_18/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_18/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_18/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_19": {
+    "sample_id": "sample_19",
+    "predicted_label": "cardboard box",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_19/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_19/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_19/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_19/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_19/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_19/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  },
+  "sample_20": {
+    "sample_id": "sample_20",
+    "predicted_label": "clothes hanger",
+    "source_file": "logs/2026-06-19/main_run_v1/sample_20/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/main_run_v1/sample_20/stage_02_grounding/summary.json",
+      "data/samples_v1_canonical/sample_20/m1_diagnostics_api.txt",
+      "/tmp/pengyue_no_backup/sample_20/m1_diagnostics_api.txt",
+      "data/samples_v1_canonical/sample_20/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/sample_20/grounding_diagnostics.json",
+      "/tmp/pengyue_no_backup/m1_voting_summary.md"
+    ]
+  }
+}

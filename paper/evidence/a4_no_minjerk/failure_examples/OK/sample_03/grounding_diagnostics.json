@@ -1,0 +1,52 @@
+{
+  "sample_id": "sample_03",
+  "instruction": "Open the Mac laptop.",
+  "payloads": {
+    "plus": {
+      "target": "laptop",
+      "bbox": [
+        408,
+        256,
+        913,
+        607
+      ],
+      "_backend": "api"
+    },
+    "max": {
+      "target": "Mac laptop",
+      "bbox": [
+        320,
+        358,
+        713,
+        856
+      ],
+      "_backend": "api"
+    }
+  },
+  "targets": {
+    "plus": "laptop",
+    "max": "Mac laptop"
+  },
+  "bbox_plus": [
+    522.24,
+    184.32,
+    1168.64,
+    437.04
+  ],
+  "bbox_max": [
+    409.6,
+    257.76,
+    912.64,
+    616.32
+  ],
+  "iou": 0.2556864091790562,
+  "agreement": false,
+  "single_model": false,
+  "final_bbox": [
+    409.6,
+    257.76,
+    912.64,
+    616.32
+  ],
+  "final_source": "qwen3-vl-32b-thinking"
+}

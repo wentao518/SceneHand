@@ -1,0 +1,72 @@
+{
+  "stage_index": 2,
+  "stage_name": "grounding",
+  "elapsed_seconds": 14.248443941000005,
+  "status": "success",
+  "inputs": {
+    "instruction": "Pick up the trash can.",
+    "refresh_grounding": true
+  },
+  "outputs": {
+    "vlm_raw_target_label": "trash can",
+    "vlm_votes": {
+      "sample_id": "sample_16",
+      "instruction": "Pick up the trash can.",
+      "payloads": {
+        "plus": {
+          "target": "trash can",
+          "bbox": [
+            502,
+            183,
+            637,
+            340
+          ],
+          "_backend": "api"
+        },
+        "max": {
+          "target": "trash can",
+          "bbox": [
+            392,
+            256,
+            496,
+            483
+          ],
+          "_backend": "api"
+        }
+      },
+      "targets": {
+        "plus": "trash can",
+        "max": "trash can"
+      },
+      "bbox_plus": [
+        642.56,
+        131.76,
+        815.36,
+        244.8
+      ],
+      "bbox_max": [
+        501.76,
+        184.32,
+        634.88,
+        347.76
+      ],
+      "iou": 0.0,
+      "agreement": false,
+      "single_model": false,
+      "final_bbox": [
+        501.76,
+        184.32,
+        634.88,
+        347.76
+      ],
+      "final_source": "qwen3-vl-32b-thinking"
+    },
+    "clip_arbitration": null,
+    "final_bbox": [
+      501.76,
+      184.32,
+      634.88,
+      347.76
+    ]
+  }
+}

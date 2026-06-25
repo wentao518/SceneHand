@@ -1,0 +1,23 @@
+{
+  "stage_index": 1,
+  "stage_name": "load",
+  "elapsed_seconds": 0.012980028000129096,
+  "status": "success",
+  "inputs": {
+    "sample_dir": "data/samples_v1_canonical/sample_16"
+  },
+  "outputs": {
+    "sample_id": "sample_16",
+    "instruction": "Pick up the trash can.",
+    "rgb_shape": [
+      720,
+      1280,
+      3
+    ],
+    "depth_shape": [
+      720,
+      1280
+    ],
+    "valid_depth_ratio": 0.9709592013888889
+  }
+}

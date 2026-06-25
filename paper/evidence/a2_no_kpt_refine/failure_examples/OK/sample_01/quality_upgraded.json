@@ -1,0 +1,294 @@
+{
+  "sample_id": "sample_01",
+  "mode": "upgraded",
+  "threshold": 0.45,
+  "instruction": "Grasp the Sprite.",
+  "original_bbox": [
+    476.16,
+    84.96,
+    570.88,
+    337.68
+  ],
+  "final_bbox": [
+    476.16,
+    84.96,
+    570.88,
+    337.68
+  ],
+  "original_wrist_3d": [
+    0.300232470035553,
+    0.012128882110118866,
+    0.5849999785423279
+  ],
+  "final_wrist_3d": [
+    0.300232470035553,
+    0.012128882110118866,
+    0.5849999785423279
+  ],
+  "semantic_before": {
+    "score": 0.6515367503707004,
+    "clip_score": 0.6240517497062683,
+    "color_score": 0.7156684185877088,
+    "color_hint": "green",
+    "reasons": []
+  },
+  "semantic_after": {
+    "score": 0.6515367503707004,
+    "clip_score": 0.6240517497062683,
+    "color_score": 0.7156684185877088,
+    "color_hint": "green",
+    "reasons": []
+  },
+  "wrist_before": {
+    "score": 0.5,
+    "distance_px": 60.59624870000126,
+    "distance_score": 0.5629107328571248,
+    "skin_ratio": 0.0,
+    "skin_score": 0.5,
+    "mediapipe": {
+      "detected": true,
+      "wrist_2d": [
+        1064.8905029296875,
+        355.43896484375
+      ],
+      "handedness": "right"
+    },
+    "reasons": [
+      "MediaPipe/WiLoR wrist distance 60.6px",
+      "skin ratio at WiLoR wrist is 0.000"
+    ]
+  },
+  "wrist_after": {
+    "score": 0.5,
+    "distance_px": 60.59624870000126,
+    "distance_score": 0.5629107328571248,
+    "skin_ratio": 0.0,
+    "skin_score": 0.5,
+    "mediapipe": {
+      "detected": true,
+      "wrist_2d": [
+        1064.8905029296875,
+        355.43896484375
+      ],
+      "handedness": "right"
+    },
+    "reasons": [
+      "MediaPipe/WiLoR wrist distance 60.6px",
+      "skin ratio at WiLoR wrist is 0.000"
+    ]
+  },
+  "wrist_depth_before": {
+    "score": 1.0,
+    "depth_wilor_m": 0.5849999785423279,
+    "depth_observed_m": 0.5789999961853027,
+    "disagreement_cm": 0.5999982357025146,
+    "depth_hole": false,
+    "reasons": []
+  },
+  "wrist_depth_after": {
+    "score": 1.0,
+    "depth_wilor_m": 0.5849999785423279,
+    "depth_observed_m": 0.5789999961853027,
+    "disagreement_cm": 0.5999982357025146,
+    "depth_hole": false,
+    "reasons": []
+  },
+  "wrist_face_check": {
+    "score": 1.0,
+    "wrist_2d": [
+      1113.5115966796875,
+      391.6037902832031
+    ],
+    "colliding_face_bbox": [
+      936,
+      179,
+      1156,
+      399
+    ],
+    "face_count": 1,
+    "reasons": [
+      "face collision rejected: MediaPipe hand confirms the wrist location"
+    ],
+    "overridden_by_hand_detector": true,
+    "hand_detector_distance_px": 60.59624870000126
+  },
+  "trajectory_anchoring": {
+    "type": "trajectory_start_anchoring",
+    "target_wrist_3d": [
+      0.300232470035553,
+      0.012128882110118866,
+      0.5849999785423279
+    ],
+    "original_frame0_wrist_3d": [
+      0.3007983345038011,
+      0.006880415992513667,
+      0.5807889611473316
+    ],
+    "offset_3d": [
+      -0.000565864468248134,
+      0.005248466117605199,
+      0.004211017394996297
+    ],
+    "offset_distance_cm": 0.675272290894843,
+    "target_strategy": "wilor_mesh_vertex_rigid_registration",
+    "alignment_rotation": [
+      [
+        0.9999999999999984,
+        5.326630856714559e-08,
+        -2.3662385014564855e-08
+      ],
+      [
+        -5.326631057866011e-08,
+        0.9999999999999946,
+        -8.935773897864202e-08
+      ],
+      [
+        2.366238017623845e-08,
+        8.935774041419683e-08,
+        0.9999999999999956
+      ]
+    ],
+    "alignment_translation": [
+      -0.0005658551386178712,
+      0.005248534724647421,
+      0.004211032804557147
+    ],
+    "alignment_rotation_deg": 6.156649318399953e-06,
+    "vertex_rmse_before_cm": 0.675273879976795,
+    "vertex_rmse_after_cm": 3.228765294596131e-06,
+    "valid_vertex_count": 778,
+    "accepted": true,
+    "alphas_summary": {
+      "approach_frames_anchored": 39,
+      "decay_frames": 5,
+      "first_unanchored_frame": 44
+    },
+    "applied_vertex_rmse_cm": 4.212666791713578e-06,
+    "mesh_vs_wilor_bbox": {
+      "mesh_bbox_w_h": [
+        231.65509033203125,
+        164.92770385742188
+      ],
+      "wilor_bbox_w_h": [
+        259.0,
+        223.0
+      ],
+      "mesh_to_wilor_ratio": [
+        0.8944211981931709,
+        0.7395861159525645
+      ]
+    },
+    "frame0_wrist_2d": [
+      1113.5116064012345,
+      391.60378341942413
+    ],
+    "target_wrist_2d": [
+      1113.5115966796875,
+      391.6037902832031
+    ],
+    "frame0_wrist_alignment_error_px": 1.1900417585993585e-05
+  },
+  "legacy": {
+    "grounding_geometric": {
+      "score": 1.0,
+      "reasons": [],
+      "object_height_above_table_m": 0.0887417973223282,
+      "object_depth_m": 0.5759999752044678,
+      "bbox_area_ratio": 0.025973999999999997,
+      "component_scores": {
+        "height": 1.0,
+        "depth": 1.0,
+        "area": 1.0
+      }
+    },
+    "hand_object_distance": {
+      "score": 1.0,
+      "distance_m": 0.3923247222273768,
+      "reasons": []
+    },
+    "wilor_self": {
+      "score": 1.0,
+      "reprojection_error_px": 3.5307475994516425e-05,
+      "reasons": []
+    }
+  },
+  "overall": 0.5,
+  "actions": [
+    {
+      "type": "trajectory_start_anchoring",
+      "target_wrist_3d": [
+        0.300232470035553,
+        0.012128882110118866,
+        0.5849999785423279
+      ],
+      "original_frame0_wrist_3d": [
+        0.3007983345038011,
+        0.006880415992513667,
+        0.5807889611473316
+      ],
+      "offset_3d": [
+        -0.000565864468248134,
+        0.005248466117605199,
+        0.004211017394996297
+      ],
+      "offset_distance_cm": 0.675272290894843,
+      "target_strategy": "wilor_mesh_vertex_rigid_registration",
+      "alignment_rotation": [
+        [
+          0.9999999999999984,
+          5.326630856714559e-08,
+          -2.3662385014564855e-08
+        ],
+        [
+          -5.326631057866011e-08,
+          0.9999999999999946,
+          -8.935773897864202e-08
+        ],
+        [
+          2.366238017623845e-08,
+          8.935774041419683e-08,
+          0.9999999999999956
+        ]
+      ],
+      "alignment_translation": [
+        -0.0005658551386178712,
+        0.005248534724647421,
+        0.004211032804557147
+      ],
+      "alignment_rotation_deg": 6.156649318399953e-06,
+      "vertex_rmse_before_cm": 0.675273879976795,
+      "vertex_rmse_after_cm": 3.228765294596131e-06,
+      "valid_vertex_count": 778,
+      "accepted": true,
+      "alphas_summary": {
+        "approach_frames_anchored": 39,
+        "decay_frames": 5,
+        "first_unanchored_frame": 44
+      },
+      "applied_vertex_rmse_cm": 4.212666791713578e-06,
+      "mesh_vs_wilor_bbox": {
+        "mesh_bbox_w_h": [
+          231.65509033203125,
+          164.92770385742188
+        ],
+        "wilor_bbox_w_h": [
+          259.0,
+          223.0
+        ],
+        "mesh_to_wilor_ratio": [
+          0.8944211981931709,
+          0.7395861159525645
+        ]
+      },
+      "frame0_wrist_2d": [
+        1113.5116064012345,
+        391.60378341942413
+      ],
+      "target_wrist_2d": [
+        1113.5115966796875,
+        391.6037902832031
+      ],
+      "frame0_wrist_alignment_error_px": 1.1900417585993585e-05
+    }
+  ]
+}

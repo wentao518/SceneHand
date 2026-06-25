@@ -1,0 +1,52 @@
+{
+  "sample_id": "sample_15",
+  "instruction": "Pick up the headphones.",
+  "payloads": {
+    "plus": {
+      "target": "headphones",
+      "bbox": [
+        684,
+        117,
+        823,
+        259
+      ],
+      "_backend": "api"
+    },
+    "max": {
+      "target": "headphones",
+      "bbox": [
+        532,
+        170,
+        642,
+        363
+      ],
+      "_backend": "api"
+    }
+  },
+  "targets": {
+    "plus": "headphones",
+    "max": "headphones"
+  },
+  "bbox_plus": [
+    875.52,
+    84.24,
+    1053.44,
+    186.48
+  ],
+  "bbox_max": [
+    680.96,
+    122.4,
+    821.76,
+    261.36
+  ],
+  "iou": 0.0,
+  "agreement": false,
+  "single_model": false,
+  "final_bbox": [
+    680.96,
+    122.4,
+    821.76,
+    261.36
+  ],
+  "final_source": "qwen3-vl-32b-thinking"
+}

@@ -1,0 +1,23 @@
+{
+  "stage_index": 1,
+  "stage_name": "load",
+  "elapsed_seconds": 2.3610009779999928,
+  "status": "success",
+  "inputs": {
+    "sample_dir": "data/samples_v1_canonical/sample_03"
+  },
+  "outputs": {
+    "sample_id": "sample_03",
+    "instruction": "Open the Mac laptop.",
+    "rgb_shape": [
+      720,
+      1280,
+      3
+    ],
+    "depth_shape": [
+      720,
+      1280
+    ],
+    "valid_depth_ratio": 0.9365483940972222
+  }
+}

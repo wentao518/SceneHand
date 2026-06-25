@@ -1,0 +1,7 @@
+experiment: a6_no_llm_parse
+seed: 42
+input_dir: data/samples_v1_canonical
+grounding: dual_vlm_with_existing_fallback
+mano_refinement: enabled
+parser: hardcoded_reach_grasp
+trajectory: min_jerk

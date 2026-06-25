@@ -1,0 +1,52 @@
+{
+  "sample_id": "sample_01",
+  "instruction": "Grasp the Sprite.",
+  "payloads": {
+    "plus": {
+      "target": "Sprite",
+      "bbox": [
+        476,
+        82,
+        573,
+        330
+      ],
+      "_backend": "api"
+    },
+    "max": {
+      "target": "bottle",
+      "bbox": [
+        370,
+        117,
+        445,
+        466
+      ],
+      "_backend": "api"
+    }
+  },
+  "targets": {
+    "plus": "Sprite",
+    "max": "bottle"
+  },
+  "bbox_plus": [
+    609.28,
+    59.04,
+    733.44,
+    237.6
+  ],
+  "bbox_max": [
+    473.6,
+    84.24,
+    569.6,
+    335.52
+  ],
+  "iou": 0.0,
+  "agreement": false,
+  "single_model": false,
+  "final_bbox": [
+    473.6,
+    84.24,
+    569.6,
+    335.52
+  ],
+  "final_source": "qwen3-vl-32b-thinking"
+}

@@ -1,0 +1,13 @@
+{
+  "stage_index": 7,
+  "stage_name": "trajectory",
+  "elapsed_seconds": 0.0,
+  "status": "failed",
+  "inputs": {
+    "sample_dir": "data/samples_v1_canonical/sample_16"
+  },
+  "outputs": {
+    "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 1.127629 >= 0.5 m/s",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/wt/pengyue/scripts/run_inference_20.py\", line 1355, in main\n    raise RuntimeError(\"trajectory validation failed: \" + \"; \".join(validation.errors))\nRuntimeError: trajectory validation failed: adjacent velocity delta 1.127629 >= 0.5 m/s\n"
+  }
+}

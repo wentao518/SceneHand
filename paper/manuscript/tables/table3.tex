@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\centering
+\caption{Robot-readiness trade-off on successful trajectories, including a wrist-position RRT* planning baseline. Means are computed over available successful outputs (\method{} core: $n=187$, B1: $n=184$). RRT* planned $129/186$ artifact-complete candidate trajectories; one \method{} success lacked the reconstructed trajectory artifact required by the planner. Lower is better for jerk, maximum acceleration, trajectory length, and penetration proxy; higher is better for reachability and grasp coverage. Dense mesh interpenetration was not retained in the logs, so grasp and penetration are reported as proxies.}
+\label{tab:robot_readiness}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Metric & \method{} core mean & B1 linear mean & RRT* mean & Best \\
+\midrule
+Jerk integral & 2.3817 & 2.0280 & 2.8910 & B1 linear \\
+Max acceleration norm & 0.4679 & 0.5301 & 0.6108 & \method{} core \\
+Trajectory length (m) & 0.5488 & 0.4616 & 0.4998 & B1 linear \\
+Reachability ratio & 0.9060 & 0.9531 & 1.0000 & RRT* \\
+Grasp coverage proxy & 0.5137 & 0.5024 & 0.5078 & \method{} core \\
+Penetration ratio proxy & 0.0448 & 0.0266 & 0.0167 & RRT* \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

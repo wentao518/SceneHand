@@ -1,0 +1,52 @@
+{
+  "sample_id": "sample_16",
+  "instruction": "Pick up the trash can.",
+  "payloads": {
+    "plus": {
+      "target": "trash can",
+      "bbox": [
+        502,
+        183,
+        637,
+        340
+      ],
+      "_backend": "api"
+    },
+    "max": {
+      "target": "trash can",
+      "bbox": [
+        392,
+        256,
+        496,
+        483
+      ],
+      "_backend": "api"
+    }
+  },
+  "targets": {
+    "plus": "trash can",
+    "max": "trash can"
+  },
+  "bbox_plus": [
+    642.56,
+    131.76,
+    815.36,
+    244.8
+  ],
+  "bbox_max": [
+    501.76,
+    184.32,
+    634.88,
+    347.76
+  ],
+  "iou": 0.0,
+  "agreement": false,
+  "single_model": false,
+  "final_bbox": [
+    501.76,
+    184.32,
+    634.88,
+    347.76
+  ],
+  "final_source": "qwen3-vl-32b-thinking"
+}

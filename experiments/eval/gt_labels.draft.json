@@ -1,0 +1,262 @@
+{
+  "sample_01": {
+    "instruction": "Grasp the Sprite.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      474.88,
+      84.24,
+      570.88,
+      336.96
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_02": {
+    "instruction": "Grasp the orange inside the basket.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      643.84,
+      479.52,
+      780.8,
+      572.4
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_03": {
+    "instruction": "Open the Mac laptop.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      409.6,
+      257.76,
+      912.64,
+      616.32
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_04": {
+    "instruction": "Pick up the vase in the middle by the window.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      684.8,
+      428.4,
+      789.76,
+      562.32
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_05": {
+    "instruction": "Grasp the black magnetic stone on the whiteboard.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      736.0,
+      217.44,
+      765.44,
+      242.64
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_06": {
+    "instruction": "Pull out the key inserted in the door handle.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      561.92,
+      466.56,
+      584.96,
+      570.24
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_07": {
+    "instruction": "Pick up the umbrella hanging on the bookshelf.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      328.96,
+      321.84,
+      593.92,
+      717.84
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_08": {
+    "instruction": "Turn on the faucet.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      508.16,
+      541.44,
+      608.0,
+      626.4
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_09": {
+    "instruction": "Pick up the purple clay teapot.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      597.76,
+      398.16,
+      702.72,
+      481.68
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_10": {
+    "instruction": "Pick up the Coke on the refrigerator door.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      771.84,
+      245.52,
+      928.0,
+      321.84
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_11": {
+    "instruction": "Open the door.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      284.16,
+      513.36,
+      469.76,
+      599.76
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_12": {
+    "instruction": "Pick up the mouse on the desktop.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      515.84,
+      519.84,
+      588.8,
+      600.48
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_13": {
+    "instruction": "Pick up the water cup on the desktop.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      858.88,
+      453.6,
+      968.96,
+      602.64
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_14": {
+    "instruction": "Pick up the electric fan.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      437.76,
+      182.88,
+      616.96,
+      451.44
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_15": {
+    "instruction": "Pick up the headphones.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      680.96,
+      122.4,
+      817.92,
+      257.04
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_16": {
+    "instruction": "Pick up the trash can.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      501.76,
+      184.32,
+      634.88,
+      348.48
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_17": {
+    "instruction": "Unplug the charger on the right side of the power strip.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      483.84,
+      306.72,
+      520.96,
+      338.4
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_18": {
+    "instruction": "Pick up the red whiteboard marker.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      741.12,
+      497.52,
+      885.76,
+      572.4
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_19": {
+    "instruction": "Pick up the cardboard box on the right side of the floor.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      432.64,
+      513.36,
+      712.96,
+      718.56
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  },
+  "sample_20": {
+    "instruction": "Grasp the clothes hanger.",
+    "gt_target_label": null,
+    "gt_target_bbox": [
+      364.8,
+      122.4,
+      712.96,
+      349.2
+    ],
+    "scene_type": "needs_human_review",
+    "requires_human_confirmation": true,
+    "notes": "Draft only: target label must be confirmed by human before this becomes gt_labels.json."
+  }
+}

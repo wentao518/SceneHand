@@ -1,0 +1,23 @@
+{
+  "stage_index": 1,
+  "stage_name": "load",
+  "elapsed_seconds": 0.013214641000104166,
+  "status": "success",
+  "inputs": {
+    "sample_dir": "data/samples_v1_canonical/sample_19"
+  },
+  "outputs": {
+    "sample_id": "sample_19",
+    "instruction": "Pick up the cardboard box on the right side of the floor.",
+    "rgb_shape": [
+      720,
+      1280,
+      3
+    ],
+    "depth_shape": [
+      720,
+      1280
+    ],
+    "valid_depth_ratio": 0.9562272135416666
+  }
+}

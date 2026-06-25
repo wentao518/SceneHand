@@ -1,0 +1,124 @@
+{
+  "sample_id": "sample_13",
+  "mode": "upgraded",
+  "threshold": 0.45,
+  "instruction": "Pick up the water cup on the desktop.",
+  "original_bbox": [
+    858.88,
+    454.32,
+    971.52,
+    602.64
+  ],
+  "final_bbox": [
+    858.88,
+    454.32,
+    971.52,
+    602.64
+  ],
+  "original_wrist_3d": [
+    -0.45086270570755005,
+    0.0517977774143219,
+    0.7289999723434448
+  ],
+  "final_wrist_3d": [
+    -0.45086270570755005,
+    0.0517977774143219,
+    0.7289999723434448
+  ],
+  "semantic_before": {
+    "score": 0.6339160203933716,
+    "clip_score": 0.6339160203933716,
+    "color_score": null,
+    "color_hint": null,
+    "reasons": []
+  },
+  "semantic_after": {
+    "score": 0.6339160203933716,
+    "clip_score": 0.6339160203933716,
+    "color_score": null,
+    "color_hint": null,
+    "reasons": []
+  },
+  "wrist_before": {
+    "score": 0.6,
+    "distance_px": null,
+    "distance_score": null,
+    "skin_ratio": 1.0,
+    "skin_score": 0.6,
+    "mediapipe": {
+      "detected": false,
+      "wrist_2d": null,
+      "handedness": null
+    },
+    "reasons": [
+      "MediaPipe did not detect a hand; using skin-only weak signal"
+    ]
+  },
+  "wrist_after": {
+    "score": 0.6,
+    "distance_px": null,
+    "distance_score": null,
+    "skin_ratio": 1.0,
+    "skin_score": 0.6,
+    "mediapipe": {
+      "detected": false,
+      "wrist_2d": null,
+      "handedness": null
+    },
+    "reasons": [
+      "MediaPipe did not detect a hand; using skin-only weak signal"
+    ]
+  },
+  "wrist_depth_before": {
+    "score": 1.0,
+    "depth_wilor_m": 0.7289999723434448,
+    "depth_observed_m": 0.6919999718666077,
+    "disagreement_cm": 3.700000047683716,
+    "depth_hole": false,
+    "reasons": []
+  },
+  "wrist_depth_after": {
+    "score": 1.0,
+    "depth_wilor_m": 0.7289999723434448,
+    "depth_observed_m": 0.6919999718666077,
+    "disagreement_cm": 3.700000047683716,
+    "depth_hole": false,
+    "reasons": []
+  },
+  "wrist_face_check": {
+    "score": 1.0,
+    "wrist_2d": [
+      80.48211669921875,
+      437.46453857421875
+    ],
+    "face_count": 0,
+    "reasons": []
+  },
+  "trajectory_anchoring": null,
+  "legacy": {
+    "grounding_geometric": {
+      "score": 1.0,
+      "reasons": [],
+      "object_height_above_table_m": 0.07919088482277398,
+      "object_depth_m": 0.878000020980835,
+      "bbox_area_ratio": 0.018128,
+      "component_scores": {
+        "height": 1.0,
+        "depth": 1.0,
+        "area": 1.0
+      }
+    },
+    "hand_object_distance": {
+      "score": 1.0,
+      "distance_m": 0.7370815526896052,
+      "reasons": []
+    },
+    "wilor_self": {
+      "score": 1.0,
+      "reprojection_error_px": 1.3700273405049933e-05,
+      "reasons": []
+    }
+  },
+  "overall": 0.6,
+  "actions": []
+}

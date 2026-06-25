@@ -1,0 +1,124 @@
+{
+  "stage_index": 5,
+  "stage_name": "hand",
+  "elapsed_seconds": 0.2488778300003105,
+  "status": "success",
+  "inputs": {
+    "object_center": [
+      0.04065205901861191,
+      0.08760281652212143,
+      0.4950000047683716
+    ]
+  },
+  "outputs": {
+    "wilor_confidence": null,
+    "hand_bbox": [
+      304.0,
+      222.0,
+      544.0,
+      423.0
+    ],
+    "wrist_3d": [
+      -0.21808931231498718,
+      -0.007107631303369999,
+      0.6990000009536743
+    ],
+    "mano_refine": {
+      "optimizer": "differentiable_mano_21_keypoints",
+      "iterations": 180,
+      "best_loss": 1.3711228370666504,
+      "pose_delta_l2": 0.5403139591217041,
+      "translation_delta_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wrist_weight": 4.0,
+      "initial_wrist_error_px": 5.46314811706543
+    },
+    "keypoint_error_before": {
+      "median_px": 9.529064396897526,
+      "mean_px": 10.203756907682683,
+      "p90_px": 16.791559965561504,
+      "wrist_px": 5.463148366878182
+    },
+    "keypoint_error_after": {
+      "median_px": 2.5714799851390646,
+      "mean_px": 4.607956121616969,
+      "p90_px": 8.55098296721974,
+      "wrist_px": 2.340949334076933
+    },
+    "final_wrist_3d": [
+      -0.21730554103851318,
+      -0.007097943685948849,
+      0.7062562108039856
+    ],
+    "wrist_before": {
+      "score": 0.7422222222222222,
+      "distance_px": 5.463148366878182,
+      "distance_score": 1.0,
+      "skin_ratio": 0.7422222222222222,
+      "skin_score": 0.7422222222222222,
+      "mediapipe": {
+        "detected": true,
+        "wrist_2d": [
+          365.3474426269531,
+          361.52508544921875
+        ],
+        "handedness": "left"
+      },
+      "reasons": []
+    },
+    "wrist_after": {
+      "score": 0.96,
+      "distance_px": 2.340949334076933,
+      "distance_score": 1.0,
+      "skin_ratio": 0.96,
+      "skin_score": 0.96,
+      "mediapipe": {
+        "detected": true,
+        "wrist_2d": [
+          365.3474426269531,
+          361.52508544921875
+        ],
+        "handedness": "left"
+      },
+      "reasons": []
+    },
+    "wrist_depth_before": {
+      "score": 1.0,
+      "depth_wilor_m": 0.7062562108039856,
+      "depth_observed_m": 0.6880000233650208,
+      "disagreement_cm": 1.8256187438964844,
+      "depth_hole": false,
+      "reasons": []
+    },
+    "wrist_depth_after": {
+      "score": 1.0,
+      "depth_wilor_m": 0.7062562108039856,
+      "depth_observed_m": 0.6880000233650208,
+      "disagreement_cm": 1.8256187438964844,
+      "depth_hole": false,
+      "reasons": []
+    },
+    "wrist_face_check": {
+      "score": 1.0,
+      "wrist_2d": [
+        364.1703186035156,
+        363.5485534667969
+      ],
+      "colliding_face_bbox": [
+        256,
+        186,
+        816,
+        720
+      ],
+      "face_count": 2,
+      "reasons": [
+        "face collision rejected: MediaPipe hand confirms the wrist location"
+      ],
+      "overridden_by_hand_detector": true,
+      "hand_detector_distance_px": 2.340949334076933
+    }
+  }
+}

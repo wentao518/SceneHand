@@ -1,0 +1,23 @@
+{
+  "stage_index": 3,
+  "stage_name": "segmentation",
+  "elapsed_seconds": 0.14496675200007303,
+  "status": "success",
+  "inputs": {
+    "bbox": [
+      409.6,
+      259.2,
+      911.36,
+      615.6
+    ]
+  },
+  "outputs": {
+    "mask_npy": "logs/2026-06-19/a2_no_kpt_refine/sample_03/stage_03_segmentation/mask.npy",
+    "mask_png": "logs/2026-06-19/a2_no_kpt_refine/sample_03/stage_03_segmentation/mask.png",
+    "mask_shape": [
+      720,
+      1280
+    ],
+    "mask_area_ratio": 0.10316297743055555
+  }
+}

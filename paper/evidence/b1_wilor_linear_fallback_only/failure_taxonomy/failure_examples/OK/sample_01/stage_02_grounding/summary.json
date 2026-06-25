@@ -1,0 +1,57 @@
+{
+  "stage_index": 2,
+  "stage_name": "grounding",
+  "elapsed_seconds": 11.984691484999985,
+  "status": "success",
+  "inputs": {
+    "instruction": "Grasp the Sprite.",
+    "refresh_grounding": true
+  },
+  "outputs": {
+    "vlm_raw_target_label": "Sprite",
+    "vlm_votes": {
+      "sample_id": "sample_01",
+      "instruction": "Grasp the Sprite.",
+      "payloads": {
+        "plus": {
+          "target": "Sprite",
+          "bbox": [
+            224.83010864257812,
+            234.9179229736328,
+            334.6891784667969,
+            645.0615234375
+          ],
+          "score": 0.3952484726905823
+        },
+        "max": null
+      },
+      "targets": {
+        "plus": "Sprite"
+      },
+      "bbox_plus": [
+        287.7825390625,
+        169.14090454101563,
+        428.4021484375,
+        464.444296875
+      ],
+      "bbox_max": null,
+      "iou": null,
+      "agreement": null,
+      "single_model": true,
+      "final_bbox": [
+        287.7825390625,
+        169.14090454101563,
+        428.4021484375,
+        464.444296875
+      ],
+      "final_source": "IDEA-Research/grounding-dino-base"
+    },
+    "clip_arbitration": null,
+    "final_bbox": [
+      287.7825390625,
+      169.14090454101563,
+      428.4021484375,
+      464.444296875
+    ]
+  }
+}

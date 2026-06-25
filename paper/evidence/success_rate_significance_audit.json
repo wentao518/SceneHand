@@ -1,0 +1,23 @@
+{
+  "test": "exact two-sided binomial sign test on discordant paired success outcomes",
+  "rows": [
+    {
+      "dataset": "Custom-20",
+      "n_pairs": 20,
+      "both_success": 17,
+      "both_fail": 0,
+      "scenehand_only_success": 3,
+      "b1_only_success": 0,
+      "exact_two_sided_p": 0.25
+    },
+    {
+      "dataset": "HO-3D-180",
+      "n_pairs": 180,
+      "both_success": 157,
+      "both_fail": 5,
+      "scenehand_only_success": 8,
+      "b1_only_success": 10,
+      "exact_two_sided_p": 0.8145294189453125
+    }
+  ]
+}

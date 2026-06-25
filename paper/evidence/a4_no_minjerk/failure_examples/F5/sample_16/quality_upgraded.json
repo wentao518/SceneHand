@@ -1,0 +1,187 @@
+{
+  "sample_id": "sample_16",
+  "mode": "upgraded",
+  "threshold": 0.45,
+  "instruction": "Pick up the trash can.",
+  "original_bbox": [
+    501.76,
+    184.32,
+    633.6,
+    345.6
+  ],
+  "final_bbox": [
+    501.76,
+    184.32,
+    633.6,
+    345.6
+  ],
+  "original_wrist_3d": [
+    0.07831977307796478,
+    0.1478981226682663,
+    0.4690000116825104
+  ],
+  "final_wrist_3d": [
+    0.07945622503757477,
+    0.1534617394208908,
+    0.4766281843185425
+  ],
+  "semantic_before": {
+    "score": 0.6437251567840576,
+    "clip_score": 0.6437251567840576,
+    "color_score": null,
+    "color_hint": null,
+    "reasons": []
+  },
+  "semantic_after": {
+    "score": 0.6437251567840576,
+    "clip_score": 0.6437251567840576,
+    "color_score": null,
+    "color_hint": null,
+    "reasons": []
+  },
+  "wrist_before": {
+    "score": 1.0,
+    "distance_px": 5.594661775860756,
+    "distance_score": 1.0,
+    "skin_ratio": 1.0,
+    "skin_score": 1.0,
+    "mediapipe": {
+      "detected": true,
+      "wrist_2d": [
+        795.3055419921875,
+        665.269287109375
+      ],
+      "handedness": "left"
+    },
+    "reasons": []
+  },
+  "wrist_after": {
+    "score": 1.0,
+    "distance_px": 2.0942175755863586,
+    "distance_score": 1.0,
+    "skin_ratio": 1.0,
+    "skin_score": 1.0,
+    "mediapipe": {
+      "detected": true,
+      "wrist_2d": [
+        795.3055419921875,
+        665.269287109375
+      ],
+      "handedness": "left"
+    },
+    "reasons": []
+  },
+  "wrist_depth_before": {
+    "score": 1.0,
+    "depth_wilor_m": 0.4766281843185425,
+    "depth_observed_m": 0.42899999022483826,
+    "disagreement_cm": 4.762819409370422,
+    "depth_hole": false,
+    "reasons": []
+  },
+  "wrist_depth_after": {
+    "score": 1.0,
+    "depth_wilor_m": 0.4766281843185425,
+    "depth_observed_m": 0.42899999022483826,
+    "disagreement_cm": 4.762819409370422,
+    "depth_hole": false,
+    "reasons": []
+  },
+  "wrist_face_check": {
+    "score": 1.0,
+    "wrist_2d": [
+      797.2061767578125,
+      666.148681640625
+    ],
+    "face_count": 0,
+    "reasons": []
+  },
+  "trajectory_anchoring": null,
+  "legacy": {
+    "grounding_geometric": {
+      "score": 1.0,
+      "reasons": [],
+      "object_height_above_table_m": 0.17219392899229707,
+      "object_depth_m": 1.8680000305175781,
+      "bbox_area_ratio": 0.02307200000000001,
+      "component_scores": {
+        "height": 1.0,
+        "depth": 1.0,
+        "area": 1.0
+      }
+    },
+    "hand_object_distance": {
+      "score": 1.0,
+      "distance_m": 1.464550030496566,
+      "reasons": []
+    },
+    "wilor_self": {
+      "score": 1.0,
+      "reprojection_error_px": 2.6051859195277186e-05,
+      "reasons": []
+    }
+  },
+  "overall": 0.6437251567840576,
+  "actions": [
+    {
+      "type": "full_hand_keypoint_refinement",
+      "trigger_score": 1.0,
+      "accepted": true,
+      "original_wrist_3d": [
+        0.07831977307796478,
+        0.1478981226682663,
+        0.4690000116825104
+      ],
+      "candidate_wrist_3d": [
+        0.07945622503757477,
+        0.1534617394208908,
+        0.4766281843185425
+      ],
+      "keypoint_error_before": {
+        "median_px": 25.168136205005865,
+        "mean_px": 25.572082793102417,
+        "p90_px": 35.096666870543665,
+        "wrist_px": 5.594661775860756
+      },
+      "keypoint_error_after": {
+        "median_px": 2.1974403186865215,
+        "mean_px": 5.460059547348124,
+        "p90_px": 13.741474121438404,
+        "wrist_px": 2.0942175755863586
+      },
+      "objective_before": 33.94230292264178,
+      "objective_after": 5.632808849046123,
+      "wrist_preserved": true,
+      "optimizer": {
+        "optimizer": "differentiable_mano_21_keypoints",
+        "iterations": 180,
+        "best_loss": 2.5091190338134766,
+        "pose_delta_l2": 0.630199670791626,
+        "translation_delta_cm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wrist_weight": 4.0,
+        "initial_wrist_error_px": 5.594661712646484
+      },
+      "candidate_quality": {
+        "score": 1.0,
+        "distance_px": 2.0942175755863586,
+        "distance_score": 1.0,
+        "skin_ratio": 1.0,
+        "skin_score": 1.0,
+        "mediapipe": {
+          "detected": true,
+          "wrist_2d": [
+            795.3055419921875,
+            665.269287109375
+          ],
+          "handedness": "left"
+        },
+        "reasons": []
+      },
+      "acceptance_basis": "full_21_keypoint_reprojection"
+    }
+  ]
+}

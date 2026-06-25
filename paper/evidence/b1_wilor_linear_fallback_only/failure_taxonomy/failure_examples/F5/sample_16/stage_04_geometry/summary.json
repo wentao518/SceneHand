@@ -1,0 +1,22 @@
+{
+  "stage_index": 4,
+  "stage_name": "geometry",
+  "elapsed_seconds": 0.31449489900023764,
+  "status": "success",
+  "inputs": {
+    "bbox": [
+      499.8361328125,
+      183.38860107421874,
+      640.0266015625,
+      348.56876953125
+    ]
+  },
+  "outputs": {
+    "object_center": [
+      -0.16787409782409668,
+      -0.23101048171520233,
+      1.8680000305175781
+    ],
+    "table_plane": "PlaneEstimate(coefficients=array([    0.22677,    -0.65461,    -0.72116,      1.4051], dtype=float32), inlier_count=82607, normal=array([    0.22677,    -0.65461,    -0.72116], dtype=float32), optical_axis_angle_deg=136.14992985985023)"
+  }
+}

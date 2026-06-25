@@ -1,0 +1,15 @@
+{
+  "stage_index": 8,
+  "stage_name": "render",
+  "elapsed_seconds": 0.8392063309997866,
+  "status": "success",
+  "inputs": {
+    "overlay_path": "logs/2026-06-19/b1_wilor_linear/sample_01/sample_01_overlay.mp4"
+  },
+  "outputs": {
+    "final_frame_png": "logs/2026-06-19/b1_wilor_linear/sample_01/sample_01_final_frame.png",
+    "frame_count": 96,
+    "video_produced": true,
+    "video_path": "logs/2026-06-19/b1_wilor_linear/sample_01/sample_01_overlay.mp4"
+  }
+}

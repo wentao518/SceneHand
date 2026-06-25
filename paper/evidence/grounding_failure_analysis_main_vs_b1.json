@@ -1,0 +1,3276 @@
+{
+  "analysis_name": "main_f1_grounding_failures_vs_b1_repaired_grounding",
+  "main_logs_root": "logs/2026-06-23/ho3d180_main",
+  "b1_logs_root": "logs/2026-06-23/ho3d180_b1_wilor_linear",
+  "sample_count": 69,
+  "requested_counts": {
+    "plus_vlm_bbox_but_schema_validation_failed": 0,
+    "plus_vlm_wrong_target_clip_lt_0_6_and_max_not_triggered": 0,
+    "both_vlm_failed_local_fallback_not_enabled": 0,
+    "local_fallback_enabled_but_groundingdino_failed": 69,
+    "observed_local_cache_only_failure_no_vlm_payloads": 69
+  },
+  "b1_comparison_summary": {
+    "b1_final_source_counts": {
+      "qwen3-vl-32b-thinking": 69
+    },
+    "b1_agreement_counts": {
+      "False": 69
+    },
+    "b1_downstream_status_counts_on_same_samples": {
+      "success": 68,
+      "failed": 1
+    },
+    "b1_valid_final_bbox_count": 69
+  },
+  "interpretation": [
+    "The 69 main F1 records do not contain plus/max VLM raw payloads; they are cache-consumption failures from local GroundingDINO cache entries.",
+    "All 69 main failures share the local-cache error no local grounding for potted meat can; therefore VLM schema-validation and CLIP-target categories are not observable from main diagnostics and count as zero, not as evidence of VLM behavior.",
+    "B1 succeeded at grounding on these same 69 samples because its cache was repaired by --refresh-grounding with API dual VLM calls. The strong/max VLM produced a valid final_bbox for all 69."
+  ],
+  "samples": [
+    {
+      "sample_id": "sample_091",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_091/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_091/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          209.28,
+          144.48,
+          293.12,
+          203.04
+        ],
+        "bbox_max": [
+          325.76,
+          298.56,
+          449.92,
+          429.6
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          325.76,
+          298.56,
+          449.92,
+          429.6
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_092",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_092/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_092/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          241.92,
+          121.92,
+          317.44,
+          166.56
+        ],
+        "bbox_max": [
+          372.48,
+          254.88,
+          492.8,
+          348.0
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          372.48,
+          254.88,
+          492.8,
+          348.0
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_093",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_093/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_093/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          252.16,
+          103.2,
+          334.08,
+          170.88
+        ],
+        "bbox_max": [
+          384.0,
+          217.92,
+          519.68,
+          356.64
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          384.0,
+          217.92,
+          519.68,
+          356.64
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_095",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_095/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_095/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          254.08,
+          85.44,
+          327.68,
+          169.92
+        ],
+        "bbox_max": [
+          394.88,
+          172.8,
+          512.0,
+          354.24
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          394.88,
+          172.8,
+          512.0,
+          354.24
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_096",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_096/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_096/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          228.48,
+          95.04,
+          304.64,
+          152.16
+        ],
+        "bbox_max": [
+          355.84,
+          194.88,
+          476.8,
+          314.88
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          355.84,
+          194.88,
+          476.8,
+          314.88
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_097",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_097/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_097/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          220.8,
+          106.08,
+          318.72,
+          155.52
+        ],
+        "bbox_max": [
+          343.68,
+          220.8,
+          498.56,
+          324.0
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          343.68,
+          220.8,
+          498.56,
+          324.0
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_098",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_098/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_098/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          241.92,
+          97.92,
+          295.04,
+          180.0
+        ],
+        "bbox_max": [
+          373.76,
+          202.08,
+          458.88,
+          374.88
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          373.76,
+          202.08,
+          458.88,
+          374.88
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_099",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_099/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_099/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          207.36,
+          156.0,
+          292.48,
+          214.08
+        ],
+        "bbox_max": [
+          323.84,
+          324.96,
+          455.68,
+          444.96
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          323.84,
+          324.96,
+          455.68,
+          444.96
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_100",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_100/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_100/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          208.0,
+          155.52,
+          291.84,
+          214.56
+        ],
+        "bbox_max": [
+          323.84,
+          324.96,
+          454.4,
+          444.96
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          323.84,
+          324.96,
+          454.4,
+          444.96
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_101",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_101/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_101/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          230.4,
+          109.44,
+          310.4,
+          169.92
+        ],
+        "bbox_max": [
+          356.48,
+          192.96,
+          480.64,
+          353.76
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          356.48,
+          192.96,
+          480.64,
+          353.76
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_102",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_102/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_102/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          235.52,
+          105.12,
+          300.8,
+          160.8
+        ],
+        "bbox_max": [
+          368.0,
+          218.88,
+          471.68,
+          332.64
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          368.0,
+          218.88,
+          471.68,
+          332.64
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_103",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_103/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_103/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          228.48,
+          100.8,
+          318.72,
+          161.28
+        ],
+        "bbox_max": [
+          379.52,
+          208.8,
+          496.64,
+          329.76
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          379.52,
+          208.8,
+          496.64,
+          329.76
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_104",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_104/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_104/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          209.92,
+          79.2,
+          318.08,
+          168.0
+        ],
+        "bbox_max": [
+          327.68,
+          166.56,
+          496.0,
+          348.0
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          327.68,
+          166.56,
+          496.0,
+          348.0
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_105",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_105/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_105/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          145.92,
+          104.16,
+          184.96,
+          151.2
+        ],
+        "bbox_max": [
+          230.4,
+          217.92,
+          286.72,
+          314.88
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          230.4,
+          217.92,
+          286.72,
+          314.88
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_106",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_106/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_106/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          72.96,
+          81.6,
+          137.6,
+          121.44
+        ],
+        "bbox_max": [
+          113.92,
+          172.8,
+          215.68,
+          255.36
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          113.92,
+          172.8,
+          215.68,
+          255.36
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_107",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_107/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_107/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          81.92,
+          75.36,
+          147.2,
+          118.08
+        ],
+        "bbox_max": [
+          123.52,
+          159.84,
+          234.88,
+          240.0
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          123.52,
+          159.84,
+          234.88,
+          240.0
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_108",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_108/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_108/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          55.68,
+          81.12,
+          131.2,
+          131.52
+        ],
+        "bbox_max": [
+          86.4,
+          165.6,
+          204.8,
+          276.96
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          86.4,
+          165.6,
+          204.8,
+          276.96
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_109",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_109/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_109/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          83.2,
+          75.84,
+          145.28,
+          121.92
+        ],
+        "bbox_max": [
+          116.48,
+          159.84,
+          208.0,
+          252.96
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          116.48,
+          159.84,
+          208.0,
+          252.96
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_110",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_110/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_110/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          92.8,
+          70.08,
+          158.08,
+          107.04
+        ],
+        "bbox_max": [
+          146.56,
+          144.96,
+          245.76,
+          222.72
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          146.56,
+          144.96,
+          245.76,
+          222.72
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_111",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_111/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_111/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          80.0,
+          64.32,
+          133.12,
+          100.8
+        ],
+        "bbox_max": [
+          119.68,
+          130.56,
+          208.0,
+          212.64
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          119.68,
+          130.56,
+          208.0,
+          212.64
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_112",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_112/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_112/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          96.0,
+          88.32,
+          161.92,
+          129.6
+        ],
+        "bbox_max": [
+          150.4,
+          183.84,
+          252.8,
+          269.76
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          150.4,
+          183.84,
+          252.8,
+          269.76
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_113",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_113/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_113/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          126.72,
+          104.16,
+          185.6,
+          146.4
+        ],
+        "bbox_max": [
+          200.96,
+          216.96,
+          286.72,
+          309.6
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          200.96,
+          216.96,
+          286.72,
+          309.6
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_114",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_114/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_114/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          126.08,
+          103.68,
+          190.72,
+          146.4
+        ],
+        "bbox_max": [
+          201.6,
+          217.92,
+          285.44,
+          309.6
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          201.6,
+          217.92,
+          285.44,
+          309.6
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_115",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_115/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_115/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          120.96,
+          70.56,
+          169.6,
+          123.84
+        ],
+        "bbox_max": [
+          189.44,
+          145.92,
+          268.8,
+          260.64
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          189.44,
+          145.92,
+          268.8,
+          260.64
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_116",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_116/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_116/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          113.92,
+          79.2,
+          190.72,
+          116.64
+        ],
+        "bbox_max": [
+          176.0,
+          166.56,
+          295.68,
+          241.92
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          176.0,
+          166.56,
+          295.68,
+          241.92
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_117",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_117/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_117/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          90.88,
+          76.8,
+          161.92,
+          115.2
+        ],
+        "bbox_max": [
+          144.0,
+          161.76,
+          257.92,
+          240.96
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          144.0,
+          161.76,
+          257.92,
+          240.96
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_118",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_118/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_118/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          86.4,
+          67.2,
+          144.64,
+          118.56
+        ],
+        "bbox_max": [
+          128.0,
+          139.2,
+          224.0,
+          247.2
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          128.0,
+          139.2,
+          224.0,
+          247.2
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_119",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_119/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_119/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          179.2,
+          180.0,
+          275.84,
+          230.4
+        ],
+        "bbox_max": [
+          276.48,
+          375.84,
+          429.44,
+          478.56
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          276.48,
+          375.84,
+          429.44,
+          478.56
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_120",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_120/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_120/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          172.8,
+          138.72,
+          285.44,
+          187.68
+        ],
+        "bbox_max": [
+          266.88,
+          288.96,
+          444.8,
+          387.84
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          266.88,
+          288.96,
+          444.8,
+          387.84
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_121",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_121/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_121/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          92.8,
+          120.0,
+          212.48,
+          197.76
+        ],
+        "bbox_max": [
+          144.0,
+          249.6,
+          330.88,
+          410.88
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          144.0,
+          249.6,
+          330.88,
+          410.88
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_122",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_122/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_122/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          55.68,
+          97.92,
+          201.6,
+          199.68
+        ],
+        "bbox_max": [
+          87.68,
+          204.96,
+          312.96,
+          413.76
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          87.68,
+          204.96,
+          312.96,
+          413.76
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_123",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_123/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_123/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          108.8,
+          103.2,
+          245.76,
+          185.28
+        ],
+        "bbox_max": [
+          170.88,
+          217.92,
+          377.6,
+          385.92
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          170.88,
+          217.92,
+          377.6,
+          385.92
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_124",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_124/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_124/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          118.4,
+          92.16,
+          243.2,
+          184.32
+        ],
+        "bbox_max": [
+          187.52,
+          188.64,
+          378.88,
+          380.64
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          187.52,
+          188.64,
+          378.88,
+          380.64
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_125",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_125/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_125/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          81.92,
+          81.6,
+          204.8,
+          184.8
+        ],
+        "bbox_max": [
+          125.44,
+          170.88,
+          320.0,
+          381.6
+        ],
+        "iou": 0.02101203692883022,
+        "agreement": false,
+        "final_bbox": [
+          125.44,
+          170.88,
+          320.0,
+          381.6
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_126",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_126/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_126/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          118.4,
+          131.04,
+          227.84,
+          206.4
+        ],
+        "bbox_max": [
+          186.88,
+          270.72,
+          353.92,
+          432.96
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          186.88,
+          270.72,
+          353.92,
+          432.96
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_127",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_127/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_127/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          160.0,
+          179.52,
+          247.04,
+          230.4
+        ],
+        "bbox_max": [
+          251.52,
+          374.88,
+          384.64,
+          478.56
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          251.52,
+          374.88,
+          384.64,
+          478.56
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_128",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_128/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_128/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          160.0,
+          179.52,
+          247.04,
+          230.4
+        ],
+        "bbox_max": [
+          251.52,
+          374.88,
+          382.72,
+          478.56
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          251.52,
+          374.88,
+          382.72,
+          478.56
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_129",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_129/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_129/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          160.0,
+          178.08,
+          245.76,
+          230.4
+        ],
+        "bbox_max": [
+          252.8,
+          374.88,
+          384.0,
+          478.56
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          252.8,
+          374.88,
+          384.0,
+          478.56
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_130",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_130/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_130/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          126.08,
+          115.2,
+          254.72,
+          180.0
+        ],
+        "bbox_max": [
+          195.84,
+          240.0,
+          394.88,
+          372.96
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          195.84,
+          240.0,
+          394.88,
+          372.96
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_131",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_131/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_131/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          124.16,
+          107.04,
+          224.0,
+          196.8
+        ],
+        "bbox_max": [
+          193.92,
+          224.64,
+          348.8,
+          410.88
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          193.92,
+          224.64,
+          348.8,
+          410.88
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_132",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_132/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_132/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          92.8,
+          102.24,
+          204.8,
+          197.76
+        ],
+        "bbox_max": [
+          144.0,
+          213.6,
+          320.0,
+          411.36
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          144.0,
+          213.6,
+          320.0,
+          411.36
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_133",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_133/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_133/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          188.16,
+          168.0,
+          267.52,
+          228.48
+        ],
+        "bbox_max": [
+          293.76,
+          350.88,
+          417.92,
+          476.64
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          293.76,
+          350.88,
+          417.92,
+          476.64
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_134",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_134/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_134/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          133.12,
+          112.8,
+          218.24,
+          176.16
+        ],
+        "bbox_max": [
+          209.92,
+          236.64,
+          340.48,
+          364.8
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          209.92,
+          236.64,
+          340.48,
+          364.8
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_135",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_135/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_135/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          158.72,
+          113.76,
+          229.76,
+          180.48
+        ],
+        "bbox_max": [
+          252.8,
+          236.64,
+          362.88,
+          372.96
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          252.8,
+          236.64,
+          362.88,
+          372.96
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_136",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_136/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_136/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          160.0,
+          118.56,
+          222.72,
+          180.48
+        ],
+        "bbox_max": [
+          250.88,
+          246.72,
+          348.8,
+          374.88
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          250.88,
+          246.72,
+          348.8,
+          374.88
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_137",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_137/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_137/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          163.84,
+          119.04,
+          222.08,
+          177.6
+        ],
+        "bbox_max": [
+          258.56,
+          252.96,
+          343.68,
+          372.96
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          258.56,
+          252.96,
+          343.68,
+          372.96
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_138",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_138/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_138/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          165.12,
+          102.72,
+          240.64,
+          167.52
+        ],
+        "bbox_max": [
+          258.56,
+          213.6,
+          375.68,
+          346.56
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          258.56,
+          213.6,
+          375.68,
+          346.56
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_139",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_139/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_139/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          167.04,
+          110.4,
+          248.96,
+          165.6
+        ],
+        "bbox_max": [
+          261.76,
+          226.56,
+          390.4,
+          353.76
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          261.76,
+          226.56,
+          390.4,
+          353.76
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_140",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_140/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_140/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          179.2,
+          118.56,
+          236.16,
+          187.68
+        ],
+        "bbox_max": [
+          283.52,
+          248.64,
+          368.64,
+          387.84
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          283.52,
+          248.64,
+          368.64,
+          387.84
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_141",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_141/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_141/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "the potted meat can"
+        },
+        "bbox_plus": [
+          190.72,
+          166.56,
+          267.52,
+          225.6
+        ],
+        "bbox_max": [
+          298.88,
+          353.76,
+          416.0,
+          471.84
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          298.88,
+          353.76,
+          416.0,
+          471.84
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_142",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_142/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_142/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          190.08,
+          167.04,
+          267.52,
+          225.6
+        ],
+        "bbox_max": [
+          297.6,
+          351.84,
+          414.72,
+          472.8
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          297.6,
+          351.84,
+          414.72,
+          472.8
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_143",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_143/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_143/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          182.4,
+          145.92,
+          260.48,
+          211.68
+        ],
+        "bbox_max": [
+          284.8,
+          305.76,
+          405.76,
+          441.6
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          284.8,
+          305.76,
+          405.76,
+          441.6
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_144",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_144/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_144/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          169.6,
+          128.16,
+          261.12,
+          172.32
+        ],
+        "bbox_max": [
+          265.6,
+          266.88,
+          408.96,
+          358.56
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          265.6,
+          266.88,
+          408.96,
+          358.56
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_145",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_145/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_145/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          170.88,
+          115.68,
+          252.8,
+          172.8
+        ],
+        "bbox_max": [
+          268.8,
+          240.96,
+          390.4,
+          368.64
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          268.8,
+          240.96,
+          390.4,
+          368.64
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_146",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_146/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_146/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          170.88,
+          110.88,
+          248.96,
+          174.72
+        ],
+        "bbox_max": [
+          272.0,
+          235.68,
+          387.84,
+          360.96
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          272.0,
+          235.68,
+          387.84,
+          360.96
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_147",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_147/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_147/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          201.6,
+          155.52,
+          281.6,
+          226.08
+        ],
+        "bbox_max": [
+          315.52,
+          324.96,
+          442.88,
+          472.8
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          315.52,
+          324.96,
+          442.88,
+          472.8
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_148",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_148/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_148/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          229.12,
+          94.56,
+          298.88,
+          152.64
+        ],
+        "bbox_max": [
+          356.48,
+          198.72,
+          469.76,
+          318.72
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          356.48,
+          198.72,
+          469.76,
+          318.72
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_149",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_149/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_149/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          230.4,
+          104.64,
+          325.76,
+          156.96
+        ],
+        "bbox_max": [
+          426.88,
+          217.92,
+          506.88,
+          317.76
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          426.88,
+          217.92,
+          506.88,
+          317.76
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_150",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_150/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_150/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          257.28,
+          102.24,
+          330.88,
+          158.4
+        ],
+        "bbox_max": [
+          398.72,
+          214.56,
+          510.72,
+          328.8
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          398.72,
+          214.56,
+          510.72,
+          328.8
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_151",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_151/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_151/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          238.08,
+          102.72,
+          325.12,
+          162.72
+        ],
+        "bbox_max": [
+          375.68,
+          212.64,
+          520.96,
+          338.88
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          375.68,
+          212.64,
+          520.96,
+          338.88
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_152",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_152/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_152/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          217.6,
+          87.36,
+          321.28,
+          161.76
+        ],
+        "bbox_max": [
+          343.68,
+          180.96,
+          500.48,
+          336.0
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          343.68,
+          180.96,
+          500.48,
+          336.0
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_153",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_153/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_153/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          228.48,
+          93.12,
+          321.28,
+          159.36
+        ],
+        "bbox_max": [
+          355.84,
+          192.96,
+          490.88,
+          332.64
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          355.84,
+          192.96,
+          490.88,
+          332.64
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_154",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_154/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_154/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          236.8,
+          121.92,
+          333.44,
+          176.64
+        ],
+        "bbox_max": [
+          368.0,
+          252.0,
+          519.68,
+          363.84
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          368.0,
+          252.0,
+          519.68,
+          363.84
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_155",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_155/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_155/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          228.48,
+          151.68,
+          286.72,
+          226.56
+        ],
+        "bbox_max": [
+          355.84,
+          318.72,
+          444.8,
+          472.8
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          355.84,
+          318.72,
+          444.8,
+          472.8
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_156",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_156/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_156/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          228.48,
+          151.68,
+          286.72,
+          226.56
+        ],
+        "bbox_max": [
+          355.84,
+          315.84,
+          448.0,
+          472.8
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          355.84,
+          315.84,
+          448.0,
+          472.8
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_157",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_157/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_157/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          213.76,
+          156.0,
+          267.52,
+          218.88
+        ],
+        "bbox_max": [
+          330.88,
+          356.64,
+          417.92,
+          456.0
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          330.88,
+          356.64,
+          417.92,
+          456.0
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_158",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_158/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_158/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          190.72,
+          102.72,
+          283.52,
+          172.8
+        ],
+        "bbox_max": [
+          298.88,
+          212.64,
+          442.88,
+          358.56
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          298.88,
+          212.64,
+          442.88,
+          358.56
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_159",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_159/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_159/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          240.0,
+          102.72,
+          331.52,
+          172.8
+        ],
+        "bbox_max": [
+          375.68,
+          213.6,
+          519.68,
+          358.56
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          375.68,
+          213.6,
+          519.68,
+          358.56
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "success",
+        "downstream_failed_stage": null,
+        "downstream_error": null
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    },
+    {
+      "sample_id": "sample_160",
+      "instruction": "Grasp the potted meat can.",
+      "main": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_main/sample_160/grounding_diagnostics.json",
+        "has_payloads": false,
+        "has_plus_payload": false,
+        "has_max_payload": false,
+        "bbox_plus": null,
+        "bbox_max": null,
+        "final_bbox": null,
+        "error": "RuntimeError: no local grounding for 'potted meat can'",
+        "classification": "local_fallback_enabled_but_groundingdino_failed"
+      },
+      "b1": {
+        "diagnostics_path": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_160/grounding_diagnostics.json",
+        "targets": {
+          "plus": "potted meat can",
+          "max": "potted meat can"
+        },
+        "bbox_plus": [
+          245.76,
+          94.56,
+          345.6,
+          168.96
+        ],
+        "bbox_max": [
+          176.0,
+          124.8,
+          195.2,
+          168.0
+        ],
+        "iou": 0.0,
+        "agreement": false,
+        "final_bbox": [
+          176.0,
+          124.8,
+          195.2,
+          168.0
+        ],
+        "final_source": "qwen3-vl-32b-thinking",
+        "downstream_status": "failed",
+        "downstream_failed_stage": "trajectory",
+        "downstream_error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.837721 >= 0.5 m/s"
+      },
+      "why_b1_succeeded_grounding": "B1 diagnostics were regenerated with API dual VLM grounding for this subset; both plus and max returned valid schema-normalized boxes, and the pipeline selected the max/strong-model box when they disagreed."
+    }
+  ]
+}

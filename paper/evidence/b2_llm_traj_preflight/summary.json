@@ -1,0 +1,17 @@
+{
+  "experiment": "b2_llm_traj",
+  "sample_count": 5,
+  "success_count": 0,
+  "failure_distribution": {
+    "F7": 5
+  },
+  "api_cost_estimate": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "estimated_usd": 0.0,
+    "input_price_per_1m_usd": 5.0,
+    "output_price_per_1m_usd": 15.0
+  },
+  "mean_inference_time_seconds": 10.923735179599316
+}

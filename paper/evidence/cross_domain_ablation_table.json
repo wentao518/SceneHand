@@ -1,0 +1,125 @@
+{
+  "analysis_name": "cross_domain_paired_ablation_table",
+  "custom20_logs_date": "2026-06-25",
+  "ho3d180_logs_date": "2026-06-23",
+  "cache_policy": "Each dataset uses one shared valid grounding cache across all five variants.",
+  "custom20_cache_source": "logs/2026-06-19/main_run_v1/sample_*/grounding_diagnostics.json plus sample_11 from logs/2026-06-19/main_run_v1_fallback_only because the original VLM bbox failed schema validation; copied into logs/2026-06-25/custom20_*/ before running.",
+  "ho3d180_cache_source": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_*/grounding_diagnostics.json",
+  "rows": [
+    {
+      "variant": "B1 baseline",
+      "custom20": {
+        "experiment": "custom20_b1_baseline",
+        "success": "17/20",
+        "success_count": 17,
+        "sample_count": 20,
+        "f5": 3,
+        "mean_velocity_delta_mps": 0.33773688305362715,
+        "mean_keypoint_error_before_px": null,
+        "mean_keypoint_error_after_px": null
+      },
+      "ho3d180": {
+        "experiment": "ho3d180_b1_wilor_linear",
+        "success": "167/180",
+        "success_count": 167,
+        "sample_count": 180,
+        "f5": 8,
+        "mean_velocity_delta_mps": 0.22308898216718193,
+        "mean_keypoint_error_before_px": null,
+        "mean_keypoint_error_after_px": null
+      }
+    },
+    {
+      "variant": "B1 + MANO refinement",
+      "custom20": {
+        "experiment": "custom20_b1_plus_refinement",
+        "success": "16/20",
+        "success_count": 16,
+        "sample_count": 20,
+        "f5": 4,
+        "mean_velocity_delta_mps": 0.32353589751271483,
+        "mean_keypoint_error_before_px": 25.629187846527884,
+        "mean_keypoint_error_after_px": 6.3210920949055645
+      },
+      "ho3d180": {
+        "experiment": "ho3d180_b1_plus_refinement",
+        "success": "166/180",
+        "success_count": 166,
+        "sample_count": 180,
+        "f5": 9,
+        "mean_velocity_delta_mps": 0.22336554975979028,
+        "mean_keypoint_error_before_px": 40.267950952198795,
+        "mean_keypoint_error_after_px": 8.361616597383184
+      }
+    },
+    {
+      "variant": "B1 + structured parsing",
+      "custom20": {
+        "experiment": "custom20_b1_plus_parsing",
+        "success": "16/20",
+        "success_count": 16,
+        "sample_count": 20,
+        "f5": 4,
+        "mean_velocity_delta_mps": 0.34040388125413823,
+        "mean_keypoint_error_before_px": null,
+        "mean_keypoint_error_after_px": null
+      },
+      "ho3d180": {
+        "experiment": "ho3d180_b1_plus_parsing",
+        "success": "165/180",
+        "success_count": 165,
+        "sample_count": 180,
+        "f5": 10,
+        "mean_velocity_delta_mps": 0.22414261206405175,
+        "mean_keypoint_error_before_px": null,
+        "mean_keypoint_error_after_px": null
+      }
+    },
+    {
+      "variant": "SceneHand (core)",
+      "custom20": {
+        "experiment": "custom20_b1_plus_minjerk",
+        "success": "20/20",
+        "success_count": 20,
+        "sample_count": 20,
+        "f5": 0,
+        "mean_velocity_delta_mps": 0.10902730945915348,
+        "mean_keypoint_error_before_px": null,
+        "mean_keypoint_error_after_px": null
+      },
+      "ho3d180": {
+        "experiment": "ho3d180_b1_plus_minjerk",
+        "success": "167/180",
+        "success_count": 167,
+        "sample_count": 180,
+        "f5": 8,
+        "mean_velocity_delta_mps": 0.0879155547425663,
+        "mean_keypoint_error_before_px": null,
+        "mean_keypoint_error_after_px": null
+      }
+    },
+    {
+      "variant": "Optional full stack",
+      "custom20": {
+        "experiment": "custom20_scenehand_all",
+        "success": "20/20",
+        "success_count": 20,
+        "sample_count": 20,
+        "f5": 0,
+        "mean_velocity_delta_mps": 0.1593188993898815,
+        "mean_keypoint_error_before_px": 25.629187846527884,
+        "mean_keypoint_error_after_px": 6.3210920949055645
+      },
+      "ho3d180": {
+        "experiment": "ho3d180_clean_ablation_full",
+        "success": "165/180",
+        "success_count": 165,
+        "sample_count": 180,
+        "f5": 10,
+        "mean_velocity_delta_mps": 0.0879100228449823,
+        "mean_keypoint_error_before_px": 40.267950952198795,
+        "mean_keypoint_error_after_px": 8.361616597383184
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "scope": "Validator-independent trajectory smoothness metrics computed from reconstructed 24-frame wrist trajectories.",
+  "metrics": {
+    "normalized_jerk": "lower is smoother; dimensionless squared jerk normalized by duration and path length",
+    "sparc": "higher / less negative is smoother; spectral arc length of the speed profile"
+  },
+  "by_method_dataset": {
+    "B1 linear": {
+      "Custom-20": {
+        "normalized_jerk": {
+          "n": 17,
+          "mean": 12432.305811603157,
+          "median": 12840.667890946697,
+          "std": 2781.041568809472
+        },
+        "sparc": {
+          "n": 17,
+          "mean": -2.4144779525724607,
+          "median": -2.3719632824795003,
+          "std": 0.2636204210722863
+        }
+      },
+      "HO-3D-180": {
+        "normalized_jerk": {
+          "n": 167,
+          "mean": 10891.628637560452,
+          "median": 10619.915962148087,
+          "std": 2368.595456784131
+        },
+        "sparc": {
+          "n": 167,
+          "mean": -2.8823812338475205,
+          "median": -2.830247922399134,
+          "std": 0.33447449305613935
+        }
+      }
+    },
+    "SceneHand core": {
+      "Custom-20": {
+        "normalized_jerk": {
+          "n": 20,
+          "mean": 4850.042823575465,
+          "median": 4680.786195714874,
+          "std": 603.580692471867
+        },
+        "sparc": {
+          "n": 20,
+          "mean": -1.6318740397579226,
+          "median": -1.6622443668570006,
+          "std": 0.28289022234685707
+        }
+      },
+      "HO-3D-180": {
+        "normalized_jerk": {
+          "n": 167,
+          "mean": 7539.048634339483,
+          "median": 7758.634434984458,
+          "std": 1212.0349706006853
+        },
+        "sparc": {
+          "n": 167,
+          "mean": -1.9411014852919448,
+          "median": -1.9097475076037327,
+          "std": 0.2743595887795334
+        }
+      }
+    }
+  },
+  "paired_tests": {
+    "normalized_jerk": {
+      "n_pairs": 176,
+      "scenehand_mean": 7417.927096532014,
+      "b1_linear_mean": 11179.48702648784,
+      "wilcoxon_stat": 210.0,
+      "p_value": 4.306746064206568e-29,
+      "direction": "lower is better"
+    },
+    "sparc": {
+      "n_pairs": 176,
+      "scenehand_mean": -1.9405850123767934,
+      "b1_linear_mean": -2.8173775557609884,
+      "wilcoxon_stat": 0.0,
+      "p_value": 1.2393170660537839e-30,
+      "direction": "higher is better"
+    }
+  }
+}

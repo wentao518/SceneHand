@@ -1,0 +1,23 @@
+{
+  "stage_index": 1,
+  "stage_name": "load",
+  "elapsed_seconds": 0.008917840999856708,
+  "status": "success",
+  "inputs": {
+    "sample_dir": "data/samples_v1_canonical/sample_01"
+  },
+  "outputs": {
+    "sample_id": "sample_01",
+    "instruction": "Grasp the Sprite.",
+    "rgb_shape": [
+      720,
+      1280,
+      3
+    ],
+    "depth_shape": [
+      720,
+      1280
+    ],
+    "valid_depth_ratio": 0.9699924045138889
+  }
+}

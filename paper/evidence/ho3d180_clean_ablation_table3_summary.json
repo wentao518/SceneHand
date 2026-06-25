@@ -1,0 +1,539 @@
+{
+  "analysis_name": "ho3d180_clean_paired_ablation_table3_summary",
+  "date": "2026-06-23",
+  "samples_root": "data/samples_v2_ho3d180",
+  "shared_grounding_cache_source": "logs/2026-06-23/ho3d180_b1_wilor_linear/sample_*/grounding_diagnostics.json",
+  "sample_count": 180,
+  "variants": [
+    {
+      "label": "B1 baseline",
+      "run_name": "ho3d180_b1_wilor_linear",
+      "description": "raw WiLoR + fixed grasp primitives + linear interpolation",
+      "logs_root": "logs/2026-06-23/ho3d180_b1_wilor_linear",
+      "evidence_dir": "paper/evidence/ho3d180_b1_wilor_linear",
+      "success_count": 167,
+      "success_rate": 0.9277777777777778,
+      "delta_vs_b1_success_count": 0,
+      "failure_distribution": {
+        "OK": 167,
+        "F3": 5,
+        "F5": 8
+      },
+      "trajectory_pass_count": 167,
+      "trajectory_pass_rate_reached": 0.9542857142857143,
+      "mean_velocity_delta_mps": 0.22308898216718193,
+      "mean_keypoint_error_before_px": null,
+      "mean_keypoint_error_after_px": null,
+      "failed_samples": [
+        {
+          "sample_id": "sample_035",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_036",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_041",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.616340 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_044",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_046",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.693433 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_050",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_051",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.568237 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_052",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.549040 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_059",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.639149 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_061",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.696429 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_062",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.658652 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_073",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_160",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.837721 >= 0.5 m/s"
+        }
+      ]
+    },
+    {
+      "label": "B1 + MANO refinement",
+      "run_name": "ho3d180_b1_plus_refinement",
+      "description": "B1 cache/settings plus MANO refinement",
+      "logs_root": "logs/2026-06-23/ho3d180_b1_plus_refinement",
+      "evidence_dir": "paper/evidence/ho3d180_b1_plus_refinement",
+      "success_count": 166,
+      "success_rate": 0.9222222222222223,
+      "delta_vs_b1_success_count": -1,
+      "failure_distribution": {
+        "OK": 166,
+        "F3": 5,
+        "F5": 9
+      },
+      "trajectory_pass_count": 166,
+      "trajectory_pass_rate_reached": 0.9485714285714286,
+      "mean_velocity_delta_mps": 0.22336554975979028,
+      "mean_keypoint_error_before_px": 40.267950952198795,
+      "mean_keypoint_error_after_px": 8.361616597383184,
+      "failed_samples": [
+        {
+          "sample_id": "sample_035",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_036",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_041",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.599968 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_044",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_046",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.675223 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_050",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_051",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.567306 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_052",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.548767 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_059",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.612213 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_062",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.646007 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_073",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_100",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 1.744133 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_120",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.685055 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_160",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.847824 >= 0.5 m/s"
+        }
+      ]
+    },
+    {
+      "label": "B1 + structured parsing",
+      "run_name": "ho3d180_b1_plus_parsing",
+      "description": "B1 cache/settings plus structured parsing",
+      "logs_root": "logs/2026-06-23/ho3d180_b1_plus_parsing",
+      "evidence_dir": "paper/evidence/ho3d180_b1_plus_parsing",
+      "success_count": 165,
+      "success_rate": 0.9166666666666666,
+      "delta_vs_b1_success_count": -2,
+      "failure_distribution": {
+        "OK": 165,
+        "F3": 5,
+        "F5": 10
+      },
+      "trajectory_pass_count": 165,
+      "trajectory_pass_rate_reached": 0.9428571428571428,
+      "mean_velocity_delta_mps": 0.22414261206405175,
+      "mean_keypoint_error_before_px": null,
+      "mean_keypoint_error_after_px": null,
+      "failed_samples": [
+        {
+          "sample_id": "sample_035",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_036",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_041",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.616625 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_044",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_046",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.693169 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_050",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_051",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.568228 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_052",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.549409 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_059",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.639494 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_061",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.696420 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_062",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.658623 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_073",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_100",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 1.737784 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_120",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.689075 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_160",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.837800 >= 0.5 m/s"
+        }
+      ]
+    },
+    {
+      "label": "B1 + min-jerk",
+      "run_name": "ho3d180_b1_plus_minjerk",
+      "description": "B1 cache/settings plus min-jerk trajectory",
+      "logs_root": "logs/2026-06-23/ho3d180_b1_plus_minjerk",
+      "evidence_dir": "paper/evidence/ho3d180_b1_plus_minjerk",
+      "success_count": 167,
+      "success_rate": 0.9277777777777778,
+      "delta_vs_b1_success_count": 0,
+      "failure_distribution": {
+        "OK": 167,
+        "F5": 8,
+        "F3": 5
+      },
+      "trajectory_pass_count": 167,
+      "trajectory_pass_rate_reached": 0.9542857142857143,
+      "mean_velocity_delta_mps": 0.0879155547425663,
+      "mean_keypoint_error_before_px": null,
+      "mean_keypoint_error_after_px": null,
+      "failed_samples": [
+        {
+          "sample_id": "sample_023",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.916660 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_024",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 1.139594 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_028",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.955498 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_029",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.693107 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_032",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.782210 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_035",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_036",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_044",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_050",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_073",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_094",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.946741 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_095",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.955486 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_098",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.933374 >= 0.5 m/s"
+        }
+      ]
+    },
+    {
+      "label": "SceneHand clean paired all",
+      "run_name": "ho3d180_clean_ablation_full",
+      "description": "B1 repaired grounding cache plus dual-VLM arbitration, MANO refinement, structured parsing, min-jerk",
+      "logs_root": "logs/2026-06-23/ho3d180_clean_ablation_full",
+      "evidence_dir": "paper/evidence/ho3d180_clean_ablation_full",
+      "success_count": 165,
+      "success_rate": 0.9166666666666666,
+      "delta_vs_b1_success_count": -2,
+      "failure_distribution": {
+        "F5": 10,
+        "OK": 165,
+        "F3": 5
+      },
+      "trajectory_pass_count": 165,
+      "trajectory_pass_rate_reached": 0.9428571428571428,
+      "mean_velocity_delta_mps": 0.0879100228449823,
+      "mean_keypoint_error_before_px": 40.267950952198795,
+      "mean_keypoint_error_after_px": 8.361616597383184,
+      "failed_samples": [
+        {
+          "sample_id": "sample_021",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.912221 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_023",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.734481 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_024",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.879847 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_028",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 1.039255 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_029",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.770795 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_032",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.921235 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_035",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_036",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_044",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_050",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_073",
+          "failure_code": "F3",
+          "failed_stage": "hand",
+          "error": "HandEstimationError: WiLoR hand detector found no hands"
+        },
+        {
+          "sample_id": "sample_094",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.936204 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_095",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.961784 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_098",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.889018 >= 0.5 m/s"
+        },
+        {
+          "sample_id": "sample_184",
+          "failure_code": "F5",
+          "failed_stage": "trajectory",
+          "error": "RuntimeError: trajectory validation failed: adjacent velocity delta 0.652191 >= 0.5 m/s"
+        }
+      ]
+    }
+  ]
+}

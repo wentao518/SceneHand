@@ -1,0 +1,96 @@
+{
+  "stage_index": 5,
+  "stage_name": "hand",
+  "elapsed_seconds": 0.10458055700019031,
+  "status": "success",
+  "inputs": {
+    "object_center": [
+      -0.1892017275094986,
+      -0.05709217116236687,
+      1.1139999628067017
+    ]
+  },
+  "outputs": {
+    "wilor_confidence": null,
+    "hand_bbox": [
+      595.0,
+      458.0,
+      991.0,
+      719.0
+    ],
+    "wrist_3d": [
+      0.11529123783111572,
+      0.16322776675224304,
+      0.48399999737739563
+    ],
+    "mano_refine": null,
+    "keypoint_error_before": null,
+    "keypoint_error_after": null,
+    "final_wrist_3d": [
+      0.11529123783111572,
+      0.16322776675224304,
+      0.48399999737739563
+    ],
+    "wrist_before": {
+      "score": 0.9168975524265264,
+      "distance_px": 35.817171330143154,
+      "distance_score": 0.9168975524265264,
+      "skin_ratio": 1.0,
+      "skin_score": 1.0,
+      "mediapipe": {
+        "detected": true,
+        "wrist_2d": [
+          875.9970703125,
+          713.2348022460938
+        ],
+        "handedness": "left"
+      },
+      "reasons": [
+        "MediaPipe/WiLoR wrist distance 35.8px"
+      ]
+    },
+    "wrist_after": {
+      "score": 0.9168975524265264,
+      "distance_px": 35.817171330143154,
+      "distance_score": 0.9168975524265264,
+      "skin_ratio": 1.0,
+      "skin_score": 1.0,
+      "mediapipe": {
+        "detected": true,
+        "wrist_2d": [
+          875.9970703125,
+          713.2348022460938
+        ],
+        "handedness": "left"
+      },
+      "reasons": [
+        "MediaPipe/WiLoR wrist distance 35.8px"
+      ]
+    },
+    "wrist_depth_before": {
+      "score": 1.0,
+      "depth_wilor_m": 0.48399999737739563,
+      "depth_observed_m": 0.453000009059906,
+      "disagreement_cm": 3.0999988317489624,
+      "depth_hole": false,
+      "reasons": []
+    },
+    "wrist_depth_after": {
+      "score": 1.0,
+      "depth_wilor_m": 0.48399999737739563,
+      "depth_observed_m": 0.453000009059906,
+      "disagreement_cm": 3.0999988317489624,
+      "depth_hole": false,
+      "reasons": []
+    },
+    "wrist_face_check": {
+      "score": 1.0,
+      "wrist_2d": [
+        862.4732666015625,
+        680.0689086914062
+      ],
+      "face_count": 0,
+      "reasons": []
+    }
+  }
+}

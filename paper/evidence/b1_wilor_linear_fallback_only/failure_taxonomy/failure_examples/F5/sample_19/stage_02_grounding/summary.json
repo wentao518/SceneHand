@@ -1,0 +1,57 @@
+{
+  "stage_index": 2,
+  "stage_name": "grounding",
+  "elapsed_seconds": 11.358555936999892,
+  "status": "success",
+  "inputs": {
+    "instruction": "Pick up the cardboard box on the right side of the floor.",
+    "refresh_grounding": true
+  },
+  "outputs": {
+    "vlm_raw_target_label": "cardboard box",
+    "vlm_votes": {
+      "sample_id": "sample_19",
+      "instruction": "Pick up the cardboard box on the right side of the floor.",
+      "payloads": {
+        "plus": {
+          "target": "cardboard box",
+          "bbox": [
+            261.71923828125,
+            537.3845825195312,
+            463.15960693359375,
+            919.3209838867188
+          ],
+          "score": 0.4269762635231018
+        },
+        "max": null
+      },
+      "targets": {
+        "plus": "cardboard box"
+      },
+      "bbox_plus": [
+        335.000625,
+        386.9168994140625,
+        592.844296875,
+        661.9111083984375
+      ],
+      "bbox_max": null,
+      "iou": null,
+      "agreement": null,
+      "single_model": true,
+      "final_bbox": [
+        335.000625,
+        386.9168994140625,
+        592.844296875,
+        661.9111083984375
+      ],
+      "final_source": "IDEA-Research/grounding-dino-base"
+    },
+    "clip_arbitration": null,
+    "final_bbox": [
+      335.000625,
+      386.9168994140625,
+      592.844296875,
+      661.9111083984375
+    ]
+  }
+}

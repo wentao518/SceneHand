@@ -1,0 +1,302 @@
+{
+  "sample_01": {
+    "instruction": "Grasp the Sprite.",
+    "gt_target_label": "sprite",
+    "gt_target_bbox": [
+      474.88,
+      84.24,
+      570.88,
+      336.96
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "tabletop",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_01/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_02": {
+    "instruction": "Grasp the orange inside the basket.",
+    "gt_target_label": "orange",
+    "gt_target_bbox": [
+      643.84,
+      479.52,
+      780.8,
+      572.4
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "tabletop",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_02/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_03": {
+    "instruction": "Open the Mac laptop.",
+    "gt_target_label": "laptop",
+    "gt_target_bbox": [
+      409.6,
+      257.76,
+      912.64,
+      616.32
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "office_desk",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_03/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_04": {
+    "instruction": "Pick up the vase in the middle by the window.",
+    "gt_target_label": "vase",
+    "gt_target_bbox": [
+      684.8,
+      428.4,
+      789.76,
+      562.32
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "indoor_room",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_04/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_05": {
+    "instruction": "Grasp the black magnetic stone on the whiteboard.",
+    "gt_target_label": "magnetic stone",
+    "gt_target_bbox": [
+      736.0,
+      217.44,
+      765.44,
+      242.64
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "whiteboard",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_05/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_06": {
+    "instruction": "Pull out the key inserted in the door handle.",
+    "gt_target_label": "key",
+    "gt_target_bbox": [
+      561.92,
+      466.56,
+      584.96,
+      570.24
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "door",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_06/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_07": {
+    "instruction": "Pick up the umbrella hanging on the bookshelf.",
+    "gt_target_label": "umbrella",
+    "gt_target_bbox": [
+      328.96,
+      321.84,
+      593.92,
+      717.84
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "bookshelf",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_07/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_08": {
+    "instruction": "Turn on the faucet.",
+    "gt_target_label": "faucet",
+    "gt_target_bbox": [
+      508.16,
+      541.44,
+      608.0,
+      626.4
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "kitchen",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_08/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_09": {
+    "instruction": "Pick up the purple clay teapot.",
+    "gt_target_label": "teapot",
+    "gt_target_bbox": [
+      597.76,
+      398.16,
+      702.72,
+      481.68
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "tabletop",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_09/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_10": {
+    "instruction": "Pick up the Coke on the refrigerator door.",
+    "gt_target_label": "coke",
+    "gt_target_bbox": [
+      771.84,
+      245.52,
+      928.0,
+      321.84
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "refrigerator",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_10/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_11": {
+    "instruction": "Open the door.",
+    "gt_target_label": "door",
+    "gt_target_bbox": [
+      284.16,
+      513.36,
+      469.76,
+      599.76
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "door",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_11/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_12": {
+    "instruction": "Pick up the mouse on the desktop.",
+    "gt_target_label": "mouse",
+    "gt_target_bbox": [
+      515.84,
+      519.84,
+      588.8,
+      600.48
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "office_desk",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_12/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_13": {
+    "instruction": "Pick up the water cup on the desktop.",
+    "gt_target_label": "water cup",
+    "gt_target_bbox": [
+      858.88,
+      453.6,
+      968.96,
+      602.64
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "office_desk",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_13/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_14": {
+    "instruction": "Pick up the electric fan.",
+    "gt_target_label": "electric fan",
+    "gt_target_bbox": [
+      437.76,
+      182.88,
+      616.96,
+      451.44
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "indoor_room",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_14/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_15": {
+    "instruction": "Pick up the headphones.",
+    "gt_target_label": "headphones",
+    "gt_target_bbox": [
+      680.96,
+      122.4,
+      817.92,
+      257.04
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "office_desk",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_15/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_16": {
+    "instruction": "Pick up the trash can.",
+    "gt_target_label": "trash can",
+    "gt_target_bbox": [
+      501.76,
+      184.32,
+      634.88,
+      348.48
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "indoor_room",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_16/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_17": {
+    "instruction": "Unplug the charger on the right side of the power strip.",
+    "gt_target_label": "charger",
+    "gt_target_bbox": [
+      483.84,
+      306.72,
+      520.96,
+      338.4
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "office_desk",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_17/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_18": {
+    "instruction": "Pick up the red whiteboard marker.",
+    "gt_target_label": "marker",
+    "gt_target_bbox": [
+      741.12,
+      497.52,
+      885.76,
+      572.4
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "whiteboard",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_18/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_19": {
+    "instruction": "Pick up the cardboard box on the right side of the floor.",
+    "gt_target_label": "cardboard box",
+    "gt_target_bbox": [
+      432.64,
+      513.36,
+      712.96,
+      718.56
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "floor",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_19/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  },
+  "sample_20": {
+    "instruction": "Grasp the clothes hanger.",
+    "gt_target_label": "clothes hanger",
+    "gt_target_bbox": [
+      364.8,
+      122.4,
+      712.96,
+      349.2
+    ],
+    "bbox_source": "predicted_placeholder",
+    "scene_type": "indoor_room",
+    "gt_target_mask_path": "",
+    "proxy_target_mask_path": "logs/2026-06-19/g2_stage_replay/sample_20/stage_03_segmentation/mask.npy",
+    "proxy_mask_source": "stage_03_segmentation_cached_mask_proxy"
+  }
+}

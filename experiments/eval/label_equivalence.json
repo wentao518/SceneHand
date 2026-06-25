@@ -1,0 +1,136 @@
+{
+  "protocol": {
+    "name": "G3.5 cached-label normalized IFA protocol",
+    "version": "2026-06-19",
+    "scope": "Offline analysis of recovered cached predicted labels only; does not modify the main pipeline or canonical strict IFA metric.",
+    "strict_rule": "casefold(strip(predicted_label)) == casefold(strip(gt_target_label))",
+    "normalized_rule": "A prediction is counted correct when it names the same manipulated object, a task-equivalent instance/category, or the manipulated affordance part explicitly implied by the instruction. Missing predictions remain incorrect.",
+    "non_goals": [
+      "Do not infer a missing predicted label from the instruction.",
+      "Do not use the predicted bbox or downstream success to repair label errors.",
+      "Do not report proxy GA as paper-grade grounding accuracy."
+    ]
+  },
+  "samples": {
+    "sample_01": {
+      "gt_canonical": "sprite",
+      "accepted_predicted_labels": ["sprite", "sprite bottle", "bottle"],
+      "equivalence_type": "instance_to_container_category",
+      "rationale": "The instruction names Sprite; the recovered label bottle identifies the manipulated beverage container but drops brand specificity."
+    },
+    "sample_02": {
+      "gt_canonical": "orange",
+      "accepted_predicted_labels": ["orange"],
+      "equivalence_type": "missing_prediction_not_normalized",
+      "rationale": "No cached predicted label was recovered, so the sample stays incorrect."
+    },
+    "sample_03": {
+      "gt_canonical": "laptop",
+      "accepted_predicted_labels": ["laptop", "mac laptop", "macbook"],
+      "equivalence_type": "brand_modifier",
+      "rationale": "Mac is a brand/modifier of laptop."
+    },
+    "sample_04": {
+      "gt_canonical": "vase",
+      "accepted_predicted_labels": ["vase"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    },
+    "sample_05": {
+      "gt_canonical": "magnetic stone",
+      "accepted_predicted_labels": ["magnetic stone", "black magnetic stone", "magnet"],
+      "equivalence_type": "attribute_modifier",
+      "rationale": "Black is a visual attribute of the same target."
+    },
+    "sample_06": {
+      "gt_canonical": "key",
+      "accepted_predicted_labels": ["key"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    },
+    "sample_07": {
+      "gt_canonical": "umbrella",
+      "accepted_predicted_labels": ["umbrella"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    },
+    "sample_08": {
+      "gt_canonical": "faucet",
+      "accepted_predicted_labels": ["faucet", "faucet handle", "tap", "tap handle"],
+      "equivalence_type": "affordance_part",
+      "rationale": "Turning on a faucet is performed through the faucet handle; the predicted part is task-equivalent."
+    },
+    "sample_09": {
+      "gt_canonical": "teapot",
+      "accepted_predicted_labels": ["teapot"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    },
+    "sample_10": {
+      "gt_canonical": "coke",
+      "accepted_predicted_labels": ["coke", "coke bottle", "cola", "cola bottle", "bottle"],
+      "equivalence_type": "instance_to_container_category",
+      "rationale": "The instruction names Coke; the recovered label bottle identifies the manipulated beverage container but drops brand specificity."
+    },
+    "sample_11": {
+      "gt_canonical": "door",
+      "accepted_predicted_labels": ["door", "door handle", "handle"],
+      "equivalence_type": "affordance_part",
+      "rationale": "Opening a door is performed through the handle; the predicted part is task-equivalent."
+    },
+    "sample_12": {
+      "gt_canonical": "mouse",
+      "accepted_predicted_labels": ["mouse", "computer mouse"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    },
+    "sample_13": {
+      "gt_canonical": "water cup",
+      "accepted_predicted_labels": ["water cup", "cup"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    },
+    "sample_14": {
+      "gt_canonical": "electric fan",
+      "accepted_predicted_labels": ["electric fan", "fan"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    },
+    "sample_15": {
+      "gt_canonical": "headphones",
+      "accepted_predicted_labels": ["headphones", "headphone"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    },
+    "sample_16": {
+      "gt_canonical": "trash can",
+      "accepted_predicted_labels": ["trash can", "trash bin", "bin"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    },
+    "sample_17": {
+      "gt_canonical": "charger",
+      "accepted_predicted_labels": ["charger", "the charger on the right side of the power strip", "right charger"],
+      "equivalence_type": "referential_phrase",
+      "rationale": "The recovered label is the same target with the instruction's spatial qualifier preserved."
+    },
+    "sample_18": {
+      "gt_canonical": "marker",
+      "accepted_predicted_labels": ["marker", "whiteboard marker", "red whiteboard marker"],
+      "equivalence_type": "attribute_modifier",
+      "rationale": "Red whiteboard is a visual/context modifier of marker."
+    },
+    "sample_19": {
+      "gt_canonical": "cardboard box",
+      "accepted_predicted_labels": ["cardboard box", "box"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    },
+    "sample_20": {
+      "gt_canonical": "clothes hanger",
+      "accepted_predicted_labels": ["clothes hanger", "hanger"],
+      "equivalence_type": "exact",
+      "rationale": "Exact object label."
+    }
+  }
+}

@@ -1,0 +1,2 @@
+experiment,sample_count,success_count,bbox_ga_iou50,mean_bbox_iou,mask_ga_iou50,mean_mask_iou,hand_success_rate,trajectory_reached_count,trajectory_pass_count,trajectory_pass_rate_reached,mean_velocity_delta_mps,mean_keypoint_error_before_px,mean_keypoint_error_after_px,mean_inference_time_seconds,ifa_status
+ho3d180_b1_wilor_linear,180,167,0.8833333333333333,0.6504267991758019,0.0,,0.9722222222222222,175,167,0.9542857142857143,0.22308898216718193,,,6.966728029622764,not independently defined: local detector query is derived from the instruction target

@@ -1,0 +1,12 @@
+experiment: main_run_v1
+seed: 42
+input_dir: data/samples_v1_canonical
+stage_context: true
+grounding: dual_vlm_with_existing_clip_arbitration_and_fallback
+vlm_models_from_env:
+  - VLM_MODEL
+  - VLM_MODEL_STRONG
+mano_refinement: enabled
+parser_backend: local
+trajectory: min_jerk
+render: main_stage_8_overlay

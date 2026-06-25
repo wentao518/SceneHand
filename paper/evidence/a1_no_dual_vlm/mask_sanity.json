@@ -1,0 +1,89 @@
+{
+  "ga_source": "sam2_self_consistency",
+  "paper_grade": false,
+  "correct": 19,
+  "sample_count": 20,
+  "proxy_ga": 0.95,
+  "per_sample": {
+    "sample_01": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_02": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_03": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_04": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_05": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_06": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_07": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_08": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_09": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_10": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_11": {
+      "pass": false,
+      "npy_png_iou": null
+    },
+    "sample_12": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_13": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_14": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_15": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_16": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_17": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_18": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_19": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    },
+    "sample_20": {
+      "pass": true,
+      "npy_png_iou": 1.0
+    }
+  }
+}

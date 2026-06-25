@@ -1,0 +1,3 @@
+# Figure 3 caption draft
+
+**Fig. 3 | Cross-domain paired ablation evidence.** **a,** Pipeline success rate for five paired variants on Custom-20 and HO-3D-180, using a shared valid grounding cache within each dataset. Fractions above bars indicate successful samples over total samples. **b,** Distribution of per-sample maximum adjacent velocity change (Δv) for linear interpolation versus min-jerk interpolation. The dashed line marks the Stage-7 validator threshold of 0.5 m/s. **c,** Paired MANO keypoint reprojection error before and after refinement for samples with refinement diagnostics. Grey lines connect matched samples; red and blue points denote before and after refinement, respectively. Insets report the mean reduction used in the manuscript summary.

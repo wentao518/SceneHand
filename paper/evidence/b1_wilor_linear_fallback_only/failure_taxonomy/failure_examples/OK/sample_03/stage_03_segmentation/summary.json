@@ -1,0 +1,23 @@
+{
+  "stage_index": 3,
+  "stage_name": "segmentation",
+  "elapsed_seconds": 0.12343902500015247,
+  "status": "success",
+  "inputs": {
+    "bbox": [
+      406.6778125,
+      259.28307861328125,
+      916.027265625,
+      621.1228271484375
+    ]
+  },
+  "outputs": {
+    "mask_npy": "logs/2026-06-19/b1_wilor_linear/sample_03/stage_03_segmentation/mask.npy",
+    "mask_png": "logs/2026-06-19/b1_wilor_linear/sample_03/stage_03_segmentation/mask.png",
+    "mask_shape": [
+      720,
+      1280
+    ],
+    "mask_area_ratio": 0.10320529513888889
+  }
+}

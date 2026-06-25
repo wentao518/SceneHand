@@ -1,0 +1,63 @@
+{
+  "experiment": "a4_no_minjerk",
+  "logs_root": "logs/2026-06-19/a4_no_minjerk",
+  "sample_count": 20,
+  "success_count": 15,
+  "failed_count": 5,
+  "success_samples": [
+    "sample_01",
+    "sample_02",
+    "sample_03",
+    "sample_04",
+    "sample_05",
+    "sample_06",
+    "sample_07",
+    "sample_08",
+    "sample_09",
+    "sample_10",
+    "sample_12",
+    "sample_14",
+    "sample_18",
+    "sample_19",
+    "sample_20"
+  ],
+  "failed_samples": [
+    "sample_11",
+    "sample_13",
+    "sample_15",
+    "sample_16",
+    "sample_17"
+  ],
+  "strict_ifa": 0.6,
+  "strict_correct": 12,
+  "normalized_ifa": 0.8,
+  "normalized_correct": 16,
+  "proxy_ga": 0.95,
+  "proxy_ga_correct": 19,
+  "ga_source": "sam2_self_consistency",
+  "mean_inference_time_seconds": 20.33456806326655,
+  "mean_per_stage_time_seconds": {
+    "geometry": 0.36825798352641104,
+    "grounding": 15.68362139925016,
+    "hand": 0.22279982157909362,
+    "load": 0.010921504950010786,
+    "parse": 0.0001687227895193868,
+    "render": 0.9161294801334103,
+    "segmentation": 0.2589125961052751,
+    "trajectory": 0.28470204152635187
+  },
+  "failure_distribution": {
+    "OK": 15,
+    "F1": 1,
+    "F5": 4
+  },
+  "dual_vlm_samples": 19,
+  "single_vlm_samples": 0,
+  "local_grounding_samples": 0,
+  "grounding_failed_samples": 1,
+  "grounding_fallback_samples": 1,
+  "mean_keypoint_error_before_px": 26.312320738183146,
+  "mean_keypoint_error_after_px": 6.289818826791331,
+  "gmp_gb": null,
+  "gmp_status": "not recorded by scripts/run_inference_20.py"
+}

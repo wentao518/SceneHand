@@ -1,0 +1,8 @@
+experiment: a1_no_dual_vlm
+seed: 42
+input_dir: data/samples_v1_canonical
+grounding: local_groundingdino_fallback
+source_run: logs/2026-06-19/main_run_v1_fallback_only
+mano_refinement: enabled
+parser_backend: local
+trajectory: min_jerk

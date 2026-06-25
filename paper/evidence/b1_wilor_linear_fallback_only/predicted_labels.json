@@ -1,0 +1,282 @@
+{
+  "sample_01": {
+    "sample_id": "sample_01",
+    "predicted_label": "Sprite",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_01/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_01/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_01/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_01/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_01/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_01/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_02": {
+    "sample_id": "sample_02",
+    "predicted_label": "orange",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_02/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_02/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_02/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_02/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_02/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_02/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_03": {
+    "sample_id": "sample_03",
+    "predicted_label": "Mac laptop",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_03/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_03/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_03/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_03/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_03/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_03/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_04": {
+    "sample_id": "sample_04",
+    "predicted_label": "vase",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_04/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_04/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_04/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_04/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_04/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_04/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_05": {
+    "sample_id": "sample_05",
+    "predicted_label": "black magnetic stone",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_05/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_05/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_05/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_05/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_05/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_05/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_06": {
+    "sample_id": "sample_06",
+    "predicted_label": "key",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_06/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_06/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_06/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_06/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_06/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_06/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_07": {
+    "sample_id": "sample_07",
+    "predicted_label": "umbrella",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_07/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_07/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_07/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_07/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_07/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_07/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_08": {
+    "sample_id": "sample_08",
+    "predicted_label": "Turn on the faucet.",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_08/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_08/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_08/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_08/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_08/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_08/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_09": {
+    "sample_id": "sample_09",
+    "predicted_label": "purple clay teapot",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_09/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_09/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_09/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_09/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_09/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_09/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_10": {
+    "sample_id": "sample_10",
+    "predicted_label": "Coke",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_10/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_10/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_10/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_10/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_10/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_10/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_11": {
+    "sample_id": "sample_11",
+    "predicted_label": "door",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_11/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_11/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_11/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_11/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_11/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_11/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_12": {
+    "sample_id": "sample_12",
+    "predicted_label": "mouse",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_12/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_12/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_12/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_12/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_12/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_12/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_13": {
+    "sample_id": "sample_13",
+    "predicted_label": "water cup",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_13/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_13/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_13/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_13/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_13/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_13/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_14": {
+    "sample_id": "sample_14",
+    "predicted_label": "electric fan",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_14/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_14/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_14/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_14/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_14/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_14/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_15": {
+    "sample_id": "sample_15",
+    "predicted_label": "headphones",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_15/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_15/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_15/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_15/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_15/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_15/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_16": {
+    "sample_id": "sample_16",
+    "predicted_label": "trash can",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_16/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_16/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_16/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_16/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_16/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_16/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_17": {
+    "sample_id": "sample_17",
+    "predicted_label": "Unplug charger",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_17/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_17/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_17/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_17/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_17/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_17/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_18": {
+    "sample_id": "sample_18",
+    "predicted_label": "red whiteboard marker",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_18/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_18/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_18/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_18/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_18/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_18/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_19": {
+    "sample_id": "sample_19",
+    "predicted_label": "cardboard box",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_19/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_19/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_19/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_19/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_19/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_19/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  },
+  "sample_20": {
+    "sample_id": "sample_20",
+    "predicted_label": "clothes hanger",
+    "source_file": "logs/2026-06-19/b1_wilor_linear/sample_20/stage_02_grounding/summary.json",
+    "source_field": "outputs.vlm_raw_target_label",
+    "checked_files": [
+      "logs/2026-06-19/b1_wilor_linear/sample_20/stage_02_grounding/summary.json",
+      "/home/wt/pengyue/test_samples/sample_20/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_20/m1_diagnostics_api.txt",
+      "/home/wt/pengyue/test_samples/sample_20/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/sample_20/grounding_diagnostics.json",
+      "/home/wt/pengyue/backups/before_3d_rerun_20260614_154944/m1_voting_summary.md"
+    ]
+  }
+}

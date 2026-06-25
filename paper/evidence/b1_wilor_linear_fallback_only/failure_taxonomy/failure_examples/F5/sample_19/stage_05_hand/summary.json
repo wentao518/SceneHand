@@ -1,0 +1,94 @@
+{
+  "stage_index": 5,
+  "stage_name": "hand",
+  "elapsed_seconds": 0.11588331399980234,
+  "status": "success",
+  "inputs": {
+    "object_center": [
+      -0.25443974137306213,
+      0.1881984919309616,
+      1.1970000267028809
+    ]
+  },
+  "outputs": {
+    "wilor_confidence": null,
+    "hand_bbox": [
+      153.0,
+      13.0,
+      438.0,
+      287.0
+    ],
+    "wrist_3d": [
+      -0.26385828852653503,
+      -0.17172934114933014,
+      0.5640000104904175
+    ],
+    "mano_refine": null,
+    "keypoint_error_before": null,
+    "keypoint_error_after": null,
+    "final_wrist_3d": [
+      -0.2268994003534317,
+      -0.1476750373840332,
+      0.48500001430511475
+    ],
+    "wrist_before": {
+      "score": 1.0,
+      "distance_px": 14.067914249614741,
+      "distance_score": 1.0,
+      "skin_ratio": 1.0,
+      "skin_score": 1.0,
+      "mediapipe": {
+        "detected": true,
+        "wrist_2d": [
+          220.49705505371094,
+          81.3648681640625
+        ],
+        "handedness": "right"
+      },
+      "reasons": []
+    },
+    "wrist_after": {
+      "score": 1.0,
+      "distance_px": 14.067914249614741,
+      "distance_score": 1.0,
+      "skin_ratio": 1.0,
+      "skin_score": 1.0,
+      "mediapipe": {
+        "detected": true,
+        "wrist_2d": [
+          220.49705505371094,
+          81.3648681640625
+        ],
+        "handedness": "right"
+      },
+      "reasons": []
+    },
+    "wrist_depth_before": {
+      "score": 0.884000015258789,
+      "depth_wilor_m": 0.5640000104904175,
+      "depth_observed_m": 0.48500001430511475,
+      "disagreement_cm": 7.899999618530273,
+      "depth_hole": false,
+      "reasons": [
+        "depth disagreement 7.9cm"
+      ]
+    },
+    "wrist_depth_after": {
+      "score": 1.0,
+      "depth_wilor_m": 0.48500001430511475,
+      "depth_observed_m": 0.48500001430511475,
+      "disagreement_cm": 0.0,
+      "depth_hole": false,
+      "reasons": []
+    },
+    "wrist_face_check": {
+      "score": 1.0,
+      "wrist_2d": [
+        217.98406982421875,
+        95.20651245117188
+      ],
+      "face_count": 1,
+      "reasons": []
+    }
+  }
+}

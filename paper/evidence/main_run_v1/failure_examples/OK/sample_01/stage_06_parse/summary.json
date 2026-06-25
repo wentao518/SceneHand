@@ -1,0 +1,21 @@
+{
+  "stage_index": 6,
+  "stage_name": "parse",
+  "elapsed_seconds": 0.0014344940000228235,
+  "status": "success",
+  "inputs": {
+    "instruction": "Grasp the Sprite.",
+    "parser_backend": "local",
+    "hardcoded_reach_grasp": false
+  },
+  "outputs": {
+    "schema_valid": true,
+    "primitive_sequence": [
+      "approach",
+      "grasp",
+      "lift",
+      "retreat"
+    ],
+    "primitive_count": 4
+  }
+}

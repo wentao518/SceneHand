@@ -1,0 +1,126 @@
+{
+  "sample_id": "sample_16",
+  "mode": "upgraded",
+  "threshold": 0.45,
+  "instruction": "Pick up the trash can.",
+  "original_bbox": [
+    499.8361328125,
+    183.38860107421874,
+    640.0266015625,
+    348.56876953125
+  ],
+  "final_bbox": [
+    499.8361328125,
+    183.38860107421874,
+    640.0266015625,
+    348.56876953125
+  ],
+  "original_wrist_3d": [
+    0.07831977307796478,
+    0.1478981226682663,
+    0.4690000116825104
+  ],
+  "final_wrist_3d": [
+    0.07831977307796478,
+    0.1478981226682663,
+    0.4690000116825104
+  ],
+  "semantic_before": {
+    "score": 0.6553252935409546,
+    "clip_score": 0.6553252935409546,
+    "color_score": null,
+    "color_hint": null,
+    "reasons": []
+  },
+  "semantic_after": {
+    "score": 0.6553252935409546,
+    "clip_score": 0.6553252935409546,
+    "color_score": null,
+    "color_hint": null,
+    "reasons": []
+  },
+  "wrist_before": {
+    "score": 1.0,
+    "distance_px": 5.594661775860756,
+    "distance_score": 1.0,
+    "skin_ratio": 1.0,
+    "skin_score": 1.0,
+    "mediapipe": {
+      "detected": true,
+      "wrist_2d": [
+        795.3055419921875,
+        665.269287109375
+      ],
+      "handedness": "left"
+    },
+    "reasons": []
+  },
+  "wrist_after": {
+    "score": 1.0,
+    "distance_px": 5.594661775860756,
+    "distance_score": 1.0,
+    "skin_ratio": 1.0,
+    "skin_score": 1.0,
+    "mediapipe": {
+      "detected": true,
+      "wrist_2d": [
+        795.3055419921875,
+        665.269287109375
+      ],
+      "handedness": "left"
+    },
+    "reasons": []
+  },
+  "wrist_depth_before": {
+    "score": 1.0,
+    "depth_wilor_m": 0.4690000116825104,
+    "depth_observed_m": 0.4309999942779541,
+    "disagreement_cm": 3.8000017404556274,
+    "depth_hole": false,
+    "reasons": []
+  },
+  "wrist_depth_after": {
+    "score": 1.0,
+    "depth_wilor_m": 0.4690000116825104,
+    "depth_observed_m": 0.4309999942779541,
+    "disagreement_cm": 3.8000017404556274,
+    "depth_hole": false,
+    "reasons": []
+  },
+  "wrist_face_check": {
+    "score": 1.0,
+    "wrist_2d": [
+      797.4692993164062,
+      660.1099853515625
+    ],
+    "face_count": 0,
+    "reasons": []
+  },
+  "trajectory_anchoring": null,
+  "legacy": {
+    "grounding_geometric": {
+      "score": 1.0,
+      "reasons": [],
+      "object_height_above_table_m": 0.17111163288310297,
+      "object_depth_m": 1.8680000305175781,
+      "bbox_area_ratio": 0.025126611593093717,
+      "component_scores": {
+        "height": 1.0,
+        "depth": 1.0,
+        "area": 1.0
+      }
+    },
+    "hand_object_distance": {
+      "score": 1.0,
+      "distance_m": 1.4701646864368931,
+      "reasons": []
+    },
+    "wilor_self": {
+      "score": 1.0,
+      "reprojection_error_px": 2.6051859195277186e-05,
+      "reasons": []
+    }
+  },
+  "overall": 0.6553252935409546,
+  "actions": []
+}

@@ -1,0 +1,9 @@
+experiment: b3_llm_only
+seed: 42
+input_dir: data/samples_v1_canonical
+model_env: VLM_MODEL_STRONG
+api_retries: 0
+trajectory_schema: wrist_plus_5_fingertips
+frame_count: 24
+fps: 12
+render: simplified_keypoint_overlay

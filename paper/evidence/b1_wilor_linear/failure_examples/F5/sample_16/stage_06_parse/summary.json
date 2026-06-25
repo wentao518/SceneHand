@@ -1,0 +1,21 @@
+{
+  "stage_index": 6,
+  "stage_name": "parse",
+  "elapsed_seconds": 8.310999874083791e-06,
+  "status": "success",
+  "inputs": {
+    "instruction": "Pick up the trash can.",
+    "parser_backend": "local",
+    "hardcoded_reach_grasp": true
+  },
+  "outputs": {
+    "schema_valid": true,
+    "primitive_sequence": [
+      "approach",
+      "grasp",
+      "lift",
+      "retreat"
+    ],
+    "primitive_count": 4
+  }
+}

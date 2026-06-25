@@ -1,0 +1,32 @@
+{
+  "experiment": "custom20_b1_baseline",
+  "sample_count": 20,
+  "success_count": 17,
+  "failure_distribution": {
+    "OK": 17,
+    "F5": 3
+  },
+  "bbox_ga_iou50": 0.0,
+  "mean_bbox_iou": null,
+  "mask_ga_iou50": 0.0,
+  "mean_mask_iou": null,
+  "hand_success_rate": 1.0,
+  "trajectory_reached_count": 20,
+  "trajectory_pass_count": 17,
+  "trajectory_pass_rate_reached": 0.85,
+  "mean_velocity_delta_mps": 0.33773688305362715,
+  "mean_keypoint_error_before_px": null,
+  "mean_keypoint_error_after_px": null,
+  "mean_inference_time_seconds": 2.633679904235631,
+  "mean_stage_time_seconds": {
+    "geometry": 0.3570246835994112,
+    "grounding": 4.6424150059465316e-05,
+    "hand": 0.132478175200049,
+    "load": 0.014367856249555189,
+    "parse": 1.0745100371423178e-05,
+    "render": 1.0210861102352604,
+    "segmentation": 0.12745593744966754,
+    "trajectory": 0.4273253774499608
+  },
+  "ifa_status": "not independently defined: local detector query is derived from the instruction target"
+}

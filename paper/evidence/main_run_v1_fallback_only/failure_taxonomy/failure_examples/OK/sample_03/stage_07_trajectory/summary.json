@@ -1,0 +1,51 @@
+{
+  "stage_index": 7,
+  "stage_name": "trajectory",
+  "elapsed_seconds": 0.4944547949999105,
+  "status": "success",
+  "inputs": {
+    "primitive_count": 4
+  },
+  "outputs": {
+    "keyframes": [
+      {
+        "index": 0,
+        "primitive": "start",
+        "object_attached": false
+      },
+      {
+        "index": 1,
+        "primitive": "approach",
+        "object_attached": false
+      },
+      {
+        "index": 2,
+        "primitive": "approach",
+        "object_attached": false
+      },
+      {
+        "index": 3,
+        "primitive": "grasp",
+        "object_attached": true
+      },
+      {
+        "index": 4,
+        "primitive": "rotate",
+        "object_attached": true
+      },
+      {
+        "index": 5,
+        "primitive": "retreat",
+        "object_attached": true
+      }
+    ],
+    "min_jerk_control_points": {
+      "frame_count": 96,
+      "fps": 30.0
+    },
+    "validation_passed": true,
+    "validation_errors": [],
+    "max_velocity_delta_mps": 0.2335921399636515,
+    "attached_after_grasp": true
+  }
+}

@@ -1,0 +1,571 @@
+\documentclass[runningheads]{llncs}
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{placeins}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\setlength{\textfloatsep}{8pt plus 1pt minus 2pt}
+\setlength{\floatsep}{8pt plus 1pt minus 2pt}
+\setlength{\intextsep}{8pt plus 1pt minus 2pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{0pt}
+
+\newcommand{\method}{\textsc{SceneHand}}
+\newcommand{\paperid}{0000}
+
+\begin{document}
+
+\title{\method: Auditable Hand--Object Trajectory Data\\
+from Source RGB-D Instructions}
+\titlerunning{Paper ID \paperid}
+
+\author{Anonymous ACCV 2026 Submission}
+\authorrunning{Anonymous ACCV 2026 Submission}
+\institute{Anonymous Institution}
+\maketitle
+
+\begin{abstract}
+Useful hand--object generation for embodied AI must produce more than plausible
+pixels: it should preserve the source scene, expose the intermediate
+manipulation state, and make generated trajectories inspectable outside the
+renderer. We present \method, a training-free, stage-attributable pipeline that
+converts one RGB-D image and a natural-language instruction into source-scene
+hand--object trajectory data, rendered overlays, and logged target boxes,
+masks, geometry, MANO hand state, primitive sequences, trajectory validation,
+and deterministic failure labels. The contribution is an auditable data
+generation and evaluation framework rather than a claim of aggregate
+success-rate dominance: in a paired 200-sample study, \method{} core reaches
+20/20 Custom-20 and 167/180 HO-3D-180 completions, but paired exact tests do
+not establish a significant improvement over B1. Minimum-jerk timing reduces
+the validator-defined HO-3D velocity-change statistic from 0.223 to 0.088 m/s,
+and validator-independent smoothness metrics favor \method{} core
+(normalized jerk 7418 vs. 11179; SPARC -1.94 vs. -2.82 on 176 paired samples).
+As a usability check, successful \method{} and B1 trajectories are retargeted
+to a lightweight MuJoCo Cartesian gripper: with a contact/proximity-gated latch
+both replay reliably (187/187 and 184/184), while a no-latch stress test
+succeeds in 52/187 and 44/184 cases. \method{} is therefore positioned as an
+auditable source-scene manipulation-data framework, not as a photorealistic
+video model, motion-planning optimum, or real-robot deployment result.
+\keywords{Hand--object interaction \and RGB-D animation \and trajectory
+synthesis \and source-scene preservation \and training-free vision}
+\end{abstract}
+
+\section{Introduction}
+\label{sec:introduction}
+
+Robotic and embodied-AI systems increasingly need data that describes how an
+agent should manipulate objects in a particular scene. The motivating setting
+for this work is practical rather than cinematic: a task brief gives one RGB-D
+scene, camera parameters, and a language instruction, then asks for object
+localization, hand pose, and a plausible manipulation trajectory. Pixel-level
+video generation has made rapid progress, but a generated video is not
+automatically useful as manipulation data. It may alter the background, change
+object identity, hide a failed grasp, or provide no explicit wrist trajectory
+for a robotics pipeline to inspect. Conversely, hand-motion synthesis can
+output structured motion, but often does not preserve and edit the exact RGB-D
+scene given by a user. This creates a gap between visually compelling
+generation and source-scene, instruction-grounded trajectory data.
+
+We study a narrower but more auditable problem. Given a single RGB-D image and
+a natural-language instruction, the system must produce an in-scene
+hand--object animation and expose the intermediate state that led to it. The
+output should include not only rendered frames, but also target grounding,
+object masks, metric geometry, articulated hand state, action primitives,
+trajectory validation, and a failure category when execution breaks. This
+formulation is intentionally different from text-to-video generation. The
+central objective is not maximal pixel realism, but a traceable manipulation
+record: what object was selected, what geometry was used, what hand state was
+estimated, what trajectory was synthesized, and why the run succeeded or
+failed.
+
+We introduce \method, a training-free system for this setting. Here,
+training-free means that no task-specific trajectory dataset or fine-tuning run
+is required for a new domain; learned components are used as frozen perception
+modules. Its core configuration combines open-vocabulary target grounding, promptable
+segmentation, RGB-D geometry, WiLoR/MANO hand estimation, fixed
+reach--grasp--lift primitives, minimum-jerk trajectory synthesis, and
+depth-aware rendering. The technical claim is not that these frozen components
+are individually novel, but that a source-scene manipulation task can be made
+auditable through a fixed artifact contract, paired cache-controlled
+evaluation, and deterministic failure attribution. We evaluate lightweight MANO
+refinement and structured primitive parsing as optional modules because they
+expose additional geometric state but do not improve aggregate success. Each
+stage writes a JSON summary and artifact trace. Failures are assigned to a
+deterministic taxonomy: grounding (F1), segmentation (F2), hand estimation
+(F3), contact/grasp (F4), trajectory validation (F5), rendering (F6), and
+schema or instruction failure (F7). This design lets the paper report both
+success and the mechanism of failure.
+
+Our evidence is deliberately paired. On Custom-20 and HO-3D-180, all variants
+within a dataset share the same valid grounding cache, isolating downstream
+design choices from target-localization drift. The results do not establish a
+statistically significant success-rate improvement over B1. Instead, they
+support a configuration and auditability claim: the min-jerk core is the
+recommended \method{} configuration, optional refinement/parsing modules are
+diagnostic ablations, and the logged stages localize failures such as a real
+HO-3D cache bug. Robot-readiness metrics show a mixed profile: \method{} lowers
+peak acceleration and improves the grasp-coverage proxy, while B1 remains
+better on jerk integral, trajectory length, reachability, and penetration
+proxy. The decisive usability check is a separate MuJoCo replay experiment:
+after canonical retargeting, \method{} and B1 both drive a simple Cartesian
+gripper through reach, close, and lift with a low-level latch, and no-latch
+replay exposes the harder direct-tracking regime.
+
+Figure~\ref{fig:pipeline} summarizes this story. The contributions are:
+\begin{itemize}
+  \item a training-free, stage-attributable pipeline for source-scene
+  hand--object animation from one RGB-D image and instruction, with rendered
+  outputs and machine-readable stage artifacts;
+  \item a paired 200-sample ablation protocol that shares grounding cache
+  within each dataset and separates grounding bugs from downstream behavior;
+  \item independent HO-3D metadata evaluation and a cache-bug case study that
+  turn auditability into measured evidence; and
+  \item bounded usability checks: minimum-jerk trajectory data are evaluated by
+  robot-readiness metrics, a wrist-position RRT* reference, MuJoCo replay with
+  a B1 comparison, and a no-latch controller stress test.
+\end{itemize}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=0.98\textwidth]{figures/fig1_pipeline_overview.pdf}
+  \caption{\method{} overview and motivation. A practical RGB-D manipulation
+  brief asks for object localization, hand pose, and language-driven
+  trajectory generation. \method{} converts a source RGB-D scene into
+  auditable intermediate states, rendered hand--object motion, and robot-side
+  trajectory data. A lightweight MuJoCo replay checks whether the generated
+  trajectories can be consumed by a simple controller.}
+  \label{fig:pipeline}
+\end{figure*}
+
+
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Hand--object data and motion synthesis.}
+HO-3D/HOnnotate and DexYCB provide RGB-D hand--object pose annotations, while
+GRAB provides whole-body grasping motion
+\cite{hampali2019ho3d,hampali2020honnotate,chao2021dexycb,taheri2020grab}.
+These resources support pose estimation and motion modeling, but they do not
+directly solve source-scene instruction execution from a new RGB-D image.
+DiffH2O and Text2HOI synthesize 3D hand--object interactions from text and
+object geometry, ContactGen models object-centric grasp contacts, and MEgoHand
+conditions hand motion on egocentric observations and language
+\cite{christen2024diffh2o,cha2024text2hoi,liu2023contactgen,zhou2025megohand}. These approaches are
+motion-centric: their primary output is a motion representation rather than a
+rendered animation that must preserve the pixels, depth ordering, and target
+identity of a supplied scene. \method{} is complementary because it exposes a
+trajectory and a source-scene composition trace.
+
+\paragraph{Pixel-level video generators.}
+Large video models such as CogVideoX, Stable Video Diffusion, and Wan target
+high-quality visual generation \cite{yang2024cogvideox,blattmann2023svd,wanteam2025wan}.
+They are strong pixel generators, but the output does not natively expose the
+object box, metric contact state, MANO hand, primitive sequence, or trajectory
+validator used by robotics workflows. A generated clip can look plausible
+while changing the scene or hiding the source of an error. We therefore avoid
+claiming visual-quality superiority. Our comparison axis is structural:
+\method{} trades pixel realism for explicit intermediate states, source-scene
+preservation, and stage-attributable failures.
+
+\paragraph{Training-free perception components.}
+\method{} builds on existing perception models rather than introducing a new
+grounding, segmentation, or hand-pose network. SAM2 provides promptable masks,
+WiLoR estimates in-the-wild 3D hands, and MANO supplies the articulated hand
+model \cite{ravi2024sam2,potamias2025wilor,romero2017mano}. The technical
+question is whether these components can be assembled into a reproducible,
+auditable manipulation generator whose intermediate states are useful for
+analysis. Our paired ablations and failure audits answer this system question
+rather than evaluating each component in isolation.
+
+\paragraph{Motion planning baselines.}
+Sampling-based motion planners such as RRT* provide a standard reference for
+geometric reachability and obstacle-aware path construction
+\cite{karaman2011sampling}. They solve a different problem from source-scene
+hand animation: a planner can produce a collision-aware wrist path, but it does
+not infer the instructed object, reconstruct an articulated hand, choose grasp
+primitives, or render the source scene. We therefore include RRT* as a
+robot-readiness baseline rather than as a video-generation baseline.
+
+\FloatBarrier
+
+\section{Method}
+\label{sec:method}
+
+\subsection{Task Formulation}
+
+The input is an RGB image $I$, a registered depth map $D$, camera intrinsics
+$K$, and an instruction $q$. The desired output is a rendered sequence
+$\mathcal{V}=\{V_t\}_{t=1}^{T}$ in the original camera view, together with
+structured state $\mathcal{S}$: target label and box, object mask, object
+geometry, hand parameters, action primitives, hand/object trajectory,
+validator status, and failure type. The system is training-free in the
+reported experiments: it runs pretrained perception modules and classical
+trajectory rules without updating weights, reducing per-domain data and
+training cost rather than implying superior accuracy by itself.
+
+\subsection{Scene Grounding and Geometry}
+
+Open-vocabulary grounding predicts a target label and bounding box from the
+instruction, with a local GroundingDINO fallback available for cache repair and
+auditability \cite{liu2024groundingdino}. The selected box prompts
+segmentation, producing a target mask.
+Valid depth pixels inside the mask are back-projected with the camera
+intrinsics to estimate object center, scale, and support-plane context. The
+paired ablation protocol makes this stage explicit: all variants within a
+dataset use the same valid grounding cache. This prevents a downstream
+trajectory variant from appearing better or worse because it received a
+different target box.
+
+\subsection{Hand Reconstruction and Refinement}
+
+The hand stage estimates a MANO hand in camera coordinates using WiLoR, then
+optionally refines the articulated state against 2D keypoints. If
+$\Pi_K(\cdot)$ denotes camera projection and $\mathbf{J}_j$ is the $j$-th MANO
+joint, the refinement minimizes a weighted reprojection loss with a pose prior:
+\begin{equation}
+  \mathcal{L}_{\mathrm{hand}} =
+  \sum_{j=1}^{21} w_j
+  \left\|
+  \Pi_K(\mathbf{J}_j(\boldsymbol{\theta},\boldsymbol{\beta}))
+  - \hat{\mathbf{u}}_j
+  \right\|_1
+  + \lambda\|\boldsymbol{\theta}-\boldsymbol{\theta}_0\|_2^2 .
+\end{equation}
+We optimize this wrist-weighted reprojection loss with Adam and a Gaussian pose
+prior. The ablation shows that this optional module does not uniformly improve
+downstream success, so we treat it as a hand-quality diagnostic rather than as
+the main success driver; implementation hyperparameters are provided in the
+evidence package.
+
+\subsection{Primitive Parsing and Trajectory Synthesis}
+
+\method{} core uses a fixed
+\texttt{approach--grasp--lift--retreat} primitive sequence. The optional parser
+maps instructions, through a rule-validated JSON schema, to primitives such as
+\texttt{approach}, \texttt{grasp}, \texttt{lift}, \texttt{pull},
+\texttt{move}, \texttt{rotate}, \texttt{place}, and \texttt{retreat}; invalid
+schema outputs fall back to deterministic rules. Each primitive emits
+hand/object keyframes relative to the estimated object center and support
+plane. During grasped motion, the object follows the hand under a fixed
+relative transform.
+
+Translations use the minimum-jerk profile
+\begin{equation}
+  s(\tau)=10\tau^3-15\tau^4+6\tau^5,\quad \tau\in[0,1],
+  \label{eq:minjerk}
+\end{equation}
+with spherical interpolation for rotations. This profile follows the classical
+minimum-jerk model of human arm motion and is the quintic polynomial satisfying
+zero boundary velocity and acceleration \cite{flash1985coordination}. Stage 7
+validates the trajectory at the logged frame rate. It rejects trajectories
+with maximum adjacent velocity change at least $0.5\,\mathrm{m/s}$, attached
+hand--object transform error at least $10^{-5}$, or support-plane clearance
+below $-10^{-6}$ m; angular velocity change is logged but not thresholded.
+
+\subsection{Rendering and Evidence Logging}
+
+The renderer projects the articulated hand and moved object into the source
+camera and composites the result with the original scene. It is designed for
+source-scene preservation and inspection rather than photorealism. Every stage
+persists elapsed time, summary JSON, and artifacts. The robot-readiness
+analysis uses documented proxies when dense meshes are not retained:
+reachability is the fraction of frames whose wrist radius lies in the Franka
+workspace shell $[0.2,0.855]$ m; grasp coverage is the angular spread of five
+synthetic fingertip rays around the object center; and penetration proxy is
+the mean support-plane plus object-sphere penetration normalized by 0.07 m,
+with object radius 0.035 m. These definitions are proxy metrics, not full
+physics simulation; the separate MuJoCo replay experiment below tests a
+minimal controller in a physical simulator.
+
+\FloatBarrier
+
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Datasets and Protocol}
+
+We evaluate on 200 RGB-D samples: Custom-20 and HO-3D-180. Custom-20 is a
+20-sample tabletop RGB-D set collected for this study, with diverse
+manipulation instructions and fixed sample identifiers; the processed samples
+and instructions are intended for anonymous-supplement release. HO-3D-180 is
+adapted from the HO-3D-v3 evaluation split with a fixed seed-42 selection
+manifest; raw frames remain under the HO-3D license. Each sample provides a
+source RGB-D image, intrinsics, and an instruction. The paired ablation contains five variants per dataset: B1
+baseline, B1 plus MANO refinement, B1 plus structured parsing, \method{} core,
+and an optional full stack. Within each dataset, all variants share the same
+valid grounding cache.
+
+B1 uses fixed reach--grasp primitives, linear interpolation, and no MANO
+refinement. \method{} core keeps the same fixed primitive sequence but replaces
+linear interpolation with minimum-jerk timing. The optional full stack enables
+MANO refinement, structured parsing, and minimum-jerk interpolation. Success
+requires the pipeline to complete through trajectory validation and rendering;
+F5 denotes a trajectory-validation failure.
+
+\subsection{Cross-Domain Ablation}
+
+Table~\ref{tab:cross_domain_ablation} reports the paired ablation. The result
+is intentionally not a monotonic story. On Custom-20, the B1 baseline succeeds
+on 17/20 samples, while \method{} core and the optional full stack both reach
+20/20. On HO-3D-180, B1 and \method{} core both succeed on 167/180 samples,
+whereas the optional full stack succeeds on 165/180. This Custom-20 completion
+difference is descriptive rather than a statistically significant success-rate
+claim, and \method{} does not improve the HO-3D aggregate count.
+
+\input{tables/table1.tex}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig2_qualitative_renderings.pdf}
+  \caption{Qualitative source-scene renderings from logged outputs. Each row
+  pairs a real source RGB-D frame with the corresponding \method{} rendered
+  output. The compact layout keeps visual evidence close to the paired
+  ablation discussion while showing that the system reuses source-scene pixels
+  and overlays structured hand/object state.}
+  \label{fig:qualitative}
+\end{figure*}
+
+Fig.~\ref{fig:qualitative} shows representative rendered outputs. The clearest
+component effect is minimum-jerk interpolation. On Custom-20,
+min-jerk removes all three B1 F5 failures and reduces mean $\Delta v$ from
+0.338 to 0.109 m/s. On HO-3D-180, min-jerk leaves success unchanged at
+167/180 but reduces mean $\Delta v$ from 0.223 to 0.088 m/s, a 2.53x margin.
+The optional full stack's Custom-20 $\Delta v$ is higher than \method{} core
+because structured parsing and refinement change the generated keyframes before
+the same timing law is applied. This can be useful behaviorally, but it can
+widen the path. MANO refinement and structured parsing do not improve aggregate
+success in this paired run; each slightly reduces success on both datasets. We
+therefore use these components for interpretability and geometry, not as
+unqualified success-rate improvements. Wilson 95\% confidence intervals are
+wide for Custom-20 (B1: 64.0--94.8\%; \method{} core: 83.9--100.0\%) and
+overlap on HO-3D (B1 and \method{} core: 88.0--95.7\%). Paired exact tests on
+success outcomes are not significant for either dataset (Custom-20: three
+\method-only successes and zero B1-only successes, $p=0.250$; HO-3D-180: eight
+\method-only successes and ten B1-only successes, $p=0.815$).
+
+\paragraph{Independent HO-3D metadata check.}
+Because the adapted HO-3D task starts from single RGB-D frames and synthesizes
+new manipulation trajectories, the evaluation metadata does not define a
+ground-truth trajectory ADE/FDE target or 21-joint contact-frame target for the
+generated motion. It does, however, provide an independent check of the
+perception state before trajectory synthesis. Against HO-3D metadata,
+\method{} core obtains 6.62 cm mean wrist 3D error, 22.7 px mean wrist
+reprojection error, 0.636 mean object-box IoU, and 0.711 mean hand-box IoU.
+The optional full stack obtains 6.96 cm mean wrist error and 0.636 object-box
+IoU. This supports the configuration choice: the best-success \method{} core is
+not worse than the optional stack on available ground-truth alignment, while
+avoiding its two additional HO-3D failures.
+
+\paragraph{Auditability case study.}
+The stage logs also produced a practical audit result. An obsolete HO-3D run
+reported 100/180 success. Inspecting the 69 F1 failures localized the cause to
+missing local GroundingDINO cache entries for a contiguous potted-meat-can
+subset, rather than to hand reconstruction, trajectory synthesis, or
+rendering. After repairing the cache, every paired HO-3D variant was rerun with
+the same repaired grounding inputs: B1 and \method{} core both reached
+167/180, while the optional full stack reached 165/180. Thus the bug changed
+absolute success counts but did not create the relative comparison. This is a
+concrete evaluation of the auditability claim: the logged stage artifacts
+identified the failed stage, the missing artifact, and the effect of the
+repair.
+
+\subsection{Positioning Against External Method Families}
+
+Table~\ref{tab:baseline_comparison} positions external method families without
+turning incompatible tasks into artificial losses. Cosmos-Predict1
+\cite{nvidia2025cosmos}, Wan-2, Stable Video Diffusion, DiffH2O, Text2HOI, and
+ContactGen-style systems address different task formulations: they do not
+directly output source-scene, instruction-grounded hand--object animation with
+stage logs. To add a concrete cross-method number without forcing task
+equivalence, we evaluate the official DiffH2O public generated output file with
+the same scale-insensitive wrist smoothness metrics used in
+Sec.~\ref{sec:trajectory_robustness}: its 16 generated GRAB sequences have
+normalized jerk 96.4k and SPARC -1.87. A direct LLM-trajectory baseline was
+attempted with qwen-vl-max and API-served LLM endpoints, but no backend
+produced valid schema-conforming completions in the five-sample preflight. The
+other quantitative external baseline we report is the RRT* wrist-planning
+subtask comparison in Table~\ref{tab:robot_readiness}, where the success
+criterion is path planning under workspace, plane, and object-sphere
+constraints rather than end-to-end animation completion.
+
+\input{tables/table2.tex}
+
+\subsection{Trajectory Robustness}
+\label{sec:trajectory_robustness}
+
+Figure~\ref{fig:trajectory_profiles} shows representative paired velocity
+cases, and Fig.~\ref{fig:trajectory_scatter} summarizes all 200 paired rows. The
+trajectory evidence supports a bounded claim: minimum-jerk improves the
+velocity-smoothness quantity checked by the Stage-7 validator. Because the
+validator itself includes a velocity-change threshold, we also compute
+threshold-independent smoothness metrics from the same reconstructed 24-frame
+wrist trajectories. On 176 paired samples, \method{} core has lower
+dimensionless normalized jerk than B1 (7418 vs. 11179, Wilcoxon
+$p=4.3{\times}10^{-29}$) and higher SPARC speed-profile smoothness
+(-1.94 vs. -2.82, $p=1.2{\times}10^{-30}$). These metrics strengthen the
+smoothness claim without turning it into proof of global physical realism or
+robot execution precision. On Custom-20, linear interpolation fails three
+samples that min-jerk passes. On HO-3D-180, linear-fail/min-jerk-pass occurs
+in eight samples, although both methods also fail in some hard cases.
+
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=0.90\linewidth]{figures/fig4_trajectory_profiles.pdf}
+  \caption{Representative paired velocity-change cases. Bars compare maximum
+  adjacent velocity change for minimum-jerk and linear interpolation. The
+  dashed line marks the Stage-7 $0.5\,\mathrm{m/s}$ threshold.}
+  \label{fig:trajectory_profiles}
+\end{figure}
+
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=0.90\linewidth]{figures/fig5_paired_trajectory_scatter.pdf}
+  \caption{Paired trajectory robustness. Points below the diagonal favor
+  minimum-jerk. The threshold lines mark the Stage-7 $0.5\,\mathrm{m/s}$
+  validator boundary.}
+  \label{fig:trajectory_scatter}
+\end{figure}
+
+\subsection{Robot-Readiness and Learnability}
+
+Table~\ref{tab:robot_readiness} reports six robot-readiness metrics and adds a
+real RRT* wrist-position planner. The \method{} metric set has 187 successful
+trajectories; RRT* uses the 186-sample artifact-complete subset and planned
+129 paths under a 30-second budget. Failed samples were logged and were not
+replaced by a fallback path. The result is mixed. \method{} gives the best maximum
+acceleration norm (0.476) and grasp angular coverage proxy (0.524). B1 gives
+the best jerk integral and shortest trajectory length. RRT* gives the best
+reachability ratio and penetration proxy among planned samples, as expected
+from a geometric planner, but it does not provide task-aware hand
+configuration, source-scene rendering, or stage-attributable failure traces.
+Mechanistically, structured lift and retreat primitives can push the wrist
+toward workspace boundaries and lengthen paths, while the clamped spline used
+for reconstructed evidence can introduce additional jerk near segment
+boundaries. The correct interpretation is a trade-off: \method{} prioritizes
+velocity safety and grasp configuration over shortest-path behavior and
+conservative workspace margins.
+
+\input{tables/table3.tex}
+
+The most direct data-usability test is robot replay. We retargeted successful
+\method{} and B1 trajectories to a canonical tabletop MuJoCo scene with a
+Cartesian wrist and a parallel gripper. With a contact/proximity-gated
+low-level grasp latch, both methods replayed reliably: \method{} succeeded in
+187/187 scenes and B1 in 184/184. Without the latch, direct position tracking
+was much harder and succeeded in 52/187 \method{} scenes versus 44/184 B1
+scenes. Thus the latch result shows controller consumability, while the
+no-latch condition is a stress test of approach precision. This is not a
+real-robot transfer claim; it shows that the generated trajectories can be
+converted into robot-side waypoints that drive a simple physical simulation.
+
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/fig8_mujoco_replay_feasibility.pdf}
+  \caption{MuJoCo replay feasibility. Generated wrist trajectories are
+  canonically retargeted to a tabletop Cartesian gripper. With a
+  contact/proximity-gated low-level latch, \method{} succeeds in 187/187
+  replays and B1 in 184/184; without the latch, direct tracking succeeds in
+  52/187 and 44/184 cases, respectively.}
+  \label{fig:mujoco_replay}
+\end{figure}
+
+\subsection{Efficiency and Instruction Breakdown}
+
+The paired runs average 2.78 seconds per sample from persisted timing logs;
+rendering and grounding account for 38.0\% and 31.1\% of runtime.
+Instruction-type analysis shows that fixed primitives
+solve many reach--grasp cases, whereas pull, rotate, move, open, and unplug
+instructions require more faithful primitive conditioning.
+
+\FloatBarrier
+
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\method{} is best understood as a systems and data-usability contribution for
+source-scene HOI generation. It does not aim to beat large video generators on
+pixel realism, and this paper does not provide a quantitative external
+video-generation baseline. This limits competitive claims against prior HOI
+synthesis methods; Table~\ref{tab:baseline_comparison} should be read as task
+positioning rather than a leaderboard. Instead, \method{} exposes information
+that pixel generators usually hide: target selection, geometry, hand state,
+primitive sequence, trajectory validation, and failure cause. The MuJoCo replay study
+changes the role of these artifacts from diagnostic by-products to usable
+robot-side data: after canonical retargeting and a simple low-level grasp
+latch, all successful \method{} core trajectories drove a simulated controller
+through reach, close, and lift. The matching B1 latch result shows that this is
+a controller-consumability check rather than a unilateral SceneHand advantage;
+the no-latch replay provides the stricter approach-precision stress test.
+
+The main experimental conclusion is also narrower than a standard ``ours is
+better'' claim. Minimum-jerk interpolation reliably improves the measured
+velocity-change distribution, especially on Custom-20. The effect is partly
+aligned with the validator definition, but normalized jerk and SPARC provide a
+second, threshold-independent smoothness check in the same direction. This is
+why the paper defines \method{} as the best-success min-jerk core and reports
+MANO refinement and structured parsing as optional modules. The optional full stack does not
+dominate B1 on HO-3D success, so it should not be read as the flagship
+configuration. Robot-readiness
+metrics show a real trade-off: better peak acceleration and grasp coverage
+come with worse jerk integral, path length, reachability, and penetration
+proxy. These mixed findings should remain in the paper because they make the
+method's behavior interpretable rather than over-claimed.
+
+The RRT* and MuJoCo results sharpen the boundary. A planner is stronger on
+pure workspace validity and penetration proxy when it finds a path, while
+\method{} provides task-aware hand configuration and a rendered, inspectable
+manipulation record. MuJoCo replay then asks a different question: whether the
+generated trajectories can be consumed by a controller at all.
+This means the contribution should not be framed as motion-planning optimality
+or real-robot control. The more defensible claim is that \method{} connects
+perception, hand reconstruction, primitive-conditioned trajectory generation,
+rendering, failure attribution, and simulation replay in one auditable
+source-scene data pipeline.
+
+Several limitations remain. First, the robot-readiness analysis uses proxies
+because dense per-frame hand/object meshes were not retained for every run;
+the jerk integral is affected by trajectory reconstruction and therefore
+characterizes logged evidence rather than a perfect direct measurement of the
+original generator. Second, the MuJoCo replay uses a
+canonical tabletop retargeting and a contact/proximity-gated low-level latch.
+It is evidence that the trajectory data are controller-consumable, not evidence
+of dexterous real-robot grasping. Third, the RRT* baseline plans wrist
+position only and copies rotation from the matched reconstructed trajectory,
+so it is a controlled geometric planning reference rather than a full
+hand--object synthesis system. Fourth, current API-served VLMs did not yield
+valid schema-conforming direct trajectory
+completions in our preflight, so this is not a valid performance estimate.
+Human preference evaluation and manual grounding-mask audit are left to future
+work. Finally, the HO-3D cache bug demonstrates that structured pipelines
+still require careful artifact management; the corrected paired results
+reported here replace the obsolete 100/180 run.
+
+\FloatBarrier
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We presented \method, a training-free pipeline for auditable source-scene
+hand--object trajectory data from RGB-D instructions. The system converts a
+single scene and instruction into rendered manipulation evidence, structured
+intermediate states, deterministic failure labels, and trajectory artifacts. On
+a 200-sample paired evaluation, \method{} core matches B1 on HO-3D success and
+has a descriptive Custom-20 gain, with the clearest component effect coming
+from minimum-jerk trajectory synthesis. The main usability sanity check is
+MuJoCo replay: successful \method{} and B1 trajectories can be retargeted to a
+simple Cartesian gripper with a low-level latch, while no-latch replay exposes
+the expected controller precision gap. The broader implication is that
+structured, auditable manipulation pipelines can complement pixel-level world
+models and classical planners by providing inspectable trajectory data,
+source-scene renderings, simulation-replay evidence, and reproducible failure
+analysis.
+
+\noindent\textbf{Code.} Code and lightweight evidence will be released at
+\url{https://github.com/your-username/SceneHand}.
+
+\bibliographystyle{splncs04}
+\bibliography{main}
+
+\end{document}

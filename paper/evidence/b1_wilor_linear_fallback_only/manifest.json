@@ -1,0 +1,9 @@
+{
+  "experiment_name": "b1_wilor_linear",
+  "timestamp": "2026-06-19 18:16:01",
+  "git_commit": null,
+  "python": "3.10.18 | packaged by conda-forge | (main, Jun  4 2025, 14:45:41) [GCC 13.3.0]",
+  "platform": "Linux-5.15.0-136-generic-x86_64-with-glibc2.31",
+  "cwd": "/home/wt/pengyue",
+  "logs_root": "logs/2026-06-19/b1_wilor_linear"
+}

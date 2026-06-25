@@ -1,0 +1,18 @@
+\begin{table*}[!t]
+\centering
+\caption{Cross-domain paired ablation. Each dataset uses a shared valid grounding cache across all five variants, so differences reflect downstream design choices rather than target-localization drift. $\Delta v$ is the mean maximum adjacent velocity change in m/s. SceneHand core is the recommended configuration; MANO refinement and structured parsing are reported as ablation comparisons, not recommended configurations.}
+\label{tab:cross_domain_ablation}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Variant & Custom-20 success & C20 F5 & C20 $\Delta v$ & HO-3D-180 success & HO F5 & HO $\Delta v$ \\
+\midrule
+B1 baseline & 17/20 & 3 & 0.338 & 167/180 & 8 & 0.223 \\
+B1 + MANO refinement & 16/20 & 4 & 0.324 & 166/180 & 9 & 0.223 \\
+B1 + structured parsing & 16/20 & 4 & 0.340 & 165/180 & 10 & 0.224 \\
+\method{} (core) & 20/20 & 0 & 0.109 & 167/180 & 8 & 0.088 \\
+Optional full stack & 20/20 & 0 & 0.159 & 165/180 & 10 & 0.088 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

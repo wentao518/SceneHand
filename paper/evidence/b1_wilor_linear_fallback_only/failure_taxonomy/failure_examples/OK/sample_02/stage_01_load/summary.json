@@ -1,0 +1,23 @@
+{
+  "stage_index": 1,
+  "stage_name": "load",
+  "elapsed_seconds": 0.01286662799975602,
+  "status": "success",
+  "inputs": {
+    "sample_dir": "data/samples_v1_canonical/sample_02"
+  },
+  "outputs": {
+    "sample_id": "sample_02",
+    "instruction": "Grasp the orange inside the basket.",
+    "rgb_shape": [
+      720,
+      1280,
+      3
+    ],
+    "depth_shape": [
+      720,
+      1280
+    ],
+    "valid_depth_ratio": 0.9504557291666667
+  }
+}

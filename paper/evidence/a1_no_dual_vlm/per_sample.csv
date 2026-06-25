@@ -1,0 +1,21 @@
+sample_id,status,seconds,predicted_label,strict_match,normalized_match,failure_type,grounding_mode,grounding_final_source,grounding_fallback_used,proxy_ga_pass,mask_npy_png_iou,keypoint_mean_error_before_px,keypoint_mean_error_after_px,trajectory_validation_passed,max_velocity_delta_mps,retry_count
+sample_01,success,22.371278494999842,Sprite,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,True,True,1.0,21.587837515078967,10.076682029067175,True,0.06523882898304603,0
+sample_02,success,15.125197859000082,orange,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,10.203756907682683,4.607956121616969,True,0.056090942234679156,0
+sample_03,success,20.646314743999937,Mac laptop,False,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,11.815534301908908,5.069803707756795,True,0.2335921399636515,0
+sample_04,success,15.07659620299978,vase,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,33.155385578725266,6.459320054157556,True,0.4712182614086424,0
+sample_05,success,14.815585171999828,black magnetic stone,False,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,36.29424652308216,4.563959817870964,True,0.04257391692781654,0
+sample_06,success,13.872715756000161,key,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,21.77895132764081,6.039557284825136,True,0.07517894152842526,0
+sample_07,success,14.921854852000024,umbrella,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,30.32412693631697,6.309508504761269,True,0.10998450408875061,0
+sample_08,success,16.92121381400011,Turn on the faucet.,False,False,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,24.069980028965986,8.115589781995514,True,0.19866725430227655,0
+sample_09,success,17.442403104999812,purple clay teapot,False,False,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,16.628408269933942,6.22791582983747,True,0.0701688840016115,0
+sample_10,success,15.418143680999947,Coke,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,26.226456051665483,5.341275541985785,True,0.04281634411093442,0
+sample_11,success,15.600865883999859,door,True,True,F2,local_fallback,IDEA-Research/grounding-dino-base,False,False,,13.33279579673309,6.884010920961775,True,0.4922285140535428,0
+sample_12,success,13.85993499999995,mouse,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,27.792002773732108,4.930199640555335,True,0.044062757236579604,0
+sample_13,success,13.091159202999961,water cup,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,,,True,0.092221752927606,0
+sample_14,success,12.284684194999954,electric fan,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,27.976334312490653,6.623271047427382,True,0.04519663104333607,0
+sample_15,success,14.510771741000099,headphones,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,52.10665441274752,6.557483394570366,True,0.08893430553923236,0
+sample_16,success,14.180641439999818,trash can,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,25.572082793102417,5.460059547348124,True,0.17577049782520726,0
+sample_17,success,15.486977848999913,Unplug charger,False,False,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,34.12385356332736,6.100101732559566,True,0.07087985110056286,0
+sample_18,success,16.488488452999945,red whiteboard marker,False,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,27.36510013231903,6.248477855914517,True,0.15212887394021063,0
+sample_19,success,15.500466001000177,cardboard box,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,30.334476201755447,6.125879506061027,True,0.08789474284627372,0
+sample_20,success,17.434295653999925,clothes hanger,True,True,OK,local_fallback,IDEA-Research/grounding-dino-base,False,True,1.0,16.26658565682103,8.359697483933008,True,0.0856058451451731,0

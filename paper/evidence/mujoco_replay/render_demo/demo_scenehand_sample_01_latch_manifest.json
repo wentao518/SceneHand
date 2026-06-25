@@ -1,0 +1,24 @@
+{
+  "method": "scenehand",
+  "dataset": "custom",
+  "sample_id": "sample_01",
+  "instruction": "Grasp the Sprite.",
+  "latch_enabled": true,
+  "trajectory_profile": "min_jerk",
+  "trajectory_source": "reconstructed_from_stage_summaries",
+  "frames": 96,
+  "fps": 24,
+  "success": true,
+  "max_lift_m": 0.1807585884254839,
+  "approach_distance_m": 0.10713526772571,
+  "contact_steps": 116,
+  "latched": true,
+  "latch_step": 96,
+  "artifacts": {
+    "video": "/home/wt/pengyue/paper/evidence/mujoco_replay/render_demo/demo_scenehand_sample_01_latch.mp4",
+    "start": "/home/wt/pengyue/paper/evidence/mujoco_replay/render_demo/demo_scenehand_sample_01_latch_start.png",
+    "grasp": "/home/wt/pengyue/paper/evidence/mujoco_replay/render_demo/demo_scenehand_sample_01_latch_grasp.png",
+    "lift": "/home/wt/pengyue/paper/evidence/mujoco_replay/render_demo/demo_scenehand_sample_01_latch_lift.png",
+    "contact_sheet": "/home/wt/pengyue/paper/evidence/mujoco_replay/render_demo/demo_scenehand_sample_01_latch_contact_sheet.png"
+  }
+}

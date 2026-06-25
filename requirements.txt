@@ -1,0 +1,23 @@
+# M0 runtime dependencies. Heavy model/rendering dependencies are added in the
+# milestone that first uses them so the M0 data contract remains independently testable.
+numpy>=1.23,<2.0
+opencv-python-headless>=4.8,<5
+openai>=1.30,<2
+scipy>=1.10,<2
+matplotlib>=3.7,<4
+pyrender>=0.1.45,<1
+trimesh>=4,<5
+PyOpenGL>=3.1,<4
+
+# M1 object grounding, segmentation, and RGB-D geometry.
+torch>=2.2,<3
+torchvision>=0.17,<1
+# SAM2 first shipped in the stable transformers 4.56.0 release.
+transformers>=4.56,<6
+accelerate>=0.30,<2
+Pillow>=10,<13
+open3d>=0.18,<1
+
+# M2 hand estimation and MANO forward.
+smplx>=0.1.28,<1
+wilor_mini @ git+https://github.com/warmshao/WiLoR-mini.git

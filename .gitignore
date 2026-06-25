@@ -1,0 +1,34 @@
+# Local credentials and environments
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large data, model weights, and generated runs
+data/
+logs/
+weights/
+models/
+backups/
+results/
+user_study/videos/
+*.mp4
+*.zip
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.npy
+*.npz
+*.pkl
+*.glb
+*.obj
+*.ply
+
+# Paper build byproducts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg

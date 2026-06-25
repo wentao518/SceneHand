@@ -1,0 +1,72 @@
+{
+  "stage_index": 2,
+  "stage_name": "grounding",
+  "elapsed_seconds": 12.50530425299985,
+  "status": "success",
+  "inputs": {
+    "instruction": "Grasp the orange inside the basket.",
+    "refresh_grounding": true
+  },
+  "outputs": {
+    "vlm_raw_target_label": "orange",
+    "vlm_votes": {
+      "sample_id": "sample_02",
+      "instruction": "Grasp the orange inside the basket.",
+      "payloads": {
+        "plus": {
+          "target": "orange",
+          "bbox": [
+            648,
+            471,
+            783,
+            560
+          ],
+          "_backend": "api"
+        },
+        "max": {
+          "target": "orange",
+          "bbox": [
+            503,
+            667,
+            610,
+            794
+          ],
+          "_backend": "api"
+        }
+      },
+      "targets": {
+        "plus": "orange",
+        "max": "orange"
+      },
+      "bbox_plus": [
+        829.44,
+        339.12,
+        1002.24,
+        403.2
+      ],
+      "bbox_max": [
+        643.84,
+        480.24,
+        780.8,
+        571.68
+      ],
+      "iou": 0.0,
+      "agreement": false,
+      "single_model": false,
+      "final_bbox": [
+        643.84,
+        480.24,
+        780.8,
+        571.68
+      ],
+      "final_source": "qwen3-vl-32b-thinking"
+    },
+    "clip_arbitration": null,
+    "final_bbox": [
+      643.84,
+      480.24,
+      780.8,
+      571.68
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "stage_index": 5,
+  "stage_name": "hand",
+  "elapsed_seconds": 0.11732481799981542,
+  "status": "success",
+  "inputs": {
+    "object_center": [
+      -0.05904103070497513,
+      -0.03818967938423157,
+      0.8550000190734863
+    ]
+  },
+  "outputs": {
+    "wilor_confidence": null,
+    "hand_bbox": [
+      884.0,
+      314.0,
+      1140.0,
+      461.0
+    ],
+    "wrist_3d": [
+      0.34820714592933655,
+      -0.004349273629486561,
+      0.7200000286102295
+    ],
+    "mano_refine": null,
+    "keypoint_error_before": null,
+    "keypoint_error_after": null,
+    "final_wrist_3d": [
+      0.34820714592933655,
+      -0.004349273629486561,
+      0.7200000286102295
+    ],
+    "wrist_before": {
+      "score": 0.5,
+      "distance_px": 7.579344635820674,
+      "distance_score": 1.0,
+      "skin_ratio": 0.07555555555555556,
+      "skin_score": 0.5,
+      "mediapipe": {
+        "detected": true,
+        "wrist_2d": [
+          1079.093994140625,
+          368.8377380371094
+        ],
+        "handedness": "right"
+      },
+      "reasons": [
+        "skin ratio at WiLoR wrist is 0.076"
+      ]
+    },
+    "wrist_after": {
+      "score": 0.5,
+      "distance_px": 7.579344635820674,
+      "distance_score": 1.0,
+      "skin_ratio": 0.07555555555555556,
+      "skin_score": 0.5,
+      "mediapipe": {
+        "detected": true,
+        "wrist_2d": [
+          1079.093994140625,
+          368.8377380371094
+        ],
+        "handedness": "right"
+      },
+      "reasons": [
+        "skin ratio at WiLoR wrist is 0.076"
+      ]
+    },
+    "wrist_depth_before": {
+      "score": 1.0,
+      "depth_wilor_m": 0.7200000286102295,
+      "depth_observed_m": 0.7200000286102295,
+      "disagreement_cm": 0.0,
+      "depth_hole": false,
+      "reasons": []
+    },
+    "wrist_depth_after": {
+      "score": 1.0,
+      "depth_wilor_m": 0.7200000286102295,
+      "depth_observed_m": 0.7200000286102295,
+      "disagreement_cm": 0.0,
+      "depth_hole": false,
+      "reasons": []
+    },
+    "wrist_face_check": {
+      "score": 1.0,
+      "wrist_2d": [
+        1086.494873046875,
+        367.2026672363281
+      ],
+      "face_count": 0,
+      "reasons": []
+    }
+  }
+}

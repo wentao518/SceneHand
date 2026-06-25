@@ -1,0 +1,95 @@
+{
+  "method": "RRT* planned",
+  "planner": {
+    "state_space": "3D wrist xyz",
+    "step_size_m": 0.02,
+    "max_iterations": 5000,
+    "goal_bias": 0.1,
+    "rewiring_radius_m": 0.1,
+    "goal_tolerance_m": 0.035,
+    "seed": 42,
+    "time_budget_seconds": 30.0,
+    "has_rewiring": true
+  },
+  "n_candidates": 186,
+  "n_success": 129,
+  "n_failed": 57,
+  "metrics": {
+    "jerk_integral": {
+      "mean": 2.891027733698827,
+      "median": 2.901849626582501,
+      "std": 0.7249807818769975,
+      "n": 129
+    },
+    "max_acceleration_norm": {
+      "mean": 0.6108209838141532,
+      "median": 0.6128997892943029,
+      "std": 0.1387886972145214,
+      "n": 129
+    },
+    "trajectory_length_m": {
+      "mean": 0.4997550629971258,
+      "median": 0.47250257423285247,
+      "std": 0.10128614948279398,
+      "n": 129
+    },
+    "reachable_frame_ratio": {
+      "mean": 1.0,
+      "median": 1.0,
+      "std": 0.0,
+      "n": 129
+    },
+    "grasp_angular_coverage_proxy": {
+      "mean": 0.507788854960042,
+      "median": 0.4872396524246459,
+      "std": 0.07699317405373263,
+      "n": 129
+    },
+    "mean_penetration_ratio": {
+      "mean": 0.016745828863561796,
+      "median": 0.01541655481971523,
+      "std": 0.006829889928565112,
+      "n": 129
+    }
+  },
+  "notes": [
+    "RRT* plans wrist xyz only; wrist rotation is copied from the matched SceneHand reconstructed trajectory for controlled position-planning comparison.",
+    "Failed RRT* samples are not replaced by linear interpolation or any fallback path."
+  ],
+  "jerk_integral": {
+    "mean": 2.891027733698827,
+    "median": 2.901849626582501,
+    "std": 0.7249807818769975,
+    "n": 129
+  },
+  "max_acceleration_norm": {
+    "mean": 0.6108209838141532,
+    "median": 0.6128997892943029,
+    "std": 0.1387886972145214,
+    "n": 129
+  },
+  "trajectory_length_m": {
+    "mean": 0.4997550629971258,
+    "median": 0.47250257423285247,
+    "std": 0.10128614948279398,
+    "n": 129
+  },
+  "reachable_frame_ratio": {
+    "mean": 1.0,
+    "median": 1.0,
+    "std": 0.0,
+    "n": 129
+  },
+  "grasp_angular_coverage_proxy": {
+    "mean": 0.507788854960042,
+    "median": 0.4872396524246459,
+    "std": 0.07699317405373263,
+    "n": 129
+  },
+  "mean_penetration_ratio": {
+    "mean": 0.016745828863561796,
+    "median": 0.01541655481971523,
+    "std": 0.006829889928565112,
+    "n": 129
+  }
+}

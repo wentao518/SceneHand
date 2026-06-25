@@ -1,0 +1,52 @@
+{
+  "sample_id": "sample_02",
+  "instruction": "Grasp the orange inside the basket.",
+  "payloads": {
+    "plus": {
+      "target": "orange",
+      "bbox": [
+        648,
+        471,
+        783,
+        560
+      ],
+      "_backend": "api"
+    },
+    "max": {
+      "target": "the orange inside the basket",
+      "bbox": [
+        503,
+        669,
+        610,
+        795
+      ],
+      "_backend": "api"
+    }
+  },
+  "targets": {
+    "plus": "orange",
+    "max": "the orange inside the basket"
+  },
+  "bbox_plus": [
+    829.44,
+    339.12,
+    1002.24,
+    403.2
+  ],
+  "bbox_max": [
+    643.84,
+    481.68,
+    780.8,
+    572.4
+  ],
+  "iou": 0.0,
+  "agreement": false,
+  "single_model": false,
+  "final_bbox": [
+    643.84,
+    481.68,
+    780.8,
+    572.4
+  ],
+  "final_source": "qwen3-vl-32b-thinking"
+}

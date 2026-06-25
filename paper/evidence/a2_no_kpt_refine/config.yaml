@@ -1,0 +1,7 @@
+experiment: a2_no_kpt_refine
+seed: 42
+input_dir: data/samples_v1_canonical
+grounding: dual_vlm_with_existing_fallback
+mano_refinement: disabled
+parser_backend: local
+trajectory: min_jerk

@@ -1,0 +1,37 @@
+{
+  "sample_id": "sample_02",
+  "instruction": "Grasp the orange inside the basket.",
+  "payloads": {
+    "plus": {
+      "target": "orange",
+      "bbox": [
+        505.3789978027344,
+        668.380126953125,
+        611.9384155273438,
+        795.607666015625
+      ],
+      "score": 0.6634721755981445
+    },
+    "max": null
+  },
+  "targets": {
+    "plus": "orange"
+  },
+  "bbox_plus": [
+    646.8851171875,
+    481.23369140625,
+    783.281171875,
+    572.83751953125
+  ],
+  "bbox_max": null,
+  "iou": null,
+  "agreement": null,
+  "single_model": true,
+  "final_bbox": [
+    646.8851171875,
+    481.23369140625,
+    783.281171875,
+    572.83751953125
+  ],
+  "final_source": "IDEA-Research/grounding-dino-base"
+}

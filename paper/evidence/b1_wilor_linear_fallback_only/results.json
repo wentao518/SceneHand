@@ -1,0 +1,269 @@
+{
+  "experiment_name": "b1_wilor_linear",
+  "metrics": {
+    "logs_root": "logs/2026-06-19/b1_wilor_linear",
+    "strict_ifa": 0.7,
+    "strict_correct": 14,
+    "normalized_ifa": 0.85,
+    "normalized_correct": 17,
+    "proxy_ga": 1.0,
+    "ga_source": "sam2_self_consistency",
+    "mean_inference_time_seconds": 11.077437214150018,
+    "mean_per_stage_time_seconds": {
+      "load": 0.013690351099967302,
+      "grounding": 10.876283383499914,
+      "segmentation": 0.14048301299997093,
+      "geometry": 0.3605029518500714,
+      "hand": 0.13175451069994323,
+      "parse": 9.08860001800349e-06,
+      "trajectory": 0.3495117580499937,
+      "render": 0.8923375745293924
+    },
+    "failure_distribution": {
+      "OK": 16,
+      "F1": 0,
+      "F2": 1,
+      "F3": 0,
+      "F4": 0,
+      "F5": 3,
+      "F6": 0,
+      "F7": 0
+    },
+    "gmp_gb": null,
+    "gmp_status": "not recorded by scripts/run_inference_20.py in this run",
+    "success_samples": [
+      "sample_01",
+      "sample_02",
+      "sample_03",
+      "sample_04",
+      "sample_05",
+      "sample_06",
+      "sample_07",
+      "sample_08",
+      "sample_09",
+      "sample_10",
+      "sample_12",
+      "sample_14",
+      "sample_15",
+      "sample_17",
+      "sample_18",
+      "sample_20"
+    ],
+    "failed_samples": [
+      "sample_11",
+      "sample_13",
+      "sample_16",
+      "sample_19"
+    ],
+    "main_normalized_ifa": 0.85,
+    "normalized_ifa_gap_main_minus_b1": 0.0,
+    "thesis_threatening_finding": true,
+    "caveats": [
+      "Stage 2 used local fallback because DashScope VLM credentials were unavailable.",
+      "Proxy GA is SAM2 self-consistency only.",
+      "GMP was not instrumented."
+    ]
+  },
+  "per_sample": [
+    {
+      "sample_id": "sample_01",
+      "predicted_label": "Sprite",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_01/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_01/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_01/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_02",
+      "predicted_label": "orange",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_02/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_02/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_02/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_03",
+      "predicted_label": "Mac laptop",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_03/stage_02_grounding/summary.json",
+      "strict_ifa": "False",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_03/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_03/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_04",
+      "predicted_label": "vase",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_04/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_04/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_04/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_05",
+      "predicted_label": "black magnetic stone",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_05/stage_02_grounding/summary.json",
+      "strict_ifa": "False",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_05/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_05/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_06",
+      "predicted_label": "key",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_06/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_06/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_06/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_07",
+      "predicted_label": "umbrella",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_07/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_07/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_07/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_08",
+      "predicted_label": "Turn on the faucet.",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_08/stage_02_grounding/summary.json",
+      "strict_ifa": "False",
+      "normalized_ifa": "False",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_08/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_08/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_09",
+      "predicted_label": "purple clay teapot",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_09/stage_02_grounding/summary.json",
+      "strict_ifa": "False",
+      "normalized_ifa": "False",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_09/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_09/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_10",
+      "predicted_label": "Coke",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_10/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_10/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_10/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_11",
+      "predicted_label": "door",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_11/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "F2",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_11/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_11/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_12",
+      "predicted_label": "mouse",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_12/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_12/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_12/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_13",
+      "predicted_label": "water cup",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_13/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "F5",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_13/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_13/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_14",
+      "predicted_label": "electric fan",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_14/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_14/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_14/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_15",
+      "predicted_label": "headphones",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_15/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_15/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_15/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_16",
+      "predicted_label": "trash can",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_16/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "F5",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_16/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_16/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_17",
+      "predicted_label": "Unplug charger",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_17/stage_02_grounding/summary.json",
+      "strict_ifa": "False",
+      "normalized_ifa": "False",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_17/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_17/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_18",
+      "predicted_label": "red whiteboard marker",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_18/stage_02_grounding/summary.json",
+      "strict_ifa": "False",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_18/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_18/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_19",
+      "predicted_label": "cardboard box",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_19/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "F5",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_19/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_19/stage_07_trajectory/summary.json"
+    },
+    {
+      "sample_id": "sample_20",
+      "predicted_label": "clothes hanger",
+      "predicted_label_source_file": "logs/2026-06-19/b1_wilor_linear/sample_20/stage_02_grounding/summary.json",
+      "strict_ifa": "True",
+      "normalized_ifa": "True",
+      "failure_type": "OK",
+      "stage2_summary": "logs/2026-06-19/b1_wilor_linear/sample_20/stage_02_grounding/summary.json",
+      "stage7_summary": "logs/2026-06-19/b1_wilor_linear/sample_20/stage_07_trajectory/summary.json"
+    }
+  ]
+}

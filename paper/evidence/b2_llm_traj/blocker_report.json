@@ -1,0 +1,20 @@
+{
+  "status": "blocked",
+  "reason": "No backend completed the 5-sample schema preflight.",
+  "attempts": [
+    {
+      "backend": "qwen-vl-max",
+      "result": "sample_01 APIConnectionError after long timeout; terminated as unavailable"
+    },
+    {
+      "backend": "API-served LLM endpoint A",
+      "result": "first visual request hung beyond timeout window; terminated; specific endpoint model ID omitted because it is not a stable public baseline name"
+    },
+    {
+      "backend": "API-served LLM endpoint B",
+      "result": "first visual request hung beyond timeout window; terminated; specific endpoint model ID omitted because it is not a stable public baseline name"
+    }
+  ],
+  "full_200_run_started": false,
+  "estimated_api_cost_usd": 0.0
+}

@@ -1,0 +1,181 @@
+sample_id,dataset,target_name,visible_fraction,status,failure_type,bbox_iou,bbox_iou_50,mask_iou,mask_iou_50,hand_success,keypoint_error_before_px,keypoint_error_after_px,trajectory_reached,trajectory_pass,max_velocity_delta_mps,render_success,seconds
+sample_021,HO-3D v3,pitcher,,success,OK,0.8254635543637764,True,,False,True,128.67756777298408,14.620031451575558,True,True,0.10229538819453586,True,4.246928774999105
+sample_022,HO-3D v3,pitcher,,success,OK,0.6988360180909898,True,,False,True,17.639247520226952,6.368929640564077,True,True,0.11508704380536383,True,2.4869072679994133
+sample_023,HO-3D v3,pitcher,,failed,F5,0.47830705530269907,False,,False,True,125.28626934764377,5.270791820488012,True,False,,False,
+sample_024,HO-3D v3,pitcher,,failed,F5,0.5797042266669671,True,,False,True,19.237236718163704,6.496467277907803,True,False,,False,
+sample_025,HO-3D v3,pitcher,,success,OK,0.47614396709083084,False,,False,True,23.58190418323589,9.406172284733595,True,True,0.17246462771825877,True,2.539520836999145
+sample_026,HO-3D v3,pitcher,,success,OK,0.566535761783821,True,,False,True,22.883891692573098,6.0936750504883905,True,True,0.11829589720104647,True,2.363757324001199
+sample_027,HO-3D v3,pitcher,,success,OK,0.6548337609839074,True,,False,True,20.82040251472326,7.808401050760362,True,True,0.14344777411921555,True,2.7594441960009135
+sample_028,HO-3D v3,pitcher,,failed,F5,0.6080975231719398,True,,False,True,20.512631903339464,4.810085179527032,True,False,,False,
+sample_029,HO-3D v3,pitcher,,failed,F5,0.5206516573651373,True,,False,True,85.40810641223646,16.92831199046407,True,False,,False,
+sample_030,HO-3D v3,pitcher,,success,OK,0.4929041280579729,False,,False,True,19.1350807908779,7.961322734378032,True,True,0.16432693526574046,True,2.4690284340013022
+sample_031,HO-3D v3,pitcher,,success,OK,0.6749056470873132,True,,False,True,84.19769100913459,8.655678215448898,True,True,0.12723068892662928,True,2.6167094299999007
+sample_032,HO-3D v3,pitcher,,failed,F5,0.6535816970885242,True,,False,True,26.665177275316204,6.089821693143053,True,False,,False,
+sample_033,HO-3D v3,pitcher,,success,OK,0.6450912981364356,True,,False,True,15.859810864101021,6.689680573605288,True,True,0.08461620326547016,True,2.372743971998716
+sample_034,HO-3D v3,pitcher,,success,OK,0.6031998193669382,True,,False,True,20.642231907575372,10.730953937090352,True,True,0.042262899991788935,True,2.5645409649987414
+sample_035,HO-3D v3,pitcher,,failed,F3,0.698693163144369,True,,False,False,,,False,False,,False,
+sample_036,HO-3D v3,pitcher,,failed,F3,0.790442835200471,True,,False,False,,,False,False,,False,
+sample_037,HO-3D v3,pitcher,,success,OK,0.6840399580454866,True,,False,True,24.92806159817268,3.3239949751466042,True,True,0.042600908807168644,True,2.5441309270008787
+sample_038,HO-3D v3,pitcher,,success,OK,0.7647609352517388,True,,False,True,18.007858243411302,4.909576323552237,True,True,0.04249911687996912,True,2.3320438060000015
+sample_039,HO-3D v3,pitcher,,success,OK,0.7388643609429627,True,,False,True,311.30508317666033,22.722829246530903,True,True,0.05297508365605813,True,2.4405302359991765
+sample_040,HO-3D v3,pitcher,,success,OK,0.7317334555935094,True,,False,True,61.217571279270345,23.341785534851176,True,True,0.042454328868211245,True,2.2710310370002844
+sample_041,HO-3D v3,pitcher,,success,OK,0.5219619123312638,True,,False,True,17.319134918574086,3.6115265792379168,True,True,0.07724192575501608,True,2.1645867519982858
+sample_042,HO-3D v3,pitcher,,success,OK,0.6361533985510334,True,,False,True,19.496616989307476,3.666295963267421,True,True,0.04230023392372221,True,2.4317262009990372
+sample_043,HO-3D v3,pitcher,,success,OK,0.7257254313620953,True,,False,True,28.7443032743157,3.989624804647482,True,True,0.042530386180132065,True,2.4958354199989117
+sample_044,HO-3D v3,pitcher,,failed,F3,0.7347350979967455,True,,False,False,,,False,False,,False,
+sample_045,HO-3D v3,pitcher,,success,OK,0.557553475270591,True,,False,True,21.1765445501986,4.91968705784883,True,True,0.042266736385113836,True,2.6355684900008782
+sample_046,HO-3D v3,pitcher,,success,OK,0.30180095606633406,False,,False,True,24.905475937981198,6.566965803212378,True,True,0.07451035396653989,True,2.0909895579989097
+sample_047,HO-3D v3,pitcher,,success,OK,0.7100357027025933,True,,False,True,345.58903810593506,20.682410157574775,True,True,0.125730820310816,True,2.361746755999775
+sample_048,HO-3D v3,pitcher,,success,OK,0.720503366269797,True,,False,True,,,True,True,0.04246116608247779,True,2.057333799999469
+sample_049,HO-3D v3,pitcher,,success,OK,0.8023512653181483,True,,False,True,24.17291268771259,5.380956588842402,True,True,0.0635336887421324,True,2.66409964399827
+sample_050,HO-3D v3,pitcher,,failed,F3,0.4351273056103294,False,,False,False,,,False,False,,False,
+sample_051,HO-3D v3,pitcher,,success,OK,0.5329806675116352,True,,False,True,17.56329190064425,4.948570175317928,True,True,0.05277321066833764,True,2.6088774479994754
+sample_052,HO-3D v3,pitcher,,success,OK,0.3501630703846419,False,,False,True,9.532540397340231,4.055646448453909,True,True,0.05015166620893497,True,2.691244051000467
+sample_053,HO-3D v3,pitcher,,success,OK,0.7341772341689192,True,,False,True,65.17184433036593,18.645348334176855,True,True,0.043008734231001856,True,2.746732145000351
+sample_054,HO-3D v3,pitcher,,success,OK,0.7248153957801274,True,,False,True,,,True,True,0.04264805022626885,True,2.2520526660009637
+sample_055,HO-3D v3,pitcher,,success,OK,0.5085721927256577,True,,False,True,21.555963397969215,5.813646150412266,True,True,0.054207640018347755,True,2.350261659001262
+sample_056,HO-3D v3,pitcher,,success,OK,0.6548780872880017,True,,False,True,19.230404712076073,4.569273497895926,True,True,0.04268212344865697,True,2.4150488330014923
+sample_057,HO-3D v3,pitcher,,success,OK,0.7294006021799608,True,,False,True,58.54990981218913,16.510410447982565,True,True,0.0590684405248793,True,2.714337252000405
+sample_058,HO-3D v3,pitcher,,success,OK,0.7671133270482786,True,,False,True,47.88095428442795,8.928337662854165,True,True,0.04266714386705834,True,2.5617442990005657
+sample_059,HO-3D v3,pitcher,,success,OK,0.2147157993357088,False,,False,True,38.7776232934997,10.0215373464524,True,True,0.04743382625695147,True,2.3476304689993412
+sample_060,HO-3D v3,pitcher,,success,OK,0.5104493099178695,True,,False,True,60.84861389337689,11.708810156222606,True,True,0.054423215545694965,True,2.3289230650007084
+sample_061,HO-3D v3,pitcher,,success,OK,0.35496210443498555,False,,False,True,93.56083033882199,23.909006594572737,True,True,0.04335848195620692,True,2.544395135999366
+sample_062,HO-3D v3,pitcher,,success,OK,0.19961715103435246,False,,False,True,30.174298415460136,5.321800225336535,True,True,0.050116949369420266,True,2.472863953000342
+sample_063,HO-3D v3,pitcher,,success,OK,0.6745869673989341,True,,False,True,18.94438730062571,6.138426442703752,True,True,0.04278007032701251,True,2.5789092330014682
+sample_064,HO-3D v3,pitcher,,success,OK,0.5386868110839048,True,,False,True,,,True,True,0.04211279367674908,True,2.0971300170003815
+sample_065,HO-3D v3,pitcher,,success,OK,0.6487834629020869,True,,False,True,48.3735814553075,11.298867899379134,True,True,0.04236623843251489,True,2.630832974999066
+sample_066,HO-3D v3,pitcher,,success,OK,0.6261509082739368,True,,False,True,,,True,True,0.042414998859010795,True,2.067140704000849
+sample_067,HO-3D v3,pitcher,,success,OK,0.6077771766953386,True,,False,True,,,True,True,0.04239706085045678,True,2.1595888219999324
+sample_068,HO-3D v3,pitcher,,success,OK,0.5260519561635538,True,,False,True,,,True,True,0.042360977185057755,True,1.9255019550000725
+sample_069,HO-3D v3,pitcher,,success,OK,0.6916320798161057,True,,False,True,31.586329216901927,7.573944256573109,True,True,0.04220538220651039,True,2.2325328520000767
+sample_070,HO-3D v3,pitcher,,success,OK,0.6486537281001218,True,,False,True,38.15115880032638,8.442372993403769,True,True,0.0424258897462108,True,2.3316881250011647
+sample_071,HO-3D v3,pitcher,,success,OK,0.6232824540710149,True,,False,True,38.002266504421414,6.395874015514672,True,True,0.04252596204775555,True,2.331258295000225
+sample_072,HO-3D v3,pitcher,,success,OK,0.6212675304685985,True,,False,True,15.951584691564877,4.724093561375859,True,True,0.043415779386764254,True,2.613781748999827
+sample_073,HO-3D v3,pitcher,,failed,F3,0.7811904180802143,True,,False,False,,,False,False,,False,
+sample_074,HO-3D v3,pitcher,,success,OK,0.8022425391114357,True,,False,True,,,True,True,0.04227613164625886,True,2.1915833650000422
+sample_075,HO-3D v3,pitcher,,success,OK,0.69464113313361,True,,False,True,,,True,True,0.04227911144218619,True,2.0925361049994535
+sample_076,HO-3D v3,pitcher,,success,OK,0.7468629539066726,True,,False,True,,,True,True,0.042312898540536596,True,2.133369137000045
+sample_077,HO-3D v3,pitcher,,success,OK,0.8490144366593353,True,,False,True,,,True,True,0.042173484646183146,True,2.2174977129998297
+sample_078,HO-3D v3,pitcher,,success,OK,0.7815372365309922,True,,False,True,,,True,True,0.04341605944754881,True,2.1545544149994384
+sample_079,HO-3D v3,pitcher,,success,OK,0.5363277180046594,True,,False,True,41.253625751010205,9.751952197956783,True,True,0.04246812977561916,True,2.6396140920005564
+sample_080,HO-3D v3,pitcher,,success,OK,0.7712524674079272,True,,False,True,39.356785957460936,5.623593712155771,True,True,0.04236929082247094,True,2.512346659001196
+sample_081,HO-3D v3,pitcher,,success,OK,0.8379689134195579,True,,False,True,,,True,True,0.2639178491323684,True,2.168368800999815
+sample_082,HO-3D v3,pitcher,,success,OK,0.8005758359199115,True,,False,True,41.51866875850517,6.42390760085005,True,True,0.04244186353468459,True,2.538498479001646
+sample_083,HO-3D v3,pitcher,,success,OK,0.0,False,,False,True,,,True,True,0.07644727609613164,True,1.4028361339987896
+sample_084,HO-3D v3,pitcher,,success,OK,0.6976175313977622,True,,False,True,50.41752608851475,7.464592336750483,True,True,0.04246745912096299,True,2.5975734399999055
+sample_085,HO-3D v3,pitcher,,success,OK,0.7783772492552996,True,,False,True,39.62673402186779,7.421169326133507,True,True,0.04245538309581903,True,2.6203010520002863
+sample_086,HO-3D v3,pitcher,,success,OK,0.8464474468386842,True,,False,True,44.81349935572843,6.954306089700394,True,True,0.14094063817708674,True,2.3063267250017816
+sample_087,HO-3D v3,pitcher,,success,OK,0.7111729164119319,True,,False,True,58.209811738119505,6.056006862357757,True,True,0.04225658104637657,True,2.6461690979995183
+sample_088,HO-3D v3,pitcher,,success,OK,0.5574303835863077,True,,False,True,17.75215182017074,6.459333829211067,True,True,0.04227852543041202,True,2.8552747209996596
+sample_089,HO-3D v3,pitcher,,success,OK,0.6173820547218454,True,,False,True,32.05564399633631,6.653469596777949,True,True,0.04222573079693773,True,2.5312711269998545
+sample_090,HO-3D v3,pitcher,,success,OK,0.7403624335103223,True,,False,True,,,True,True,0.042358708969870686,True,2.140478545001315
+sample_091,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_092,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_093,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_094,HO-3D v3,potted meat can,,failed,F5,0.7841937320163848,True,,False,True,18.018068118548513,6.638961443752986,True,False,,False,
+sample_095,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_096,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_097,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_098,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_099,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_100,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_101,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_102,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_103,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_104,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_105,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_106,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_107,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_108,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_109,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_110,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_111,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_112,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_113,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_114,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_115,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_116,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_117,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_118,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_119,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_120,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_121,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_122,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_123,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_124,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_125,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_126,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_127,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_128,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_129,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_130,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_131,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_132,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_133,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_134,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_135,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_136,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_137,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_138,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_139,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_140,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_141,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_142,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_143,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_144,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_145,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_146,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_147,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_148,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_149,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_150,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_151,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_152,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_153,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_154,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_155,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_156,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_157,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_158,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_159,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_160,HO-3D v3,potted meat can,,failed,F1,,False,,False,False,,,False,False,,False,
+sample_161,HO-3D v3,bleach cleanser,,success,OK,0.618236303662545,True,,False,True,25.02556395083003,6.620142045355501,True,True,0.042435048219354496,True,2.352779221999299
+sample_162,HO-3D v3,bleach cleanser,,success,OK,0.6296497400639895,True,,False,True,26.09860103404626,4.912363287106366,True,True,0.04247266646336306,True,2.297500067999863
+sample_163,HO-3D v3,bleach cleanser,,success,OK,0.6120323479816839,True,,False,True,50.385060842142124,8.318670539079319,True,True,0.04252144118692345,True,2.254754239000249
+sample_164,HO-3D v3,bleach cleanser,,success,OK,0.624229937227791,True,,False,True,,,True,True,0.04251038030883765,True,1.8431040679988655
+sample_165,HO-3D v3,bleach cleanser,,success,OK,0.0,False,,False,True,10.57160136135758,4.749013407619537,True,True,0.0863613015070229,True,1.9382260099991981
+sample_166,HO-3D v3,bleach cleanser,,success,OK,0.0,False,,False,True,53.8007064225744,17.77736549409948,True,True,0.1346269863600034,True,1.9237549700010277
+sample_167,HO-3D v3,bleach cleanser,,success,OK,0.7220752701229469,True,,False,True,49.994962164980635,19.101845836492295,True,True,0.04242566222370002,True,2.394367298000361
+sample_168,HO-3D v3,bleach cleanser,,success,OK,0.6695219126607501,True,,False,True,,,True,True,0.042292623341489054,True,2.0091028960014228
+sample_169,HO-3D v3,bleach cleanser,,success,OK,0.7623907424978191,True,,False,True,9.09120177994889,5.056689667478851,True,True,0.042219454818172845,True,2.3176784179995593
+sample_170,HO-3D v3,bleach cleanser,,success,OK,0.6754137633478551,True,,False,True,9.231323841695186,4.044798998700178,True,True,0.042162907115376014,True,2.3903232409993507
+sample_171,HO-3D v3,bleach cleanser,,success,OK,0.7397567765167266,True,,False,True,37.96774260762987,6.6555926772952345,True,True,0.042297280674182015,True,2.3380539399986446
+sample_172,HO-3D v3,bleach cleanser,,success,OK,0.6202939122794335,True,,False,True,67.63175400286116,11.860680302164045,True,True,0.042229063039233794,True,2.523374012998829
+sample_173,HO-3D v3,bleach cleanser,,success,OK,0.6889559318596201,True,,False,True,9.397408935010086,3.871847131288989,True,True,0.04213873601956158,True,2.378312281000035
+sample_174,HO-3D v3,bleach cleanser,,success,OK,0.7440958264138146,True,,False,True,8.986305410403412,3.318862473764461,True,True,0.04208440557895185,True,2.4248907300006977
+sample_175,HO-3D v3,bleach cleanser,,success,OK,0.83934592693056,True,,False,True,7.896866298929144,2.703919027678887,True,True,0.04257418680253273,True,2.700773444999868
+sample_176,HO-3D v3,bleach cleanser,,success,OK,0.8353774225843701,True,,False,True,,,True,True,0.43789272582169375,True,1.815226876999077
+sample_177,HO-3D v3,bleach cleanser,,success,OK,0.8349932529202185,True,,False,True,68.64979751763671,25.648693975479226,True,True,0.42117825657157204,True,2.161086529000386
+sample_178,HO-3D v3,bleach cleanser,,success,OK,0.7144302969954448,True,,False,True,50.763547096158185,9.900747715593704,True,True,0.44366354591112206,True,2.179711965000024
+sample_179,HO-3D v3,bleach cleanser,,success,OK,0.7277870319712232,True,,False,True,54.573173660656515,11.189926771322504,True,True,0.042301016911286855,True,2.7507998059991223
+sample_180,HO-3D v3,bleach cleanser,,success,OK,0.6614419783692114,True,,False,True,,,True,True,0.3420973372192733,True,2.2260980519986333
+sample_181,HO-3D v3,bleach cleanser,,success,OK,0.7717366862693787,True,,False,True,,,True,True,0.19099635837432236,True,2.179071952999948
+sample_182,HO-3D v3,bleach cleanser,,success,OK,0.7040207737795442,True,,False,True,48.72826558977364,11.905560282280602,True,True,0.04220737654557331,True,2.687519283999791
+sample_183,HO-3D v3,bleach cleanser,,success,OK,0.6611999861740998,True,,False,True,,,True,True,0.04213014678052963,True,2.042792805001227
+sample_184,HO-3D v3,bleach cleanser,,success,OK,0.6617078838961201,True,,False,True,22.325505620230906,5.74261401385096,True,True,0.04464703900774182,True,2.4099695360000624
+sample_185,HO-3D v3,bleach cleanser,,success,OK,0.770477504189552,True,,False,True,40.9611836104534,5.948522996516517,True,True,0.1956566229631255,True,2.6855245320002723
+sample_186,HO-3D v3,bleach cleanser,,success,OK,0.5885046093427841,True,,False,True,,,True,True,0.04206789415568008,True,2.0972823209995113
+sample_187,HO-3D v3,bleach cleanser,,success,OK,0.4244197031653852,False,,False,True,28.3483514920418,5.904835340990495,True,True,0.042047763273819004,True,2.40055999300057
+sample_188,HO-3D v3,mustard bottle,,success,OK,0.7044284373163066,True,,False,True,36.04097772345265,7.469484137135988,True,True,0.04230101619716299,True,2.4658909299996594
+sample_189,HO-3D v3,mustard bottle,,success,OK,0.44879847002482615,False,,False,True,15.76840683663365,6.140167469613912,True,True,0.16492026420073444,True,2.28524531399853
+sample_190,HO-3D v3,mustard bottle,,success,OK,0.5250340730635072,True,,False,True,12.472204593503664,6.095961565150473,True,True,0.04466247958888933,True,2.3889028590001544
+sample_191,HO-3D v3,mustard bottle,,success,OK,0.5746597554737615,True,,False,True,22.8150357047853,4.955382627960494,True,True,0.1742560018355707,True,2.437699213000087
+sample_192,HO-3D v3,mustard bottle,,success,OK,0.45491973381033046,False,,False,True,28.590969940235567,5.683241830406884,True,True,0.04210816704839048,True,2.5934930500006885
+sample_193,HO-3D v3,mustard bottle,,success,OK,0.5704061168341757,True,,False,True,32.462379313957456,8.202351332315626,True,True,0.08578735652371226,True,2.5618700180002634
+sample_194,HO-3D v3,mustard bottle,,success,OK,0.7744375234659364,True,,False,True,57.72767712838058,8.503690039608044,True,True,0.14584662376939142,True,2.348262101999353
+sample_195,HO-3D v3,mustard bottle,,success,OK,0.7013858824389596,True,,False,True,125.8466730151188,20.56642654558721,True,True,0.13140583834786318,True,2.414660435000769
+sample_196,HO-3D v3,mustard bottle,,success,OK,0.42802385525319875,False,,False,True,,,True,True,0.045147261264671494,True,1.9529103160002705
+sample_197,HO-3D v3,mustard bottle,,success,OK,0.31920297671368797,False,,False,True,33.44615258438036,5.987143121536117,True,True,0.09794482155582464,True,2.6593118979999417
+sample_198,HO-3D v3,mustard bottle,,success,OK,0.6573911414915501,True,,False,True,27.008064687681912,5.548363367288759,True,True,0.042136550130342024,True,2.484002094999596
+sample_199,HO-3D v3,mustard bottle,,success,OK,0.5386105645326649,True,,False,True,,,True,True,0.04250802150060356,True,2.124557184999503
+sample_200,HO-3D v3,mustard bottle,,success,OK,0.548821998604465,True,,False,True,21.15422961327424,5.566856911358537,True,True,0.06845281851995325,True,2.6574536919997627

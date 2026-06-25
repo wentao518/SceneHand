@@ -1,0 +1,72 @@
+{
+  "stage_index": 2,
+  "stage_name": "grounding",
+  "elapsed_seconds": 37.379843429000175,
+  "status": "success",
+  "inputs": {
+    "instruction": "Unplug the charger on the right side of the power strip.",
+    "refresh_grounding": true
+  },
+  "outputs": {
+    "vlm_raw_target_label": "charger",
+    "vlm_votes": {
+      "sample_id": "sample_17",
+      "instruction": "Unplug the charger on the right side of the power strip.",
+      "payloads": {
+        "plus": {
+          "target": "charger",
+          "bbox": [
+            834,
+            256,
+            870,
+            291
+          ],
+          "_backend": "api"
+        },
+        "max": {
+          "target": "charger",
+          "bbox": [
+            364,
+            423,
+            403,
+            470
+          ],
+          "_backend": "api"
+        }
+      },
+      "targets": {
+        "plus": "charger",
+        "max": "charger"
+      },
+      "bbox_plus": [
+        1067.52,
+        184.32,
+        1113.6,
+        209.52
+      ],
+      "bbox_max": [
+        465.92,
+        304.56,
+        515.84,
+        338.4
+      ],
+      "iou": 0.0,
+      "agreement": false,
+      "single_model": false,
+      "final_bbox": [
+        465.92,
+        304.56,
+        515.84,
+        338.4
+      ],
+      "final_source": "qwen3-vl-32b-thinking"
+    },
+    "clip_arbitration": null,
+    "final_bbox": [
+      465.92,
+      304.56,
+      515.84,
+      338.4
+    ]
+  }
+}

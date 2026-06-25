@@ -1,0 +1,89 @@
+{
+  "counts": {
+    "OK": 16,
+    "F1": 1,
+    "F5": 3
+  },
+  "rows": [
+    {
+      "sample_id": "sample_01",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_02",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_03",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_04",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_05",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_06",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_07",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_08",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_09",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_10",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_11",
+      "failure_type": "F1"
+    },
+    {
+      "sample_id": "sample_12",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_13",
+      "failure_type": "F5"
+    },
+    {
+      "sample_id": "sample_14",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_15",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_16",
+      "failure_type": "F5"
+    },
+    {
+      "sample_id": "sample_17",
+      "failure_type": "F5"
+    },
+    {
+      "sample_id": "sample_18",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_19",
+      "failure_type": "OK"
+    },
+    {
+      "sample_id": "sample_20",
+      "failure_type": "OK"
+    }
+  ]
+}

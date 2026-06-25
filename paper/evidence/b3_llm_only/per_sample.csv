@@ -1,0 +1,21 @@
+sample_id,status,failure_type,predicted_label,strict_match,normalized_match,schema_valid,seconds,retry_count,error
+sample_01,failed,F7,,False,False,False,159.52762321499995,0,APIConnectionError: Connection error.
+sample_02,failed,F7,,False,False,False,161.88856149600042,0,APIConnectionError: Connection error.
+sample_03,failed,F7,,False,False,False,111.82166200899974,0,APIConnectionError: Connection error.
+sample_04,failed,F7,,False,False,False,160.07762746800017,0,APIConnectionError: Connection error.
+sample_05,failed,F7,,False,False,False,159.73286055500012,0,APIConnectionError: Connection error.
+sample_06,failed,F7,,False,False,False,158.29714405799996,0,APIConnectionError: Connection error.
+sample_07,failed,F7,,False,False,False,160.97057908999977,0,APIConnectionError: Connection error.
+sample_08,failed,F7,,False,False,False,157.89546372699988,0,APIConnectionError: Connection error.
+sample_09,failed,F7,,False,False,False,159.2492839810002,0,APIConnectionError: Connection error.
+sample_10,failed,F7,,False,False,False,159.41576532100044,0,APIConnectionError: Connection error.
+sample_11,failed,F7,,False,False,False,159.55634935000035,0,APIConnectionError: Connection error.
+sample_12,failed,F7,,False,False,False,162.27979683399917,0,APIConnectionError: Connection error.
+sample_13,failed,F7,,False,False,False,159.53512187200067,0,APIConnectionError: Connection error.
+sample_14,failed,F7,,False,False,False,159.45082000900038,0,APIConnectionError: Connection error.
+sample_15,failed,F7,,False,False,False,159.32856165699923,0,APIConnectionError: Connection error.
+sample_16,failed,F7,,False,False,False,160.17478808000033,0,APIConnectionError: Connection error.
+sample_17,failed,F7,,False,False,False,160.06439412999953,0,APIConnectionError: Connection error.
+sample_18,failed,F7,,False,False,False,159.03977466699962,0,APIConnectionError: Connection error.
+sample_19,failed,F7,,False,False,False,160.05578910500026,0,APIConnectionError: Connection error.
+sample_20,failed,F7,,False,False,False,161.49126613299995,0,APIConnectionError: Connection error.

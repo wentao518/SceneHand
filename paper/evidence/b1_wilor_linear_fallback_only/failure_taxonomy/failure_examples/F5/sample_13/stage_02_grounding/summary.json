@@ -1,0 +1,57 @@
+{
+  "stage_index": 2,
+  "stage_name": "grounding",
+  "elapsed_seconds": 11.086048670999844,
+  "status": "success",
+  "inputs": {
+    "instruction": "Pick up the water cup on the desktop.",
+    "refresh_grounding": true
+  },
+  "outputs": {
+    "vlm_raw_target_label": "water cup",
+    "vlm_votes": {
+      "sample_id": "sample_13",
+      "instruction": "Pick up the water cup on the desktop.",
+      "payloads": {
+        "plus": {
+          "target": "water cup",
+          "bbox": [
+            672.1141357421875,
+            627.931640625,
+            762.6998291015625,
+            846.0536499023438
+          ],
+          "score": 0.7534435391426086
+        },
+        "max": null
+      },
+      "targets": {
+        "plus": "water cup"
+      },
+      "bbox_plus": [
+        860.30609375,
+        452.11078125,
+        976.25578125,
+        609.1586279296876
+      ],
+      "bbox_max": null,
+      "iou": null,
+      "agreement": null,
+      "single_model": true,
+      "final_bbox": [
+        860.30609375,
+        452.11078125,
+        976.25578125,
+        609.1586279296876
+      ],
+      "final_source": "IDEA-Research/grounding-dino-base"
+    },
+    "clip_arbitration": null,
+    "final_bbox": [
+      860.30609375,
+      452.11078125,
+      976.25578125,
+      609.1586279296876
+    ]
+  }
+}

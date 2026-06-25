@@ -1,0 +1,120 @@
+{
+  "method": "Wilson 95% binomial confidence intervals",
+  "rows": [
+    {
+      "variant": "B1 baseline",
+      "custom20": {
+        "success_count": 17,
+        "sample_count": 20,
+        "rate": 0.85,
+        "wilson95": [
+          0.6395767041130426,
+          0.9476322080405041
+        ],
+        "formatted": "17/20 (85.0%, 95% CI 64.0-94.8)"
+      },
+      "ho3d180": {
+        "success_count": 167,
+        "sample_count": 180,
+        "rate": 0.9277777777777778,
+        "wilson95": [
+          0.8803669851119694,
+          0.9573106678240365
+        ],
+        "formatted": "167/180 (92.8%, 95% CI 88.0-95.7)"
+      }
+    },
+    {
+      "variant": "B1 + MANO refinement",
+      "custom20": {
+        "success_count": 16,
+        "sample_count": 20,
+        "rate": 0.8,
+        "wilson95": [
+          0.5839782779742401,
+          0.9193436467288
+        ],
+        "formatted": "16/20 (80.0%, 95% CI 58.4-91.9)"
+      },
+      "ho3d180": {
+        "success_count": 166,
+        "sample_count": 180,
+        "rate": 0.9222222222222223,
+        "wilson95": [
+          0.8736917128220238,
+          0.9531070095563716
+        ],
+        "formatted": "166/180 (92.2%, 95% CI 87.4-95.3)"
+      }
+    },
+    {
+      "variant": "B1 + structured parsing",
+      "custom20": {
+        "success_count": 16,
+        "sample_count": 20,
+        "rate": 0.8,
+        "wilson95": [
+          0.5839782779742401,
+          0.9193436467288
+        ],
+        "formatted": "16/20 (80.0%, 95% CI 58.4-91.9)"
+      },
+      "ho3d180": {
+        "success_count": 165,
+        "sample_count": 180,
+        "rate": 0.9166666666666666,
+        "wilson95": [
+          0.8670691981623806,
+          0.9488505936584042
+        ],
+        "formatted": "165/180 (91.7%, 95% CI 86.7-94.9)"
+      }
+    },
+    {
+      "variant": "SceneHand (core)",
+      "custom20": {
+        "success_count": 20,
+        "sample_count": 20,
+        "rate": 1.0,
+        "wilson95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "formatted": "20/20 (100.0%, 95% CI 83.9-100.0)"
+      },
+      "ho3d180": {
+        "success_count": 167,
+        "sample_count": 180,
+        "rate": 0.9277777777777778,
+        "wilson95": [
+          0.8803669851119694,
+          0.9573106678240365
+        ],
+        "formatted": "167/180 (92.8%, 95% CI 88.0-95.7)"
+      }
+    },
+    {
+      "variant": "Optional full stack",
+      "custom20": {
+        "success_count": 20,
+        "sample_count": 20,
+        "rate": 1.0,
+        "wilson95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "formatted": "20/20 (100.0%, 95% CI 83.9-100.0)"
+      },
+      "ho3d180": {
+        "success_count": 165,
+        "sample_count": 180,
+        "rate": 0.9166666666666666,
+        "wilson95": [
+          0.8670691981623806,
+          0.9488505936584042
+        ],
+        "formatted": "165/180 (91.7%, 95% CI 86.7-94.9)"
+      }
+    }
+  ]
+}

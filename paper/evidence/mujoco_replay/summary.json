@@ -1,0 +1,138 @@
+{
+  "experiment": "MuJoCo Cartesian gripper replay feasibility",
+  "claim_scope": "Generated wrist trajectories can be retargeted into simple robot-control waypoints that reach, close, and lift a tabletop object in simulation.",
+  "not_claimed": [
+    "full Franka deployment",
+    "photorealistic simulation",
+    "general-purpose grasp planning",
+    "real robot success"
+  ],
+  "overall": {
+    "n": 742,
+    "success": 467,
+    "success_rate": 0.6293800539083558,
+    "grasp_latched": 371,
+    "grasp_latch_rate": 0.5,
+    "max_lift_m": {
+      "mean": 0.10379171183865336,
+      "median": 0.1499345603885402,
+      "std": 0.07733712022208314
+    },
+    "approach_distance_m": {
+      "mean": 0.1270756396363265,
+      "median": 0.13293356462036654,
+      "std": 0.01753754647195293
+    },
+    "contact_steps": {
+      "mean": 91.88814016172506,
+      "median": 95.0,
+      "std": 34.554104256409026
+    }
+  },
+  "by_dataset": {
+    "Custom-20": {
+      "n": 74,
+      "success": 46,
+      "success_rate": 0.6216216216216216,
+      "grasp_latched": 37,
+      "grasp_latch_rate": 0.5,
+      "max_lift_m": {
+        "mean": 0.10075941732282558,
+        "median": 0.14684509958485936,
+        "std": 0.07896598952400755
+      },
+      "approach_distance_m": {
+        "mean": 0.1288070749886508,
+        "median": 0.13445756451680246,
+        "std": 0.018664649782561774
+      }
+    },
+    "HO-3D-180": {
+      "n": 668,
+      "success": 421,
+      "success_rate": 0.6302395209580839,
+      "grasp_latched": 334,
+      "grasp_latch_rate": 0.5,
+      "max_lift_m": {
+        "mean": 0.10412762470417919,
+        "median": 0.1502400977674494,
+        "std": 0.07720751018707438
+      },
+      "approach_distance_m": {
+        "mean": 0.12688383392364389,
+        "median": 0.13242960706044155,
+        "std": 0.0174123935555547
+      }
+    }
+  },
+  "by_condition": {
+    "B1 linear (latch)": {
+      "n": 184,
+      "success": 184,
+      "success_rate": 1.0,
+      "grasp_latched": 184,
+      "grasp_latch_rate": 1.0,
+      "max_lift_m": {
+        "mean": 0.1533375367067981,
+        "median": 0.1489119356271088,
+        "std": 0.00864829278153207
+      },
+      "approach_distance_m": {
+        "mean": 0.13654481820824296,
+        "median": 0.14203616248018247,
+        "std": 0.01041543077105448
+      }
+    },
+    "B1 linear (no-latch)": {
+      "n": 184,
+      "success": 44,
+      "success_rate": 0.2391304347826087,
+      "grasp_latched": 0,
+      "grasp_latch_rate": 0.0,
+      "max_lift_m": {
+        "mean": 0.04253013719745143,
+        "median": 0.009679196303235979,
+        "std": 0.06729676615548313
+      },
+      "approach_distance_m": {
+        "mean": 0.13279370058408407,
+        "median": 0.14377688483272205,
+        "std": 0.01726156567387006
+      }
+    },
+    "SceneHand core (latch)": {
+      "n": 187,
+      "success": 187,
+      "success_rate": 1.0,
+      "grasp_latched": 187,
+      "grasp_latch_rate": 1.0,
+      "max_lift_m": {
+        "mean": 0.16866181043004577,
+        "median": 0.1612105713626123,
+        "std": 0.01316597662810978
+      },
+      "approach_distance_m": {
+        "mean": 0.12095281414177392,
+        "median": 0.12939443692846417,
+        "std": 0.015469110500199477
+      }
+    },
+    "SceneHand core (no-latch)": {
+      "n": 187,
+      "success": 52,
+      "success_rate": 0.27807486631016043,
+      "grasp_latched": 0,
+      "grasp_latch_rate": 0.0,
+      "max_lift_m": {
+        "mean": 0.05044940981540281,
+        "median": 0.006083901516096002,
+        "std": 0.07676224332220198
+      },
+      "approach_distance_m": {
+        "mean": 0.11825487116499674,
+        "median": 0.12309614363028097,
+        "std": 0.01868582487279192
+      }
+    }
+  }
+}

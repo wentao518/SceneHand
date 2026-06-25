@@ -1,0 +1,14 @@
+{
+  "experiment": "b3_llm_only",
+  "sample_count": 20,
+  "success_count": 0,
+  "failed_count": 20,
+  "strict_ifa": 0.0,
+  "normalized_ifa": 0.0,
+  "schema_valid_rate": 0.0,
+  "mean_inference_time_seconds": 157.49266163785,
+  "failure_distribution": {
+    "F7": 20
+  },
+  "api_retries": 0
+}

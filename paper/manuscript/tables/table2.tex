@@ -1,0 +1,20 @@
+\begin{table*}[!t]
+\centering
+\caption{External method-family positioning with one public-output quantitative reference. N/A denotes methods whose public task formulation does not directly produce source-scene, instruction-grounded hand-object animation; these entries are capability boundaries, not direct quantitative losses. For DiffH2O we additionally evaluate the official public generated output file with scale-insensitive wrist-trajectory smoothness metrics (NJ: normalized jerk, lower is smoother; SPARC: higher is smoother). The quantitative RRT* wrist-planning baseline is reported separately in Table~\ref{tab:robot_readiness} because it evaluates a planning subtask rather than the full animation pipeline.}
+\label{tab:baseline_comparison}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllllll}
+\toprule
+Method family & Trainable & Custom-20 & HO-3D-180 & Public trajectory reference & Failure attribution & Source preserved & Robotics output \\
+\midrule
+Cosmos-Predict1 & Yes & N/A & N/A & N/A & No & No & No \\
+Wan-2 & Yes & N/A & N/A & N/A & No & No & No \\
+Stable Video Diffusion & Yes & N/A & N/A & N/A & No & Partial & No \\
+DiffH2O & Yes & N/A & N/A & NJ 96.4k; SPARC -1.87 ($n=16$) & No & No & Partial \\
+LLM-Traj direct & Yes & no valid API completions & no valid API completions & N/A & No & No & Partial \\
+B1 baseline (ours) & No & 17/20 & 167/180 & NJ 11.2k; SPARC -2.82 ($n=176$) & Yes & Yes & Yes \\
+\method{} (ours) & No & 20/20 & 167/180 & NJ 7.4k; SPARC -1.94 ($n=176$) & Yes & Yes & Yes \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

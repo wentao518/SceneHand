@@ -1,0 +1,187 @@
+sample_id,dataset,split,domain_split,instruction,trajectory_source
+Custom-20:sample_01,Custom-20,train,custom20_heldout,Grasp the Sprite.,reconstructed_from_stage_summaries
+Custom-20:sample_02,Custom-20,train,custom20_heldout,Grasp the orange inside the basket.,reconstructed_from_stage_summaries
+Custom-20:sample_03,Custom-20,train,custom20_heldout,Open the Mac laptop.,reconstructed_from_stage_summaries
+Custom-20:sample_04,Custom-20,train,custom20_heldout,Pick up the vase in the middle by the window.,reconstructed_from_stage_summaries
+Custom-20:sample_05,Custom-20,train,custom20_heldout,Grasp the black magnetic stone on the whiteboard.,reconstructed_from_stage_summaries
+Custom-20:sample_06,Custom-20,train,custom20_heldout,Pull out the key inserted in the door handle.,reconstructed_from_stage_summaries
+Custom-20:sample_07,Custom-20,train,custom20_heldout,Pick up the umbrella hanging on the bookshelf.,reconstructed_from_stage_summaries
+Custom-20:sample_08,Custom-20,test,custom20_heldout,Turn on the faucet.,reconstructed_from_stage_summaries
+Custom-20:sample_09,Custom-20,train,custom20_heldout,Pick up the purple clay teapot.,reconstructed_from_stage_summaries
+Custom-20:sample_10,Custom-20,train,custom20_heldout,Pick up the Coke on the refrigerator door.,reconstructed_from_stage_summaries
+Custom-20:sample_11,Custom-20,train,custom20_heldout,Open the door.,reconstructed_from_stage_summaries
+Custom-20:sample_12,Custom-20,train,custom20_heldout,Pick up the mouse on the desktop.,reconstructed_from_stage_summaries
+Custom-20:sample_13,Custom-20,train,custom20_heldout,Pick up the water cup on the desktop.,reconstructed_from_stage_summaries
+Custom-20:sample_14,Custom-20,train,custom20_heldout,Pick up the electric fan.,reconstructed_from_stage_summaries
+Custom-20:sample_15,Custom-20,train,custom20_heldout,Pick up the headphones.,reconstructed_from_stage_summaries
+Custom-20:sample_16,Custom-20,train,custom20_heldout,Pick up the trash can.,reconstructed_from_stage_summaries
+Custom-20:sample_17,Custom-20,train,custom20_heldout,Unplug the charger on the right side of the power strip.,reconstructed_from_stage_summaries
+Custom-20:sample_18,Custom-20,train,custom20_heldout,Pick up the red whiteboard marker.,reconstructed_from_stage_summaries
+Custom-20:sample_19,Custom-20,train,custom20_heldout,Pick up the cardboard box on the right side of the floor.,reconstructed_from_stage_summaries
+Custom-20:sample_20,Custom-20,train,custom20_heldout,Grasp the clothes hanger.,reconstructed_from_stage_summaries
+HO-3D-180:sample_022,HO-3D-180,test,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_025,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_026,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_027,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_030,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_031,HO-3D-180,test,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_033,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_034,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_037,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_038,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_039,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_040,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_041,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_042,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_043,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_045,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_046,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_047,HO-3D-180,test,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_048,HO-3D-180,test,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_049,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_051,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_052,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_053,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_054,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_055,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_056,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_057,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_058,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_059,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_060,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_061,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_062,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_063,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_064,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_065,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_066,HO-3D-180,test,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_067,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_068,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_069,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_070,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_071,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_072,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_074,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_075,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_076,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_077,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_078,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_079,HO-3D-180,test,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_080,HO-3D-180,test,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_081,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_082,HO-3D-180,test,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_083,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_084,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_085,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_086,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_087,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_088,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_089,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_090,HO-3D-180,train,ho3d_train_domain,Grasp the pitcher.,reconstructed_from_stage_summaries
+HO-3D-180:sample_091,HO-3D-180,test,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_092,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_093,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_096,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_097,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_099,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_100,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_101,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_102,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_103,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_104,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_105,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_106,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_107,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_108,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_109,HO-3D-180,test,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_110,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_111,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_112,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_113,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_114,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_115,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_116,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_117,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_118,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_119,HO-3D-180,test,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_120,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_121,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_122,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_123,HO-3D-180,test,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_124,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_125,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_126,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_127,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_128,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_129,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_130,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_131,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_132,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_133,HO-3D-180,test,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_134,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_135,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_136,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_137,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_138,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_139,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_140,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_141,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_142,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_143,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_144,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_145,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_146,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_147,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_148,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_149,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_150,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_151,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_152,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_153,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_154,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_155,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_156,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_157,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_158,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_159,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_160,HO-3D-180,train,ho3d_train_domain,Grasp the potted meat can.,reconstructed_from_stage_summaries
+HO-3D-180:sample_161,HO-3D-180,test,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_162,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_163,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_164,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_165,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_166,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_167,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_168,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_169,HO-3D-180,test,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_170,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_171,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_172,HO-3D-180,test,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_173,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_174,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_175,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_176,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_177,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_178,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_179,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_180,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_181,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_182,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_183,HO-3D-180,test,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_184,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_185,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_186,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_187,HO-3D-180,train,ho3d_train_domain,Grasp the bleach cleanser.,reconstructed_from_stage_summaries
+HO-3D-180:sample_188,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_189,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_190,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_191,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_192,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_193,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_194,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_195,HO-3D-180,test,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_196,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_197,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_198,HO-3D-180,test,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_199,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries
+HO-3D-180:sample_200,HO-3D-180,train,ho3d_train_domain,Grasp the mustard bottle.,reconstructed_from_stage_summaries

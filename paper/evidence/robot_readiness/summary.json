@@ -1,0 +1,128 @@
+{
+  "metrics": {
+    "B1 linear": {
+      "jerk_integral": {
+        "mean": 2.0279907466233764,
+        "median": 1.908883208946873,
+        "std": 0.4548107336516556,
+        "n": 184
+      },
+      "max_acceleration_norm": {
+        "mean": 0.5301378562168244,
+        "median": 0.4517383071515132,
+        "std": 0.21615849909591434,
+        "n": 184
+      },
+      "trajectory_length_m": {
+        "mean": 0.4616449123472713,
+        "median": 0.42131684354589216,
+        "std": 0.11180305797898527,
+        "n": 184
+      },
+      "reachable_frame_ratio": {
+        "mean": 0.953125,
+        "median": 1.0,
+        "std": 0.1361568150284389,
+        "n": 184
+      },
+      "grasp_angular_coverage_proxy": {
+        "mean": 0.5023698278937092,
+        "median": 0.42701139008364264,
+        "std": 0.12411844467330056,
+        "n": 184
+      },
+      "mean_penetration_ratio": {
+        "mean": 0.02662723924059697,
+        "median": 0.017857147911969327,
+        "std": 0.070137577364406,
+        "n": 184
+      }
+    },
+    "SceneHand": {
+      "jerk_integral": {
+        "mean": 2.381673240206848,
+        "median": 2.096851167347576,
+        "std": 0.8905717938493218,
+        "n": 187
+      },
+      "max_acceleration_norm": {
+        "mean": 0.4679384956385769,
+        "median": 0.38959180923927567,
+        "std": 0.2569382132426575,
+        "n": 187
+      },
+      "trajectory_length_m": {
+        "mean": 0.5487670737902443,
+        "median": 0.4604779974927623,
+        "std": 0.2592044044832533,
+        "n": 187
+      },
+      "reachable_frame_ratio": {
+        "mean": 0.9059714795008914,
+        "median": 1.0,
+        "std": 0.22215947137906714,
+        "n": 187
+      },
+      "grasp_angular_coverage_proxy": {
+        "mean": 0.5137127479555943,
+        "median": 0.5029348222747447,
+        "std": 0.07578633762642169,
+        "n": 187
+      },
+      "mean_penetration_ratio": {
+        "mean": 0.044785921308913124,
+        "median": 0.03942928349575562,
+        "std": 0.06067601667087112,
+        "n": 187
+      }
+    }
+  },
+  "paired_tests": {
+    "jerk_integral": {
+      "n_pairs": 176,
+      "scenehand_mean": 2.2630095765694542,
+      "b1_linear_mean": 2.043396278430507,
+      "wilcoxon_stat": 2463.0,
+      "p_value": 3.639959184497711e-15
+    },
+    "max_acceleration_norm": {
+      "n_pairs": 176,
+      "scenehand_mean": 0.4352566424423758,
+      "b1_linear_mean": 0.5351012565183533,
+      "wilcoxon_stat": 356.0,
+      "p_value": 4.7978028967450935e-28
+    },
+    "trajectory_length_m": {
+      "n_pairs": 176,
+      "scenehand_mean": 0.5128136085484392,
+      "b1_linear_mean": 0.4622330998591631,
+      "wilcoxon_stat": 174.0,
+      "p_value": 2.360097761972452e-29
+    },
+    "reachable_frame_ratio": {
+      "n_pairs": 176,
+      "scenehand_mean": 0.944128787878788,
+      "b1_linear_mean": 0.9514678030303029,
+      "wilcoxon_stat": 43.0,
+      "p_value": 0.19182078028179006
+    },
+    "grasp_angular_coverage_proxy": {
+      "n_pairs": 176,
+      "scenehand_mean": 0.5156791692415393,
+      "b1_linear_mean": 0.5008047436885579,
+      "wilcoxon_stat": 6790.0,
+      "p_value": 0.1751404894463695
+    },
+    "mean_penetration_ratio": {
+      "n_pairs": 176,
+      "scenehand_mean": 0.04551322204725423,
+      "b1_linear_mean": 0.026335038692343504,
+      "wilcoxon_stat": 387.0,
+      "p_value": 7.956973279857731e-28
+    }
+  },
+  "notes": [
+    "Current logs do not retain dense hand/object meshes per frame; grasp stability and penetration use documented proxies.",
+    "Franka reachability uses spherical shell r in [0.2, 0.855] m in camera/world coordinates as requested."
+  ]
+}

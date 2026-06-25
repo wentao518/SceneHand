@@ -1,0 +1,72 @@
+{
+  "stage_index": 2,
+  "stage_name": "grounding",
+  "elapsed_seconds": 11.281863740000517,
+  "status": "success",
+  "inputs": {
+    "instruction": "Open the Mac laptop.",
+    "refresh_grounding": true
+  },
+  "outputs": {
+    "vlm_raw_target_label": "Mac laptop",
+    "vlm_votes": {
+      "sample_id": "sample_03",
+      "instruction": "Open the Mac laptop.",
+      "payloads": {
+        "plus": {
+          "target": "laptop",
+          "bbox": [
+            408,
+            256,
+            913,
+            607
+          ],
+          "_backend": "api"
+        },
+        "max": {
+          "target": "Mac laptop",
+          "bbox": [
+            319,
+            360,
+            711,
+            857
+          ],
+          "_backend": "api"
+        }
+      },
+      "targets": {
+        "plus": "laptop",
+        "max": "Mac laptop"
+      },
+      "bbox_plus": [
+        522.24,
+        184.32,
+        1168.64,
+        437.04
+      ],
+      "bbox_max": [
+        408.32,
+        259.2,
+        910.08,
+        617.04
+      ],
+      "iou": 0.25178812937780504,
+      "agreement": false,
+      "single_model": false,
+      "final_bbox": [
+        408.32,
+        259.2,
+        910.08,
+        617.04
+      ],
+      "final_source": "qwen3-vl-32b-thinking"
+    },
+    "clip_arbitration": null,
+    "final_bbox": [
+      408.32,
+      259.2,
+      910.08,
+      617.04
+    ]
+  }
+}

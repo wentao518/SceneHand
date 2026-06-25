@@ -1,0 +1,37 @@
+{
+  "sample_id": "sample_03",
+  "instruction": "Open the Mac laptop.",
+  "payloads": {
+    "plus": {
+      "target": "Mac laptop",
+      "bbox": [
+        317.717041015625,
+        360.1153869628906,
+        715.6463012695312,
+        862.6705932617188
+      ],
+      "score": 0.5745198130607605
+    },
+    "max": null
+  },
+  "targets": {
+    "plus": "Mac laptop"
+  },
+  "bbox_plus": [
+    406.6778125,
+    259.28307861328125,
+    916.027265625,
+    621.1228271484375
+  ],
+  "bbox_max": null,
+  "iou": null,
+  "agreement": null,
+  "single_model": true,
+  "final_bbox": [
+    406.6778125,
+    259.28307861328125,
+    916.027265625,
+    621.1228271484375
+  ],
+  "final_source": "IDEA-Research/grounding-dino-base"
+}

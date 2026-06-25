@@ -1,0 +1,37 @@
+{
+  "sample_id": "sample_16",
+  "instruction": "Pick up the trash can.",
+  "payloads": {
+    "plus": {
+      "target": "trash can",
+      "bbox": [
+        390.4969787597656,
+        254.70639038085938,
+        500.0207824707031,
+        484.123291015625
+      ],
+      "score": 0.7455565333366394
+    },
+    "max": null
+  },
+  "targets": {
+    "plus": "trash can"
+  },
+  "bbox_plus": [
+    499.8361328125,
+    183.38860107421874,
+    640.0266015625,
+    348.56876953125
+  ],
+  "bbox_max": null,
+  "iou": null,
+  "agreement": null,
+  "single_model": true,
+  "final_bbox": [
+    499.8361328125,
+    183.38860107421874,
+    640.0266015625,
+    348.56876953125
+  ],
+  "final_source": "IDEA-Research/grounding-dino-base"
+}

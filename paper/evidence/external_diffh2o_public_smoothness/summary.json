@@ -1,0 +1,60 @@
+{
+  "method": "DiffH2O",
+  "source": {
+    "repository": "https://github.com/facebookresearch/diffh2o",
+    "file": "external_baselines/diffh2o/save/diffh2o_full/samples_000200000/results_test_objects_unseen.npy",
+    "checkpoint_archive": "diffh2o_full.zip",
+    "public_output": "samples_000200000/results_test_objects_unseen.npy"
+  },
+  "scope": "Official DiffH2O public generated outputs on GRAB test prompts. Not source-scene RGB-D animation; evaluated only as a cross-method trajectory smoothness reference.",
+  "n_sequences": 16,
+  "active_hand_selection": "larger raw wrist path length between DiffH2O pos_left and pos_right",
+  "metrics": {
+    "max_step_speed_native_fps30_raw": "Max frame-to-frame wrist speed in raw DiffH2O coordinate units at 30 fps; reported for audit only because coordinate scale is not SceneHand meters.",
+    "max_step_speed_resampled24_raw": "Max frame-to-frame wrist speed after resampling to 24 frames over 4 s, in raw DiffH2O coordinate units.",
+    "normalized_jerk_resampled24": "Dimensionless squared jerk normalized by duration and path length; lower is smoother and does not depend on absolute coordinate scale.",
+    "sparc_resampled24": "Spectral arc length of speed profile; higher / less negative is smoother."
+  },
+  "aggregate": {
+    "active_path_length_raw": {
+      "n": 16,
+      "mean": 2.6871843039412466,
+      "median": 2.7319390804310264,
+      "std": 0.2775446082893105,
+      "min": 2.0854012763589487,
+      "max": 3.035476221806354
+    },
+    "max_step_speed_native_fps30_raw": {
+      "n": 16,
+      "mean": 2.150097052161534,
+      "median": 1.8477930758568144,
+      "std": 0.6925188071238726,
+      "min": 1.4701565077058918,
+      "max": 3.837091801936564
+    },
+    "max_step_speed_resampled24_raw": {
+      "n": 16,
+      "mean": 2.410399920123117,
+      "median": 2.4353380285718194,
+      "std": 0.4160449280413627,
+      "min": 1.6602909568182025,
+      "max": 3.062644129577693
+    },
+    "normalized_jerk_resampled24": {
+      "n": 16,
+      "mean": 96414.26203090232,
+      "median": 93975.42403936619,
+      "std": 38328.33502586788,
+      "min": 48779.74311054041,
+      "max": 181553.70239043373
+    },
+    "sparc_resampled24": {
+      "n": 16,
+      "mean": -1.8651983926350018,
+      "median": -1.8854788292146765,
+      "std": 0.40232521246370456,
+      "min": -2.633669259081806,
+      "max": -1.151353025961344
+    }
+  }
+}

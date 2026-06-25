@@ -1,0 +1,21 @@
+sample_id,status,seconds,predicted_label,strict_match,normalized_match,failure_type,grounding_mode,grounding_final_source,grounding_fallback_used,proxy_ga_pass,mask_npy_png_iou,keypoint_mean_error_before_px,keypoint_mean_error_after_px,trajectory_validation_passed,max_velocity_delta_mps,retry_count
+sample_01,success,31.4828140540003,bottle,False,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,21.587837515078967,10.076682029067175,True,0.06525103848625394,0
+sample_02,success,15.255714382000406,orange,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,10.203756907682683,4.607956121616969,True,0.05608768119646163,0
+sample_03,success,13.987413689000277,Mac laptop,False,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,11.815534301908908,5.069803707756795,True,0.06648890127077987,0
+sample_04,success,13.185108628000307,vase,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,33.155385578725266,6.459320054157556,True,0.45903776383463324,0
+sample_05,success,13.077039024999976,the black magnetic stone,False,False,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,36.29424652308216,4.563959817870964,True,0.0928745318179067,0
+sample_06,success,13.442401850000351,key,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,21.77895132764081,6.039557284825136,True,0.050291817294337834,0
+sample_07,success,15.483298459999787,umbrella,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,30.32412693631697,6.309508504761269,True,0.11072689312778611,0
+sample_08,success,15.459779946000708,faucet handle,False,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,24.069980028965986,8.115589781995514,True,0.042577337350850536,0
+sample_09,success,16.315366847000405,teapot,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,16.628408269933942,6.22791582983747,True,0.07027138517806696,0
+sample_10,success,178.49235527399924,Coke,True,True,OK,single_vlm,qwen-vl-max,True,True,1.0,26.226456051665483,5.341275541985785,True,0.042768620581413716,0
+sample_11,failed,,,False,False,F1,failed,,False,False,,,,False,,0
+sample_12,success,14.147152839999762,mouse,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,27.792002773732108,4.930199640555335,True,0.04381284784826664,0
+sample_13,success,16.08638153799984,water cup,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,,,True,0.0922100785111303,0
+sample_14,success,17.16375208200043,electric fan,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,27.976334312490653,6.623271047427382,True,0.05914761741262648,0
+sample_15,success,16.945489681000254,headphones,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,52.10665441274752,6.557483394570366,True,0.08904330167890652,0
+sample_16,success,16.914263377999305,trash can,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,25.572082793102417,5.460059547348124,True,0.1755861038357392,0
+sample_17,success,23.2124488569998,charger,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,34.12385356332736,6.100101732559566,True,0.09482565836350453,0
+sample_18,success,18.510433110000122,red whiteboard marker,False,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,27.36510013231903,6.248477855914517,True,0.148963457935128,0
+sample_19,success,19.320488035999915,cardboard box,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,30.334476201755447,6.125879506061027,True,0.09349792611887013,0
+sample_20,success,15.901294753000002,clothes hanger,True,True,OK,dual_vlm,qwen3-vl-32b-thinking,False,True,1.0,16.26658565682103,8.359697483933008,True,0.04284733996201195,0

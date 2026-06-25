@@ -1,0 +1,2625 @@
+{
+  "summary": {
+    "sample_count": 200,
+    "simple_count": 189,
+    "complex_count": 6,
+    "primitive_counts": {
+      "approach": 195,
+      "grasp": 195,
+      "lift": 190,
+      "retreat": 195,
+      "rotate": 3,
+      "pull": 3,
+      "move": 1
+    },
+    "by_status": {
+      "failed": {
+        "n": 3,
+        "simple": 2,
+        "complex": 0
+      },
+      "missing": {
+        "n": 170,
+        "simple": 165,
+        "complex": 1
+      },
+      "success": {
+        "n": 27,
+        "simple": 22,
+        "complex": 5
+      }
+    }
+  },
+  "records": [
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_01",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_02",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_03",
+      "sequence": [
+        "approach",
+        "grasp",
+        "rotate",
+        "retreat"
+      ],
+      "is_simple": false,
+      "complex_primitives": [
+        "rotate"
+      ],
+      "status": "success"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_04",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_05",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_06",
+      "sequence": [
+        "approach",
+        "grasp",
+        "pull",
+        "retreat"
+      ],
+      "is_simple": false,
+      "complex_primitives": [
+        "pull"
+      ],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_07",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_08",
+      "sequence": [
+        "approach",
+        "grasp",
+        "rotate",
+        "retreat"
+      ],
+      "is_simple": false,
+      "complex_primitives": [
+        "rotate"
+      ],
+      "status": "success"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_09",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_10",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_11",
+      "sequence": [
+        "approach",
+        "grasp",
+        "rotate",
+        "pull",
+        "retreat"
+      ],
+      "is_simple": false,
+      "complex_primitives": [
+        "pull",
+        "rotate"
+      ],
+      "status": "success"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_12",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_13",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_14",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_15",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_16",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_17",
+      "sequence": [
+        "approach",
+        "grasp",
+        "pull",
+        "retreat"
+      ],
+      "is_simple": false,
+      "complex_primitives": [
+        "pull"
+      ],
+      "status": "success"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_18",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_19",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "move",
+        "retreat"
+      ],
+      "is_simple": false,
+      "complex_primitives": [
+        "move"
+      ],
+      "status": "success"
+    },
+    {
+      "dataset": "Custom-20",
+      "sample_id": "sample_20",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_021",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_022",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_023",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_024",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_025",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_026",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_027",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_028",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "failed"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_029",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "failed"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_030",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_031",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_032",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_033",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_034",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_035",
+      "sequence": [],
+      "is_simple": false,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_036",
+      "sequence": [],
+      "is_simple": false,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_037",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_038",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_039",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_040",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_041",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_042",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_043",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_044",
+      "sequence": [],
+      "is_simple": false,
+      "complex_primitives": [],
+      "status": "failed"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_045",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_046",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_047",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_048",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_049",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_050",
+      "sequence": [],
+      "is_simple": false,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_051",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_052",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_053",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_054",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_055",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_056",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_057",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_058",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_059",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_060",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_061",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_062",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_063",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_064",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_065",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_066",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_067",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_068",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_069",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_070",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_071",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_072",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_073",
+      "sequence": [],
+      "is_simple": false,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_074",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_075",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_076",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_077",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_078",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_079",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_080",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_081",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_082",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_083",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_084",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_085",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_086",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_087",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_088",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_089",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_090",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_091",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_092",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_093",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_094",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_095",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_096",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_097",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_098",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_099",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_100",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_101",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_102",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_103",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_104",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_105",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_106",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_107",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_108",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_109",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_110",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_111",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_112",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_113",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_114",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_115",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_116",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_117",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_118",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_119",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_120",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_121",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_122",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_123",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_124",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_125",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_126",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_127",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_128",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_129",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_130",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_131",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_132",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_133",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_134",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_135",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_136",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_137",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_138",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_139",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_140",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_141",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_142",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_143",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_144",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_145",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_146",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_147",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_148",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_149",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_150",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_151",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_152",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_153",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_154",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_155",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_156",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_157",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_158",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_159",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_160",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_161",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_162",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_163",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_164",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_165",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_166",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_167",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_168",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_169",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_170",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_171",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_172",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_173",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_174",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_175",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_176",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_177",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_178",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_179",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_180",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_181",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_182",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_183",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_184",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_185",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_186",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_187",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_188",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_189",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_190",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_191",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_192",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_193",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_194",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_195",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_196",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_197",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_198",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "success"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_199",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    },
+    {
+      "dataset": "HO-3D-180",
+      "sample_id": "sample_200",
+      "sequence": [
+        "approach",
+        "grasp",
+        "lift",
+        "retreat"
+      ],
+      "is_simple": true,
+      "complex_primitives": [],
+      "status": "missing"
+    }
+  ]
+}

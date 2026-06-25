@@ -1,0 +1,20 @@
+{
+  "stage_index": 6,
+  "stage_name": "parse",
+  "elapsed_seconds": 0.0011727850001079787,
+  "status": "success",
+  "inputs": {
+    "instruction": "Open the Mac laptop.",
+    "parser_backend": "local"
+  },
+  "outputs": {
+    "schema_valid": true,
+    "primitive_sequence": [
+      "approach",
+      "grasp",
+      "rotate",
+      "retreat"
+    ],
+    "primitive_count": 4
+  }
+}

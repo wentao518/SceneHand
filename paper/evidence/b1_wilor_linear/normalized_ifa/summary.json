@@ -1,0 +1,26 @@
+{
+  "protocol": {
+    "name": "G3.5 cached-label normalized IFA protocol",
+    "version": "2026-06-19",
+    "scope": "Offline analysis of recovered cached predicted labels only; does not modify the main pipeline or canonical strict IFA metric.",
+    "strict_rule": "casefold(strip(predicted_label)) == casefold(strip(gt_target_label))",
+    "normalized_rule": "A prediction is counted correct when it names the same manipulated object, a task-equivalent instance/category, or the manipulated affordance part explicitly implied by the instruction. Missing predictions remain incorrect.",
+    "non_goals": [
+      "Do not infer a missing predicted label from the instruction.",
+      "Do not use the predicted bbox or downstream success to repair label errors.",
+      "Do not report proxy GA as paper-grade grounding accuracy."
+    ]
+  },
+  "sample_count": 20,
+  "recovered_predicted_label_count": 19,
+  "missing_predicted_label_count": 1,
+  "missing_predicted_label_samples": [
+    "sample_11"
+  ],
+  "strict_correct": 11,
+  "strict_ifa_all_samples": 0.55,
+  "normalized_correct": 16,
+  "normalized_ifa_all_samples_missing_as_incorrect": 0.8,
+  "normalized_ifa_recovered_labels_only": 0.8421052631578947,
+  "note": "Normalized IFA is a cached-label analysis, not a newly run experiment."
+}

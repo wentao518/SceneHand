@@ -1,0 +1,715 @@
+{
+  "datasets": {
+    "custom_20": {
+      "size": 20,
+      "source": "competition organizer / Custom-20 canonical samples",
+      "path": "data/samples_v1_canonical",
+      "availability_note": "Processed Custom-20 samples and instructions are intended for anonymous-supplement release; HO-3D raw frames remain under the official HO-3D license."
+    },
+    "ho3d_180": {
+      "size": 180,
+      "source": "HO-3D-v3 evaluation split adaptation",
+      "selection_manifest": "data/samples_v2_ho3d180/selection_manifest.csv"
+    },
+    "total_paired_samples": 200,
+    "data_size_gb": "7.4G under data/"
+  },
+  "main_results": {
+    "scenehand_custom20_success_rate": "20/20 (100.0%)",
+    "scenehand_ho3d180_success_rate": "167/180 (92.8%)",
+    "b1_custom20_success_rate": "17/20 (85.0%)",
+    "b1_ho3d180_success_rate": "167/180 (92.8%)",
+    "minjerk_avoided_failures_on_custom20": 3,
+    "minjerk_velocity_margin_ho3d": "2.53x",
+    "minjerk_velocity_margin_value": "0.088 vs 0.223 m/s",
+    "scenehand_configuration": "SceneHand core = B1 + minimum-jerk timing; MANO refinement and structured parsing are optional modules",
+    "optional_full_stack_ho3d180_success_rate": "165/180 (91.7%)"
+  },
+  "ablation_deltas": {
+    "+refinement_custom20_delta": -1,
+    "+parsing_custom20_delta": -1,
+    "+minjerk_custom20_delta": 3,
+    "+refinement_ho3d_delta": -1,
+    "+parsing_ho3d_delta": -2,
+    "+minjerk_ho3d_delta": 0
+  },
+  "bc_results": {
+    "n_samples": 186,
+    "heldout_mae_cm": 6.37,
+    "baseline_mae_cm": 9.89,
+    "improvement_cm": 3.52,
+    "cosine_similarity": 0.449,
+    "encoder": "ResNet18 ImageNet + all-MiniLM-L6-v2"
+  },
+  "robot_readiness": {
+    "metrics": {
+      "B1 linear": {
+        "jerk_integral": {
+          "mean": 2.0279907466233764,
+          "median": 1.908883208946873,
+          "std": 0.4548107336516556,
+          "n": 184
+        },
+        "max_acceleration_norm": {
+          "mean": 0.5301378562168244,
+          "median": 0.4517383071515132,
+          "std": 0.21615849909591434,
+          "n": 184
+        },
+        "trajectory_length_m": {
+          "mean": 0.4616449123472713,
+          "median": 0.42131684354589216,
+          "std": 0.11180305797898527,
+          "n": 184
+        },
+        "reachable_frame_ratio": {
+          "mean": 0.953125,
+          "median": 1.0,
+          "std": 0.1361568150284389,
+          "n": 184
+        },
+        "grasp_angular_coverage_proxy": {
+          "mean": 0.5023698278937092,
+          "median": 0.42701139008364264,
+          "std": 0.12411844467330056,
+          "n": 184
+        },
+        "mean_penetration_ratio": {
+          "mean": 0.02662723924059697,
+          "median": 0.017857147911969327,
+          "std": 0.070137577364406,
+          "n": 184
+        }
+      },
+      "SceneHand": {
+        "jerk_integral": {
+          "mean": 2.381673240206848,
+          "median": 2.096851167347576,
+          "std": 0.8905717938493218,
+          "n": 187
+        },
+        "max_acceleration_norm": {
+          "mean": 0.4679384956385769,
+          "median": 0.38959180923927567,
+          "std": 0.2569382132426575,
+          "n": 187
+        },
+        "trajectory_length_m": {
+          "mean": 0.5487670737902443,
+          "median": 0.4604779974927623,
+          "std": 0.2592044044832533,
+          "n": 187
+        },
+        "reachable_frame_ratio": {
+          "mean": 0.9059714795008914,
+          "median": 1.0,
+          "std": 0.22215947137906714,
+          "n": 187
+        },
+        "grasp_angular_coverage_proxy": {
+          "mean": 0.5137127479555943,
+          "median": 0.5029348222747447,
+          "std": 0.07578633762642169,
+          "n": 187
+        },
+        "mean_penetration_ratio": {
+          "mean": 0.044785921308913124,
+          "median": 0.03942928349575562,
+          "std": 0.06067601667087112,
+          "n": 187
+        }
+      }
+    },
+    "paired_tests": {
+      "jerk_integral": {
+        "n_pairs": 176,
+        "scenehand_mean": 2.2630095765694542,
+        "b1_linear_mean": 2.043396278430507,
+        "wilcoxon_stat": 2463.0,
+        "p_value": 3.639959184497711e-15
+      },
+      "max_acceleration_norm": {
+        "n_pairs": 176,
+        "scenehand_mean": 0.4352566424423758,
+        "b1_linear_mean": 0.5351012565183533,
+        "wilcoxon_stat": 356.0,
+        "p_value": 4.7978028967450935e-28
+      },
+      "trajectory_length_m": {
+        "n_pairs": 176,
+        "scenehand_mean": 0.5128136085484392,
+        "b1_linear_mean": 0.4622330998591631,
+        "wilcoxon_stat": 174.0,
+        "p_value": 2.360097761972452e-29
+      },
+      "reachable_frame_ratio": {
+        "n_pairs": 176,
+        "scenehand_mean": 0.944128787878788,
+        "b1_linear_mean": 0.9514678030303029,
+        "wilcoxon_stat": 43.0,
+        "p_value": 0.19182078028179006
+      },
+      "grasp_angular_coverage_proxy": {
+        "n_pairs": 176,
+        "scenehand_mean": 0.5156791692415393,
+        "b1_linear_mean": 0.5008047436885579,
+        "wilcoxon_stat": 6790.0,
+        "p_value": 0.1751404894463695
+      },
+      "mean_penetration_ratio": {
+        "n_pairs": 176,
+        "scenehand_mean": 0.04551322204725423,
+        "b1_linear_mean": 0.026335038692343504,
+        "wilcoxon_stat": 387.0,
+        "p_value": 7.956973279857731e-28
+      }
+    },
+    "notes": [
+      "Current logs do not retain dense hand/object meshes per frame; grasp stability and penetration use documented proxies.",
+      "Franka reachability uses spherical shell r in [0.2, 0.855] m in camera/world coordinates as requested."
+    ]
+  },
+  "efficiency": {
+    "mean_inference_time_seconds": 2.7758647764985573,
+    "stage_breakdown": {
+      "load": {
+        "mean": 0.006090808269034824,
+        "std": 0.0033782669594335344,
+        "pct_total": 0.2194202080952119
+      },
+      "grounding": {
+        "mean": 0.863372996324113,
+        "std": 1.1380033077034033,
+        "pct_total": 31.102847791208383
+      },
+      "segmentation": {
+        "mean": 0.15360342748093536,
+        "std": 0.0402981949787579,
+        "pct_total": 5.533534226212881
+      },
+      "geometry": {
+        "mean": 0.17754776809699432,
+        "std": 0.0730031167912716,
+        "pct_total": 6.396124537483809
+      },
+      "hand": {
+        "mean": 0.12884241103995736,
+        "std": 0.047135913295118355,
+        "pct_total": 4.641523323858651
+      },
+      "parse": {
+        "mean": 5.580717440282639e-05,
+        "std": 5.969055431308881e-05,
+        "pct_total": 0.0020104428311965863
+      },
+      "trajectory": {
+        "mean": 0.3914170374830839,
+        "std": 0.14004920972525897,
+        "pct_total": 14.100724242656108
+      },
+      "render": {
+        "mean": 1.054934520630036,
+        "std": 0.14136553159552392,
+        "pct_total": 38.00381522765377
+      }
+    }
+  },
+  "failure_analysis": {
+    "cache_bug_correction": "obsolete main run 100/180 -> corrected paired SceneHand core 167/180; optional full stack 165/180",
+    "b2_blocker": "qwen-vl-max and API-served LLM endpoints failed to produce valid schema-conforming completions in the five-sample preflight; no 200-sample direct LLM run was started"
+  },
+  "trajectory_smoothness_independent": {
+    "scope": "Validator-independent smoothness metrics computed from reconstructed 24-frame wrist trajectories.",
+    "paired_n": 176,
+    "normalized_jerk_scenehand_mean": 7417.927096532014,
+    "normalized_jerk_b1_mean": 11179.48702648784,
+    "normalized_jerk_wilcoxon_p": 4.306746064206568e-29,
+    "sparc_scenehand_mean": -1.9405850123767934,
+    "sparc_b1_mean": -2.8173775557609884,
+    "sparc_wilcoxon_p": 1.2393170660537839e-30,
+    "interpretation": "Lower normalized jerk and higher / less negative SPARC favor SceneHand core without using the Stage-7 velocity threshold."
+  },
+  "trajectory_robustness": {
+    "n_rows": 200,
+    "custom20_linear_fail_mj_pass": 3,
+    "ho3d_linear_fail_mj_pass": 8
+  },
+  "rrt_star_baseline": {
+    "n_candidates": 186,
+    "n_success": 129,
+    "n_failed": 57,
+    "step_size_m": 0.02,
+    "max_iterations": 5000,
+    "goal_bias": 0.1,
+    "rewiring_radius_m": 0.1,
+    "time_budget_seconds": 30.0,
+    "metrics": {
+      "jerk_integral": {
+        "mean": 2.891027733698827,
+        "median": 2.901849626582501,
+        "std": 0.7249807818769975,
+        "n": 129
+      },
+      "max_acceleration_norm": {
+        "mean": 0.6108209838141532,
+        "median": 0.6128997892943029,
+        "std": 0.1387886972145214,
+        "n": 129
+      },
+      "trajectory_length_m": {
+        "mean": 0.4997550629971258,
+        "median": 0.47250257423285247,
+        "std": 0.10128614948279398,
+        "n": 129
+      },
+      "reachable_frame_ratio": {
+        "mean": 1.0,
+        "median": 1.0,
+        "std": 0.0,
+        "n": 129
+      },
+      "grasp_angular_coverage_proxy": {
+        "mean": 0.507788854960042,
+        "median": 0.4872396524246459,
+        "std": 0.07699317405373263,
+        "n": 129
+      },
+      "mean_penetration_ratio": {
+        "mean": 0.016745828863561796,
+        "median": 0.01541655481971523,
+        "std": 0.006829889928565112,
+        "n": 129
+      }
+    }
+  },
+  "ho3d_gt_metadata_eval": {
+    "dataset": "HO-3D-180",
+    "metric_scope": "single-frame official HO-3D metadata; not a generated trajectory ADE/FDE benchmark",
+    "coordinate_conversion": "official HO-3D camera coordinates converted with diag([1,-1,-1]) to the pipeline camera frame",
+    "runs": {
+      "B1 linear": {
+        "n": 180,
+        "wrist_3d_error_cm": {
+          "n": 175,
+          "mean": 6.619878377389259,
+          "median": 5.103251671901407,
+          "p25": 2.618137329182864,
+          "p75": 9.049222166431537
+        },
+        "wrist_depth_abs_error_cm": {
+          "n": 175,
+          "mean": 5.920101039275391,
+          "median": 4.612703669840079,
+          "p25": 1.8857267001927913,
+          "p75": 8.596390703507346
+        },
+        "wrist_2d_error_px": {
+          "n": 175,
+          "mean": 22.686239490016234,
+          "median": 12.01059494351185,
+          "p25": 6.903994410463789,
+          "p75": 22.47240296563391
+        },
+        "object_bbox_iou_gt": {
+          "n": 175,
+          "mean": 0.6493522001806413,
+          "median": 0.6857567365473436,
+          "p25": 0.5919481322090986,
+          "p75": 0.7440183287718185
+        },
+        "hand_bbox_iou_gt": {
+          "n": 175,
+          "mean": 0.7108828277011823,
+          "median": 0.742376817447496,
+          "p25": 0.655052571112527,
+          "p75": 0.7965288688987551
+        }
+      },
+      "SceneHand core": {
+        "n": 180,
+        "wrist_3d_error_cm": {
+          "n": 175,
+          "mean": 6.619878377389259,
+          "median": 5.103251671901407,
+          "p25": 2.618137329182864,
+          "p75": 9.049222166431537
+        },
+        "wrist_depth_abs_error_cm": {
+          "n": 175,
+          "mean": 5.920101039275391,
+          "median": 4.612703669840079,
+          "p25": 1.8857267001927913,
+          "p75": 8.596390703507346
+        },
+        "wrist_2d_error_px": {
+          "n": 175,
+          "mean": 22.686239490016234,
+          "median": 12.01059494351185,
+          "p25": 6.903994410463789,
+          "p75": 22.47240296563391
+        },
+        "object_bbox_iou_gt": {
+          "n": 175,
+          "mean": 0.6361921629219809,
+          "median": 0.6838387836684522,
+          "p25": 0.5771819910703643,
+          "p75": 0.7408001370209314
+        },
+        "hand_bbox_iou_gt": {
+          "n": 175,
+          "mean": 0.7108828277011823,
+          "median": 0.742376817447496,
+          "p25": 0.655052571112527,
+          "p75": 0.7965288688987551
+        }
+      },
+      "+MANO refinement": {
+        "n": 180,
+        "wrist_3d_error_cm": {
+          "n": 175,
+          "mean": 6.959292156321093,
+          "median": 4.472696590940634,
+          "p25": 2.5886799851297697,
+          "p75": 8.40575684151216
+        },
+        "wrist_depth_abs_error_cm": {
+          "n": 175,
+          "mean": 5.886142607988365,
+          "median": 3.625729778956188,
+          "p25": 1.3294683105534277,
+          "p75": 7.939704934206432
+        },
+        "wrist_2d_error_px": {
+          "n": 175,
+          "mean": 28.55393384485244,
+          "median": 15.429162287157967,
+          "p25": 9.23007296921114,
+          "p75": 29.28503097032855
+        },
+        "object_bbox_iou_gt": {
+          "n": 175,
+          "mean": 0.6361921629219809,
+          "median": 0.6838387836684522,
+          "p25": 0.5771819910703643,
+          "p75": 0.7408001370209314
+        },
+        "hand_bbox_iou_gt": {
+          "n": 175,
+          "mean": 0.7108828277011823,
+          "median": 0.742376817447496,
+          "p25": 0.655052571112527,
+          "p75": 0.7965288688987551
+        }
+      },
+      "+structured parsing": {
+        "n": 180,
+        "wrist_3d_error_cm": {
+          "n": 175,
+          "mean": 6.619878377389259,
+          "median": 5.103251671901407,
+          "p25": 2.618137329182864,
+          "p75": 9.049222166431537
+        },
+        "wrist_depth_abs_error_cm": {
+          "n": 175,
+          "mean": 5.920101039275391,
+          "median": 4.612703669840079,
+          "p25": 1.8857267001927913,
+          "p75": 8.596390703507346
+        },
+        "wrist_2d_error_px": {
+          "n": 175,
+          "mean": 22.686239490016234,
+          "median": 12.01059494351185,
+          "p25": 6.903994410463789,
+          "p75": 22.47240296563391
+        },
+        "object_bbox_iou_gt": {
+          "n": 175,
+          "mean": 0.6361921629219809,
+          "median": 0.6838387836684522,
+          "p25": 0.5771819910703643,
+          "p75": 0.7408001370209314
+        },
+        "hand_bbox_iou_gt": {
+          "n": 175,
+          "mean": 0.7108828277011823,
+          "median": 0.742376817447496,
+          "p25": 0.655052571112527,
+          "p75": 0.7965288688987551
+        }
+      },
+      "Full optional stack": {
+        "n": 180,
+        "wrist_3d_error_cm": {
+          "n": 175,
+          "mean": 6.959292156321093,
+          "median": 4.472696590940634,
+          "p25": 2.5886799851297697,
+          "p75": 8.40575684151216
+        },
+        "wrist_depth_abs_error_cm": {
+          "n": 175,
+          "mean": 5.886142607988365,
+          "median": 3.625729778956188,
+          "p25": 1.3294683105534277,
+          "p75": 7.939704934206432
+        },
+        "wrist_2d_error_px": {
+          "n": 175,
+          "mean": 28.55393384485244,
+          "median": 15.429162287157967,
+          "p25": 9.23007296921114,
+          "p75": 29.28503097032855
+        },
+        "object_bbox_iou_gt": {
+          "n": 175,
+          "mean": 0.6361921629219809,
+          "median": 0.6838387836684522,
+          "p25": 0.5771819910703643,
+          "p75": 0.7408001370209314
+        },
+        "hand_bbox_iou_gt": {
+          "n": 175,
+          "mean": 0.7108828277011823,
+          "median": 0.742376817447496,
+          "p25": 0.655052571112527,
+          "p75": 0.7965288688987551
+        }
+      }
+    }
+  },
+  "auditability_case_study": {
+    "case_study": "HO-3D cache-bug audit",
+    "old_reported_success": "100/180",
+    "corrected_full_optional_stack_success": "165/180",
+    "scenehand_core_success": "167/180",
+    "failure_scope": 69,
+    "localized_failure_mode": "F1 grounding cache consumption failure: local GroundingDINO cache missing for potted meat can subset",
+    "requested_counts": {
+      "plus_vlm_bbox_but_schema_validation_failed": 0,
+      "plus_vlm_wrong_target_clip_lt_0_6_and_max_not_triggered": 0,
+      "both_vlm_failed_local_fallback_not_enabled": 0,
+      "local_fallback_enabled_but_groundingdino_failed": 69,
+      "observed_local_cache_only_failure_no_vlm_payloads": 69
+    },
+    "same_samples_after_cache_repair": {
+      "b1_final_source_counts": {
+        "qwen3-vl-32b-thinking": 69
+      },
+      "b1_agreement_counts": {
+        "False": 69
+      },
+      "b1_downstream_status_counts_on_same_samples": {
+        "success": 68,
+        "failed": 1
+      },
+      "b1_valid_final_bbox_count": 69
+    },
+    "audit_evidence_files": [
+      "paper/evidence/grounding_failure_analysis_main_vs_b1.json",
+      "paper/evidence/main_run_cache_correction.md"
+    ],
+    "claim_supported": "Stage artifacts made the failure attributable to cache state before downstream stages, not to trajectory or rendering algorithms."
+  },
+  "success_confidence_intervals": {
+    "method": "Wilson 95% binomial confidence intervals",
+    "rows": [
+      {
+        "variant": "B1 baseline",
+        "custom20": {
+          "success_count": 17,
+          "sample_count": 20,
+          "rate": 0.85,
+          "wilson95": [
+            0.6395767041130426,
+            0.9476322080405041
+          ],
+          "formatted": "17/20 (85.0%, 95% CI 64.0-94.8)"
+        },
+        "ho3d180": {
+          "success_count": 167,
+          "sample_count": 180,
+          "rate": 0.9277777777777778,
+          "wilson95": [
+            0.8803669851119694,
+            0.9573106678240365
+          ],
+          "formatted": "167/180 (92.8%, 95% CI 88.0-95.7)"
+        }
+      },
+      {
+        "variant": "B1 + MANO refinement",
+        "custom20": {
+          "success_count": 16,
+          "sample_count": 20,
+          "rate": 0.8,
+          "wilson95": [
+            0.5839782779742401,
+            0.9193436467288
+          ],
+          "formatted": "16/20 (80.0%, 95% CI 58.4-91.9)"
+        },
+        "ho3d180": {
+          "success_count": 166,
+          "sample_count": 180,
+          "rate": 0.9222222222222223,
+          "wilson95": [
+            0.8736917128220238,
+            0.9531070095563716
+          ],
+          "formatted": "166/180 (92.2%, 95% CI 87.4-95.3)"
+        }
+      },
+      {
+        "variant": "B1 + structured parsing",
+        "custom20": {
+          "success_count": 16,
+          "sample_count": 20,
+          "rate": 0.8,
+          "wilson95": [
+            0.5839782779742401,
+            0.9193436467288
+          ],
+          "formatted": "16/20 (80.0%, 95% CI 58.4-91.9)"
+        },
+        "ho3d180": {
+          "success_count": 165,
+          "sample_count": 180,
+          "rate": 0.9166666666666666,
+          "wilson95": [
+            0.8670691981623806,
+            0.9488505936584042
+          ],
+          "formatted": "165/180 (91.7%, 95% CI 86.7-94.9)"
+        }
+      },
+      {
+        "variant": "SceneHand (core)",
+        "custom20": {
+          "success_count": 20,
+          "sample_count": 20,
+          "rate": 1.0,
+          "wilson95": [
+            0.8388698745050667,
+            1.0
+          ],
+          "formatted": "20/20 (100.0%, 95% CI 83.9-100.0)"
+        },
+        "ho3d180": {
+          "success_count": 167,
+          "sample_count": 180,
+          "rate": 0.9277777777777778,
+          "wilson95": [
+            0.8803669851119694,
+            0.9573106678240365
+          ],
+          "formatted": "167/180 (92.8%, 95% CI 88.0-95.7)"
+        }
+      },
+      {
+        "variant": "Optional full stack",
+        "custom20": {
+          "success_count": 20,
+          "sample_count": 20,
+          "rate": 1.0,
+          "wilson95": [
+            0.8388698745050667,
+            1.0
+          ],
+          "formatted": "20/20 (100.0%, 95% CI 83.9-100.0)"
+        },
+        "ho3d180": {
+          "success_count": 165,
+          "sample_count": 180,
+          "rate": 0.9166666666666666,
+          "wilson95": [
+            0.8670691981623806,
+            0.9488505936584042
+          ],
+          "formatted": "165/180 (91.7%, 95% CI 86.7-94.9)"
+        }
+      }
+    ]
+  },
+  "sample_count_accounting": {
+    "scenehand_core_success_outputs": "187 = 20 Custom-20 + 167 HO-3D-180 successful SceneHand core outputs",
+    "bc_artifact_filtered_trajectories": "186 = artifact-complete trajectory set used by BC and RRT* candidate construction; one SceneHand core success lacked the reconstructed trajectory artifact required by these analyses",
+    "rrt_star_planned_paths": "129/186 artifact-complete candidates planned successfully under the 30-second budget",
+    "b1_robot_readiness_outputs": "184 successful B1 linear outputs available to robot-readiness metrics"
+  },
+  "external_baselines": {
+    "rrt_star_wrist_planner": {
+      "baseline": "RRT* wrist planner",
+      "baseline_type": "external classical motion-planning baseline",
+      "scope": "3D wrist-position planning on artifact-complete SceneHand-core candidate trajectories; not a full source-scene animation pipeline",
+      "planner_settings": {
+        "state_space": "3D wrist xyz",
+        "step_size_m": 0.02,
+        "max_iterations": 5000,
+        "goal_bias": 0.1,
+        "rewiring_radius_m": 0.1,
+        "goal_tolerance_m": 0.035,
+        "seed": 42,
+        "time_budget_seconds": 30.0,
+        "has_rewiring": true
+      },
+      "total_success": 129,
+      "total_candidates": 186,
+      "total_success_rate": 0.6935483870967742,
+      "rows": [
+        {
+          "dataset": "Custom-20",
+          "success_count": 8,
+          "candidate_count": 20,
+          "failed_count": 12,
+          "success_rate": 0.4,
+          "failure_reasons": {
+            "invalid_start": 4,
+            "invalid_goal": 8
+          }
+        },
+        {
+          "dataset": "HO-3D-180",
+          "success_count": 121,
+          "candidate_count": 166,
+          "failed_count": 45,
+          "success_rate": 0.7289156626506024,
+          "failure_reasons": {
+            "no_path_found": 6,
+            "invalid_start": 10,
+            "invalid_goal": 29
+          }
+        }
+      ]
+    },
+    "diffh2o_public_output_smoothness": {
+      "baseline": "DiffH2O public generated outputs",
+      "baseline_type": "external text-to-3D-HOI public-output smoothness reference",
+      "scope": "Official DiffH2O generated GRAB test prompts; not a source-scene RGB-D animation baseline",
+      "source_file": "external_baselines/diffh2o/save/diffh2o_full/samples_000200000/results_test_objects_unseen.npy",
+      "evidence_file": "paper/evidence/external_diffh2o_public_smoothness/summary.json",
+      "n_sequences": 16,
+      "active_hand_selection": "larger raw wrist path length between DiffH2O pos_left and pos_right",
+      "normalized_jerk_resampled24_mean": 96414.26203090232,
+      "normalized_jerk_resampled24_median": 93975.42403936619,
+      "normalized_jerk_resampled24_std": 38328.33502586788,
+      "sparc_resampled24_mean": -1.8651983926350018,
+      "sparc_resampled24_median": -1.8854788292146765,
+      "sparc_resampled24_std": 0.40232521246370456,
+      "max_step_speed_resampled24_raw_mean": 2.410399920123117,
+      "note": "Raw DiffH2O coordinate scale is not assumed to be SceneHand meters; normalized jerk and SPARC are the paper-safe scale-insensitive comparison."
+    }
+  },
+  "mujoco_replay": {
+    "experiment": "MuJoCo Cartesian gripper replay feasibility",
+    "scope": "canonical tabletop retargeting of SceneHand and B1 wrist trajectories to a Cartesian wrist plus parallel gripper",
+    "scenehand_latch_success_rate": "187/187 (100.0%)",
+    "b1_latch_success_rate": "184/184 (100.0%)",
+    "scenehand_no_latch_success_rate": "52/187 (27.8%)",
+    "b1_no_latch_success_rate": "44/184 (23.9%)",
+    "scenehand_latch_mean_max_lift_m": 0.169,
+    "b1_latch_mean_max_lift_m": 0.153,
+    "claim_boundary": "latch replay is a controller-consumability check; no-latch replay is an approach-precision stress test; neither is real-robot transfer or full Franka deployment"
+  }
+}

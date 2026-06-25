@@ -1,0 +1,62 @@
+{
+  "experiment": "b1_wilor_linear",
+  "logs_root": "logs/2026-06-19/b1_wilor_linear",
+  "sample_count": 20,
+  "success_count": 16,
+  "failed_count": 4,
+  "success_samples": [
+    "sample_01",
+    "sample_02",
+    "sample_03",
+    "sample_04",
+    "sample_05",
+    "sample_06",
+    "sample_07",
+    "sample_08",
+    "sample_09",
+    "sample_10",
+    "sample_12",
+    "sample_14",
+    "sample_15",
+    "sample_18",
+    "sample_19",
+    "sample_20"
+  ],
+  "failed_samples": [
+    "sample_11",
+    "sample_13",
+    "sample_16",
+    "sample_17"
+  ],
+  "strict_ifa": 0.55,
+  "strict_correct": 11,
+  "normalized_ifa": 0.8,
+  "normalized_correct": 16,
+  "proxy_ga": 0.95,
+  "proxy_ga_correct": 19,
+  "ga_source": "sam2_self_consistency",
+  "mean_inference_time_seconds": 25.121544530187492,
+  "mean_per_stage_time_seconds": {
+    "geometry": 0.3608949593684357,
+    "grounding": 21.662098781149915,
+    "hand": 0.20599926621049522,
+    "load": 0.013363053999978548,
+    "parse": 9.310000007788308e-06,
+    "render": 0.8986000718750233,
+    "segmentation": 0.24355174268418378,
+    "trajectory": 0.29894135510527886
+  },
+  "failure_distribution": {
+    "OK": 16,
+    "F1": 1,
+    "F5": 3
+  },
+  "dual_vlm_samples": 19,
+  "single_vlm_samples": 0,
+  "grounding_failed_samples": 1,
+  "grounding_fallback_samples": 0,
+  "mean_keypoint_error_before_px": null,
+  "mean_keypoint_error_after_px": null,
+  "gmp_gb": null,
+  "gmp_status": "not recorded by scripts/run_inference_20.py"
+}

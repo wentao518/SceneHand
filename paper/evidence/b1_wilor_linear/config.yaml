@@ -1,0 +1,10 @@
+experiment: b1_wilor_linear
+seed: 42
+input_dir: data/samples_v1_canonical
+stage_context: true
+grounding: main_stage_2_local_or_configured_vlm
+hand_pose: wilor_raw
+mano_refinement: disabled
+parser: hardcoded_reach_grasp
+trajectory: linear_interpolation
+render: main_stage_8_overlay

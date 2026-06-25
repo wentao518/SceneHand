@@ -1,0 +1,44 @@
+{
+  "baseline": "RRT* wrist planner",
+  "baseline_type": "external classical motion-planning baseline",
+  "scope": "3D wrist-position planning on artifact-complete SceneHand-core candidate trajectories; not a full source-scene animation pipeline",
+  "planner_settings": {
+    "state_space": "3D wrist xyz",
+    "step_size_m": 0.02,
+    "max_iterations": 5000,
+    "goal_bias": 0.1,
+    "rewiring_radius_m": 0.1,
+    "goal_tolerance_m": 0.035,
+    "seed": 42,
+    "time_budget_seconds": 30.0,
+    "has_rewiring": true
+  },
+  "total_success": 129,
+  "total_candidates": 186,
+  "total_success_rate": 0.6935483870967742,
+  "rows": [
+    {
+      "dataset": "Custom-20",
+      "success_count": 8,
+      "candidate_count": 20,
+      "failed_count": 12,
+      "success_rate": 0.4,
+      "failure_reasons": {
+        "invalid_start": 4,
+        "invalid_goal": 8
+      }
+    },
+    {
+      "dataset": "HO-3D-180",
+      "success_count": 121,
+      "candidate_count": 166,
+      "failed_count": 45,
+      "success_rate": 0.7289156626506024,
+      "failure_reasons": {
+        "no_path_found": 6,
+        "invalid_start": 10,
+        "invalid_goal": 29
+      }
+    }
+  ]
+}

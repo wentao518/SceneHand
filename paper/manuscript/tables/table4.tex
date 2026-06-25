@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\centering
+\caption{Supporting learnability and efficiency evidence. BC is run on the artifact-filtered trajectory set ($n=186$), which is one sample smaller than the \method{} success set used in Table~\ref{tab:robot_readiness}. It uses frozen ResNet18 ImageNet and all-MiniLM-L6-v2 encoders with an MLP head; timing is averaged over paired runs from persisted stage summaries.}
+\label{tab:bc_efficiency}
+\begin{tabular}{lr}
+\toprule
+Metric & Value \\
+\midrule
+BC artifact-filtered samples & 186 \\
+BC held-out MAE & 6.37 cm \\
+Mean-trajectory baseline MAE & 9.89 cm \\
+BC improvement & 3.52 cm \\
+Trajectory cosine similarity & 0.449 \\
+Mean inference time & 2.78 s \\
+Grounding share & 31.1\% \\
+Rendering share & 38.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
